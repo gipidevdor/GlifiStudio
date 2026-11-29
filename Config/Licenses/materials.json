@@ -1,0 +1,662 @@
+{
+  "schema": "studio.glifi.license-inventory",
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-28",
+  "materials": [
+    {
+      "id": "glifi-original",
+      "category": "project-original",
+      "paths": [
+        "LICENSE",
+        "Packages/GlifiCore/Package.swift",
+        "Packages/GlifiCore/Sources/**/*.swift",
+        "Apps/**/*.swift",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-LICENSE.txt"
+      ],
+      "sourceURLs": [],
+      "revision": "Repository revision recorded by verification",
+      "licenseExpression": "BSD-3-Clause",
+      "distribution": "application",
+      "relationship": "original-work",
+      "noticeFile": "LICENSE",
+      "status": "reviewed",
+      "notes": "Licenza dei contributi originali; le voci specifiche Snowball e SplitMix conservano provenienza e avvisi distinti. Le dipendenze remote SwiftPM sono inventariate separatamente come strumenti BDD esclusivi dei test. Il target BDD dichiara anche il collegamento diretto al modulo interno GlifiCore per la fixture di storia invalida: dipendenze esterne, lockfile e tre avvisi incorporati invariati; riesame in GS-VER-346."
+    },
+    {
+      "id": "apple-system-frameworks",
+      "category": "runtime-system",
+      "paths": [
+        "Packages/GlifiCore/Package.swift",
+        "Config/Base.xcconfig",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiLinearAlgebra.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiScientificExportRenderer.swift"
+      ],
+      "sourceURLs": [
+        "https://www.apple.com/legal/sla/",
+        "https://developer.apple.com/support/terms/"
+      ],
+      "revision": "System and SDK version recorded by verification",
+      "licenseExpression": "LicenseRef-Apple-SDK-and-System",
+      "distribution": "external-tool",
+      "relationship": "system-api",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Framework, modelli e font di sistema sono forniti dal sistema/SDK; non sono relicenziati BSD. Nessun font o modello Apple è copiato come asset del repository. I font incorporati nei documenti richiedono permessi di embedding specifici."
+    },
+    {
+      "id": "sqlite-system",
+      "category": "runtime-system",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiSQLiteProjectStore.swift",
+        "Packages/GlifiCore/Package.swift"
+      ],
+      "sourceURLs": [
+        "https://www.sqlite.org/copyright.html"
+      ],
+      "revision": "SQLite supplied by Apple system SDK",
+      "licenseExpression": "LicenseRef-SQLite-Public-Domain",
+      "distribution": "external-tool",
+      "relationship": "system-library",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Collegamento alla libreria sqlite3 di sistema; nessun sorgente o binario SQLite vendorizzato. La dichiarazione di pubblico dominio riguarda i deliverable upstream, non eventuali script build."
+    },
+    {
+      "id": "zlib-system",
+      "category": "runtime-system",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiZIPReader.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiScientificExportRenderer.swift"
+      ],
+      "sourceURLs": [
+        "https://zlib.net/zlib_license.html"
+      ],
+      "revision": "zlib supplied by Apple system SDK",
+      "licenseExpression": "Zlib",
+      "distribution": "external-tool",
+      "relationship": "system-library",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Uso del modulo zlib fornito da SDK/sistema per deflate/inflate; nessun sorgente o binario zlib vendorizzato."
+    },
+    {
+      "id": "snowball-italian",
+      "category": "algorithm-specification",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiItalianStemmer.swift",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://snowballstem.org/algorithms/italian/stemmer.html",
+        "https://snowballstem.org/license.html",
+        "https://raw.githubusercontent.com/snowballstem/snowball/v3.1.0/COPYING"
+      ],
+      "revision": "Snowball Italian 3.1.0",
+      "licenseExpression": "BSD-3-Clause",
+      "distribution": "application",
+      "relationship": "implementation-from-specification",
+      "noticeFile": "THIRD_PARTY_NOTICES.txt",
+      "status": "reviewed",
+      "notes": "Regole e tabelle della specifica implementate in Swift; nessun compilatore/libstemmer incluso. Avvisi upstream pagina e release conservati, senza attribuirli al progetto."
+    },
+    {
+      "id": "splitmix64-vigna",
+      "category": "algorithm-specification",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiResamplingStatistics.swift",
+        "Packages/GlifiCore/Tests/Oracles/Python/splitmix64.py",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://prng.di.unimi.it/splitmix.c"
+      ],
+      "revision": "Fixed-increment SplitMix64, Sebastiano Vigna 2015",
+      "licenseExpression": "LicenseRef-SplitMix-Public-Domain-Permission",
+      "distribution": "application",
+      "relationship": "algorithm-adaptation",
+      "noticeFile": "THIRD_PARTY_NOTICES.txt",
+      "status": "reviewed",
+      "notes": "Costanti e trasformazione della sequenza derivano dalla fonte primaria; conservata dedica al pubblico dominio con permesso esplicito di uso/copia/modifica/distribuzione e disclaimer."
+    },
+    {
+      "id": "nist-dlmf-mathematical-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiStatisticalFoundation.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiDistributionFunctions.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiContingencyAnalysis.swift"
+      ],
+      "sourceURLs": [
+        "https://dlmf.nist.gov/8.17",
+        "https://dlmf.nist.gov/8.9",
+        "https://dlmf.nist.gov/7.9",
+        "https://dlmf.nist.gov/about/notices"
+      ],
+      "revision": "DLMF 1.2.8, 2026-09-15",
+      "licenseExpression": "LicenseRef-NIST-DLMF",
+      "distribution": "external-reference",
+      "relationship": "mathematical-reference",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Riferimento alle identità matematiche; implementazioni Swift proprie. Non sono redistribuiti pagine, testo, immagini, tabelle o codice DLMF. DLMF dichiara copyright NIST e restrizioni commerciali sui contenuti: non è una fonte di codice BSD né genericamente pubblico dominio."
+    },
+    {
+      "id": "numerical-recipes-removed",
+      "category": "replaced-implementation",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiStatisticalFoundation.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiContingencyAnalysis.swift"
+      ],
+      "sourceURLs": [
+        "https://www.numerical.recipes/otherstufftop.html",
+        "https://www.numerical.recipes/institutionalinfo.html"
+      ],
+      "revision": "Baseline before GS-VER-319",
+      "licenseExpression": "LicenseRef-Numerical-Recipes-Restricted",
+      "distribution": "external-reference",
+      "relationship": "replaced-implementation",
+      "noticeFile": null,
+      "status": "replaced",
+      "notes": "La baseline citava betacf/betai e Numerical Recipes; non esiste una concessione di redistribuzione registrata. I nuclei sono sostituiti da implementazioni proprie su relazioni matematiche. Non acquisiti o distribuiti sorgenti NR; nessuna presunzione di bonifica della storia Git."
+    },
+    {
+      "id": "acklam-coefficients-removed",
+      "category": "replaced-implementation",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiDistributionFunctions.swift"
+      ],
+      "sourceURLs": [
+        "https://web.archive.org/web/20151030215631/http://home.online.no/~pjacklam/notes/invnorm/"
+      ],
+      "revision": "Baseline before GS-VER-319",
+      "licenseExpression": "LicenseRef-Acklam-Unverified",
+      "distribution": "external-reference",
+      "relationship": "replaced-implementation",
+      "noticeFile": null,
+      "status": "replaced",
+      "notes": "La baseline usa coefficienti Acklam senza prova primaria conservata del permesso. Il permesso originale non è stato verificato e non è assunto: coefficienti rimossi mediante inversione indipendente della coda normale."
+    },
+    {
+      "id": "pinocchio-wikisource-transcription",
+      "category": "test-data",
+      "paths": [
+        "Fixtures/Linguistics/it-gold-v1/source/pinocchio-capitolo-1.txt",
+        "Fixtures/Linguistics/it-gold-v1/token-boundaries.json",
+        "Fixtures/Linguistics/it-gold-v1/manifest.json"
+      ],
+      "sourceURLs": [
+        "https://it.wikisource.org/wiki/Le_avventure_di_Pinocchio/Capitolo_1",
+        "https://it.wikisource.org/w/index.php?oldid=2028448",
+        "https://it.wikisource.org/w/index.php?oldid=2028537",
+        "https://it.wikisource.org/w/index.php?oldid=2433443",
+        "https://it.wikisource.org/w/index.php?oldid=3650771",
+        "https://it.wikisource.org/w/index.php?oldid=2433462",
+        "https://creativecommons.org/licenses/by-sa/3.0/"
+      ],
+      "revision": "Wikisource page revisions verified 2026-11-26; original acquisition 2026-09-20",
+      "licenseExpression": "CC-BY-SA-3.0",
+      "distribution": "source-only",
+      "relationship": "selected-transcription",
+      "noticeFile": "Fixtures/Linguistics/it-gold-v1/ATTRIBUTION.md",
+      "status": "reviewed",
+      "notes": "Testo di Collodi distinto da trascrizione Wikisource e annotazioni originali. Conservata prudenzialmente CC BY-SA 3.0 per eventuali apporti protetti della trascrizione; non si impongono diritti sul testo originario in pubblico dominio. Fixture non inclusa nelle risorse app."
+    },
+    {
+      "id": "original-fixture-annotations",
+      "category": "project-original",
+      "paths": [
+        "Fixtures/Linguistics/it-gold-v1/adjudications.json",
+        "Fixtures/Linguistics/it-gold-v1/baseline.json",
+        "Fixtures/DocumentImport/v1/README.md",
+        "Fixtures/DocumentImport/v1/book.epub",
+        "Fixtures/DocumentImport/v1/digital.pdf",
+        "Scripts/build-rich-document-fixtures.py",
+        "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTermExtractionTests.swift",
+        "Packages/GlifiCore/Tests/Oracles/Python/kh_lexical_profiles.py"
+      ],
+      "sourceURLs": [],
+      "revision": "Repository revision recorded by verification",
+      "licenseExpression": "BSD-3-Clause",
+      "distribution": "source-only",
+      "relationship": "original-test-material",
+      "noticeFile": "LICENSE",
+      "status": "reviewed",
+      "notes": "Annotazioni e documenti sintetici originali; eventuali campi di testo ripreso da Wikisource mantengono la voce separata. PDF fixture usa nome Helvetica, senza programma font incorporato. GS-VER-323 sostituisce il vecchio esempio LR/FLR adattato da una pubblicazione con nove candidate originali (cinque simboli, frequenze somma 24, ciclo/self-loop/componente ripetuto/isolato); cambia struttura e frequenze, non soltanto nomi. Le pubblicazioni restano riferimenti delle formule, non fonti della nuova fixture."
+    },
+    {
+      "id": "r-numerical-oracle",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Tests/Oracles/R/*.R",
+        "Packages/GlifiCore/Tests/Oracles/expected.txt",
+        "Scripts/check-oracles.py",
+        "docs/evidenze/allegati/GS-VER-324/griglia-kernel.R"
+      ],
+      "sourceURLs": [
+        "https://www.r-project.org/about.html",
+        "https://www.r-project.org/COPYING",
+        "https://www.gnu.org/licenses/gpl-faq.html#WhatCaseIsOutputGPL"
+      ],
+      "revision": "R 4.6.0; oracle library environment verified 2026-11-26",
+      "licenseExpression": "GPL-2.0-or-later",
+      "distribution": "external-tool",
+      "relationship": "oracle-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "R eseguito come processo separato su input sintetici originali; nessun runtime/sorgente R incorporato nell’app o vendorizzato. Si conservano soltanto riferimenti numerici, non componenti o testi del programma. Gli script chiamanti originali restano BSD; eventuali nuovi output contenenti materiale del programma richiedono nuova review."
+    },
+    {
+      "id": "r-igraph-oracle",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Tests/Oracles/R/networks.R"
+      ],
+      "sourceURLs": [
+        "https://cran.r-project.org/web/packages/igraph/index.html"
+      ],
+      "revision": "igraph 2.3.3; existing oracle library environment verified 2026-11-26",
+      "licenseExpression": "GPL-2.0-or-later",
+      "distribution": "external-tool",
+      "relationship": "oracle-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Pacchetto R usato soltanto dall’oracolo separato; nessun collegamento/copia di implementazione nel prodotto. Versione non fissata nel repository: riproducibilità dell’ambiente va registrata con le prove, non dedotta dall’attuale catalogo CRAN."
+    },
+    {
+      "id": "r-nmf-oracle",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Tests/Oracles/R/multivariate.R"
+      ],
+      "sourceURLs": [
+        "https://cran.r-project.org/web/packages/NMF/index.html"
+      ],
+      "revision": "NMF 0.28; existing oracle library environment verified 2026-11-26",
+      "licenseExpression": "GPL-2.0-or-later",
+      "distribution": "external-tool",
+      "relationship": "oracle-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Pacchetto R usato soltanto dall’oracolo separato; nessun collegamento/copia di implementazione nel prodotto. Versione non fissata nel repository: riproducibilità dell’ambiente va registrata con le prove, non dedotta dall’attuale catalogo CRAN."
+    },
+    {
+      "id": "r-cluster-oracle",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Tests/Oracles/R/kh_operators.R"
+      ],
+      "sourceURLs": [
+        "https://cran.r-project.org/web/packages/cluster/index.html"
+      ],
+      "revision": "cluster 2.1.8.2; existing oracle library environment verified 2026-11-26",
+      "licenseExpression": "GPL-2.0-or-later",
+      "distribution": "external-tool",
+      "relationship": "oracle-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Pacchetto R usato soltanto dall’oracolo separato; nessun collegamento/copia di implementazione nel prodotto. Versione non fissata nel repository: riproducibilità dell’ambiente va registrata con le prove, non dedotta dall’attuale catalogo CRAN."
+    },
+    {
+      "id": "python-numerical-oracle",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Tests/Oracles/Python/*.py",
+        "Scripts/check-binary64-sum-oracle.py"
+      ],
+      "sourceURLs": [
+        "https://docs.python.org/3/license.html"
+      ],
+      "revision": "Python 3.12.14 existing verification environment",
+      "licenseExpression": "Python-2.0",
+      "distribution": "external-tool",
+      "relationship": "oracle-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Script originali e libreria standard per Fraction/Decimal/math; nessun pacchetto scientifico Python di terzi o runtime Python distribuito nell’app."
+    },
+    {
+      "id": "verapdf-validator",
+      "category": "development-tool",
+      "paths": [
+        "Scripts/check-pdfa.py"
+      ],
+      "sourceURLs": [
+        "https://verapdf.org/home/"
+      ],
+      "revision": "Installed validator version recorded by verification",
+      "licenseExpression": "GPL-3.0-or-later OR MPL-2.0",
+      "distribution": "external-tool",
+      "relationship": "validator-process",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Validatore PDF/A separato con licenza propria; non incluso nell’app né nel repository. Nessun corpus veraPDF copiato nelle fixture del progetto."
+    },
+    {
+      "id": "kh-coder-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/metodi-analitici/23-operatori-kh-coder.md",
+        "Packages/GlifiCore/Tests/Oracles/Python/kh_lexical_profiles.py",
+        "Packages/GlifiCore/Tests/Oracles/R/kh_document_scores_ward.R",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiKHChiSquareAnalysis.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiKHLegacyClustering.swift",
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiKHSelfOrganizingMap.swift"
+      ],
+      "sourceURLs": [
+        "https://khcoder.net/en/",
+        "https://khcoder.net/en/manual_en_v3.pdf",
+        "https://github.com/ko-ichi-h/khcoder",
+        "https://raw.githubusercontent.com/ko-ichi-h/khcoder/master/LICENSE",
+        "https://svn.r-project.org/R/trunk/src/library/stats/R/chisq.test.R",
+        "https://svn.r-project.org/R/trunk/src/library/stats/src/hclust.f"
+      ],
+      "revision": "KH public source 7b7fbc1ae3b3b59c524189fbcbb1c616cb6ef006; native introductions 94c564b/d368285; reviewed 2026-11-26",
+      "licenseExpression": "LicenseRef-KH-Coder-Reference-Only",
+      "distribution": "external-reference",
+      "relationship": "behavioral-reference",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Manuale e sorgenti pubblici storici GPL-2.0 sono stati consultati per i comportamenti: GS-MET-001-23 dichiara tale uso. Nessun sorgente, manuale, esempio o asset KH vendorizzato o collegato osservato; la review statica non prova il processo di scrittura storico né certifica clean-room. Qualunque nuovo port/adattamento di codice richiede verifica distinta. Il confronto campionario include KH SOM/chi-square, R chisq.test e Ward hclust: le ricorrenze e convenzioni comuni non dimostrano da sole un port del codice. R som GPL>=3 ha voce separata."
+    },
+    {
+      "id": "github-actions-checkout",
+      "category": "ci-action",
+      "paths": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/app-store.yml"
+      ],
+      "sourceURLs": [
+        "https://raw.githubusercontent.com/actions/checkout/3d3c42e5aac5ba805825da76410c181273ba90b1/LICENSE"
+      ],
+      "revision": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "ci-action",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Azione eseguita dal runner CI e fissata al commit indicato; non distribuita nell’app o vendorizzata. Licenze delle dipendenze transitive rimangono nell’azione upstream."
+    },
+    {
+      "id": "github-actions-cache",
+      "category": "ci-action",
+      "paths": [
+        ".github/workflows/ci.yml",
+        ".github/workflows/app-store.yml"
+      ],
+      "sourceURLs": [
+        "https://raw.githubusercontent.com/actions/cache/55cc8345863c7cc4c66a329aec7e433d2d1c52a9/LICENSE"
+      ],
+      "revision": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "ci-action",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Azione eseguita dal runner CI e fissata al commit indicato; non distribuita nell’app o vendorizzata. Licenze delle dipendenze transitive rimangono nell’azione upstream."
+    },
+    {
+      "id": "glifi-generated-app-icon",
+      "category": "original-asset",
+      "paths": [
+        "Design/AppIcon/*.png",
+        "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/*.png",
+        "Design/README.md"
+      ],
+      "sourceURLs": [],
+      "revision": "Existing master and prompt documented in Design/README.md",
+      "licenseExpression": "BSD-3-Clause",
+      "distribution": "application",
+      "relationship": "project-generated-asset",
+      "noticeFile": "LICENSE",
+      "status": "reviewed",
+      "notes": "Asset generato per il progetto, senza file terzi incorporati documentati; adozione come marchio/distintività da approvare prima della submission. La review non certifica esclusività o registrabilità del simbolo."
+    },
+    {
+      "id": "glifi-generated-hero",
+      "category": "original-asset",
+      "paths": [
+        "docs/assets/*.png",
+        "Design/glifistudio-hero-prompt.md"
+      ],
+      "sourceURLs": [],
+      "revision": "2026-09-15 generation documented by prompt",
+      "licenseExpression": "BSD-3-Clause",
+      "distribution": "source-only",
+      "relationship": "project-generated-asset",
+      "noticeFile": "LICENSE",
+      "status": "reviewed",
+      "notes": "Hero generata dal progetto per README, provenienza nel prompt; non inclusa nel bundle app. Nessuna garanzia di esclusività dei contenuti generati."
+    },
+    {
+      "id": "r-som-source-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "Packages/GlifiCore/Sources/GlifiCore/GlifiKHSelfOrganizingMap.swift",
+        "Packages/GlifiCore/Tests/Oracles/R/kh_exploratory_profiles.R",
+        "docs/metodi-analitici/23-operatori-kh-coder.md"
+      ],
+      "sourceURLs": [
+        "https://cran.r-project.org/web/packages/som/index.html",
+        "https://raw.githubusercontent.com/cran/som/a56214b9583cea8e4f2856d28d9461072ec3d20c/R/som.R",
+        "https://raw.githubusercontent.com/cran/som/a56214b9583cea8e4f2856d28d9461072ec3d20c/src/som.cc",
+        "https://raw.githubusercontent.com/cran/som/a56214b9583cea8e4f2856d28d9461072ec3d20c/src/SomParam.h",
+        "https://raw.githubusercontent.com/cran/som/a56214b9583cea8e4f2856d28d9461072ec3d20c/DESCRIPTION"
+      ],
+      "revision": "som 0.3-5.2; CRAN source mirror a56214b9583cea8e4f2856d28d9461072ec3d20c",
+      "licenseExpression": "GPL-3.0-or-later",
+      "distribution": "external-reference",
+      "relationship": "source-informed-behavioral-reference",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Sorgenti R/C++ consultati per schedule/PCA/default e confrontati manualmente con Swift corrente e introduttivo. Il fit nativo riproduce questi comportamenti matematici, con struttura scalare/LAPACK propria, rispetto a TNT/SomParam upstream. Nessuna copia espressiva inequivocabile osservata nel campione; nessuna certificazione clean-room. Il pacchetto non è incorporato o richiamato dagli oracoli, che usano R base."
+    },
+    {
+      "id": "cucumber-swift-bdd",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Package.swift",
+        "Packages/GlifiCore/Package.resolved",
+        "Config/Licenses/bdd-tools.txt",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://github.com/cucumberswift/CucumberSwift/blob/5547f9025c0da3f0276a22a3c746bfebc405741f/LICENSE",
+        "https://github.com/cucumberswift/CucumberSwift/blob/5547f9025c0da3f0276a22a3c746bfebc405741f/Package.swift"
+      ],
+      "revision": "6.9.0; 5547f9025c0da3f0276a22a3c746bfebc405741f",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "test-runner-and-build-tool",
+      "noticeFile": "Config/Licenses/bdd-tools.txt",
+      "status": "reviewed",
+      "notes": "Licenza letta sulla revisione risolta. Dipendenza esclusiva di GlifiBDDTests; CucumberSwiftTesting e CucumberSwiftTestingPlugin selezionati senza trait Macros, nessun swift-syntax risolto o compilato. Nessun codice/binario upstream vendorizzato o incluso nei target applicativi; il test bundle collega il runner e il build tool genera test nel workdir. Avvisi MIT conservati separatamente; versioni e lockfile da riesaminare insieme secondo ADR-0046. Gli avvisi integrali sono inclusi come risorsa del bundle dei test, con confronto byte a byte con il testo canonico e test del digest confezionato. Le attribuzioni indirette sono registrate in voci distinte. La dichiarazione traits: [] disabilita esplicitamente i default upstream, inclusa l’attivazione condizionale Macros tramite SPI_BUILD; il grafo resta limitato alle due revisioni approvate."
+    },
+    {
+      "id": "cucumber-swift-expressions-bdd",
+      "category": "development-tool",
+      "paths": [
+        "Packages/GlifiCore/Package.swift",
+        "Packages/GlifiCore/Package.resolved",
+        "Config/Licenses/bdd-tools.txt",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://github.com/cucumberswift/CucumberSwiftExpressions/blob/ab4c6482d3230d24a13814a961b6fff1d50f830f/LICENSE",
+        "https://github.com/cucumberswift/CucumberSwiftExpressions/blob/ab4c6482d3230d24a13814a961b6fff1d50f830f/Package.swift"
+      ],
+      "revision": "1.4.2; ab4c6482d3230d24a13814a961b6fff1d50f830f",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "test-runner-transitive-dependency",
+      "noticeFile": "Config/Licenses/bdd-tools.txt",
+      "status": "reviewed",
+      "notes": "Licenza letta sulla revisione risolta; dipendenza transitiva del solo runner BDD, collegata al test bundle. Nessun sorgente o binario vendorizzato o distribuito nel bundle app. Avviso MIT completo conservato; l’aggiornamento del lockfile richiede riesame. Gli avvisi integrali sono inclusi come risorsa del bundle dei test, con confronto byte a byte con il testo canonico e test del digest confezionato. Le attribuzioni indirette sono registrate in voci distinte."
+    },
+    {
+      "id": "cucumber-gherkin-embedded-dialects",
+      "category": "development-tool",
+      "paths": [
+        "Config/Licenses/bdd-tools.txt",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://github.com/cucumberswift/CucumberSwift/blob/5547f9025c0da3f0276a22a3c746bfebc405741f/Sources/CucumberSwift/Gherkin/Core/Languages.swift",
+        "https://github.com/cucumberswift/CucumberSwift/blob/5547f9025c0da3f0276a22a3c746bfebc405741f/Sources/CucumberSwiftTesting/LocalizedStepTypes.swift",
+        "https://github.com/cucumberswift/CucumberSwift/blob/5547f9025c0da3f0276a22a3c746bfebc405741f/README.md#attributions",
+        "https://github.com/cucumber/gherkin/blob/81ef221bd9e1f0d41b62e3986c5dd61439641117/LICENSE"
+      ],
+      "revision": "Embedded in CucumberSwift 6.9.0, 5547f9025c0da3f0276a22a3c746bfebc405741f; primary license review snapshot 81ef221bd9e1f0d41b62e3986c5dd61439641117",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "embedded-dialect-data",
+      "noticeFile": "Config/Licenses/bdd-tools.txt",
+      "status": "reviewed",
+      "notes": "Il parser Gherkin selezionato incorpora dati dei dialetti e dichiarazioni localizzate attribuiti da upstream a cucumber/gherkin. Conservati copyright Cucumber Ltd e contributori, permesso e disclaimer MIT completi anche nel bundle test. Lo snapshot della licenza primaria è una revisione di review, non una dichiarazione dell’esatta origine storica dei dati adattati. Il corpus di test upstream non è copiato nelle fixture del progetto."
+    },
+    {
+      "id": "cucumber-expressions-embedded-diagnostics",
+      "category": "development-tool",
+      "paths": [
+        "Config/Licenses/bdd-tools.txt",
+        "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt"
+      ],
+      "sourceURLs": [
+        "https://github.com/cucumberswift/CucumberSwiftExpressions/blob/ab4c6482d3230d24a13814a961b6fff1d50f830f/Sources/CucumberSwiftExpressions/SyntaxError.swift",
+        "https://github.com/cucumberswift/CucumberSwiftExpressions/blob/ab4c6482d3230d24a13814a961b6fff1d50f830f/README.md#attributions",
+        "https://github.com/cucumber/cucumber-expressions/blob/eb1ad273949ad8bfd20632f73f1959bae6135a45/LICENSE",
+        "https://github.com/cucumberswift/CucumberSwiftExpressions/blob/ab4c6482d3230d24a13814a961b6fff1d50f830f/Sources/CucumberSwiftExpressions/SyntaxParser.swift",
+        "https://github.com/cucumber/cucumber-expressions/blob/eb1ad273949ad8bfd20632f73f1959bae6135a45/java/src/main/java/io/cucumber/cucumberexpressions/CucumberExpressionException.java"
+      ],
+      "revision": "Embedded in CucumberSwiftExpressions 1.4.2, ab4c6482d3230d24a13814a961b6fff1d50f830f; primary license review snapshot eb1ad273949ad8bfd20632f73f1959bae6135a45",
+      "licenseExpression": "MIT",
+      "distribution": "external-tool",
+      "relationship": "adapted-expression-diagnostics",
+      "noticeFile": "Config/Licenses/bdd-tools.txt",
+      "status": "reviewed",
+      "notes": "SyntaxError.swift dichiara la riproduzione letterale dei messaggi e la dipendenza attribuisce grammatica/informazioni implementative a cucumber/cucumber-expressions. Conservati copyright Cucumber Ltd e contributori, permesso e disclaimer MIT completi anche nel bundle test. Lo snapshot primario identifica la licenza riesaminata; non identifica l’esatta revisione storica adattata dal port Swift."
+    },
+    {
+      "id": "gherkin-scenario-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/testing/02-provenienza-scenari.md"
+      ],
+      "sourceURLs": [
+        "https://github.com/cucumber/gherkin/blob/e21434718037092b4cd1127b8b4049e545bda71b/gherkin.berp",
+        "https://github.com/cucumber/gherkin/blob/e21434718037092b4cd1127b8b4049e545bda71b/gherkin-languages.json",
+        "https://raw.githubusercontent.com/cucumber/gherkin/e21434718037092b4cd1127b8b4049e545bda71b/LICENSE"
+      ],
+      "revision": "Gherkin v41.0.0; commit e21434718037092b4cd1127b8b4049e545bda71b",
+      "licenseExpression": "MIT",
+      "distribution": "external-reference",
+      "relationship": "reference-only-original-scenarios",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Grammatica e dialetti consultati come riferimento per casi originali. Nessun parser, dizionario, esempio o suite copiato; la versione del runner Swift resta quella del lockfile, non quella di questa fonte. LICENSE MIT letto al commit; digest e risoluzione del tag annotato in GS-LIC-003. Una futura copia di parti sostanziali deve conservare gli avvisi MIT."
+    },
+    {
+      "id": "nist-handbook-scenario-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/testing/02-provenienza-scenari.md"
+      ],
+      "sourceURLs": [
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm",
+        "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35f.htm",
+        "https://www.nist.gov/copyrights-disclaimers",
+        "https://www.nist.gov/open/copyright-fair-use-and-licensing-statements-srd-data-software-and-technical-series-publications"
+      ],
+      "revision": "NIST/SEMATECH Handbook sections 1.3.5.3 and 1.3.5.15; accessed 2026-11-27; no immutable page revision exposed",
+      "licenseExpression": "LicenseRef-NIST-Handbook-Reference",
+      "distribution": "external-reference",
+      "relationship": "reference-only-original-scenarios",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Solo riferimento a fatti e formule per test t e goodness-of-fit. Nessun dato AUTO83B, tabella, testo, codice o esempio numerico del manuale acquisito. Le condizioni NIST distinguono SRD, opere di dipendenti, terzi e diritti esteri: non si dichiara pubblico dominio universale. La fonte non è un oracolo dei risultati Glifi; attese e fixture rimangono originali."
+    },
+    {
+      "id": "unicode-scenario-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/testing/02-provenienza-scenari.md"
+      ],
+      "sourceURLs": [
+        "https://www.unicode.org/reports/tr29/tr29-47.html",
+        "https://www.unicode.org/Public/17.0.0/ucd/auxiliary/WordBreakTest.txt",
+        "https://www.unicode.org/copyright.html",
+        "https://www.unicode.org/license.txt"
+      ],
+      "revision": "UAX29 revision 47, Unicode 17.0.0, 2025-08-17; WordBreakTest17.0.0 dated 2025-03-24; terms accessed 2026-11-27",
+      "licenseExpression": "LicenseRef-Unicode-Publication-Terms AND Unicode-3.0",
+      "distribution": "external-reference",
+      "relationship": "reference-only-original-scenarios",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Solo riferimento per categorie di casi con stringhe originali. Nessuna riga della suite UCD né testo, tabelle o regole UAX copiati. Unicode License V3 riguarda dati/software; la pubblicazione UAX ha condizioni distinte. Le coordinate e la segmentazione sono verificate secondo il contratto Glifi e il sistema registrato, senza dichiarare conformità UAX completa. Digest del file versione17 e del testo V3 consultato in GS-LIC-003."
+    },
+    {
+      "id": "json-rfc8259-scenario-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/testing/02-provenienza-scenari.md"
+      ],
+      "sourceURLs": [
+        "https://www.rfc-editor.org/rfc/rfc8259.html",
+        "https://www.rfc-editor.org/rfc/rfc8259.txt",
+        "https://trustee.ietf.org/documents/trust-legal-provisions/tlp-5/"
+      ],
+      "revision": "RFC8259, December2017; IETF TLP5 effective2015-03-25, corrected2021",
+      "licenseExpression": "LicenseRef-IETF-RFC8259-Reference",
+      "distribution": "external-reference",
+      "relationship": "reference-only-original-scenarios",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Riferimento alle regole di interoperabilità JSON per envelope e dati originali. Nessun esempio, testo, ABNF o Code Component estratto; i termini BSD dei soli componenti di codice non sono applicati all’intero RFC. Aspettative per duplicati, limiti e Unicode malformato devono corrispondere al contratto Glifi effettivo. Versione e digest in GS-LIC-003."
+    },
+    {
+      "id": "csv-rfc4180-scenario-reference",
+      "category": "algorithm-specification",
+      "paths": [
+        "docs/testing/02-provenienza-scenari.md"
+      ],
+      "sourceURLs": [
+        "https://www.rfc-editor.org/rfc/rfc4180.html",
+        "https://www.rfc-editor.org/rfc/rfc4180.txt",
+        "https://www.rfc-editor.org/rfc/rfc3978.html"
+      ],
+      "revision": "RFC4180, October2005; BCP78 historical RFC3978, March2005",
+      "licenseExpression": "LicenseRef-IETF-RFC4180-Reference",
+      "distribution": "external-reference",
+      "relationship": "reference-only-original-scenarios",
+      "noticeFile": null,
+      "status": "reviewed",
+      "notes": "Riferimento Informational a quoting, campi e righe CSV con record inventati. Nessun esempio, ABNF, testo o tabella copiati; nessuna attribuzione BSD all’intero RFC né applicazione retroattiva del TLP corrente. Si verifica solo il formato esposto dal prodotto, senza introdurre nuovi ingressi. Versione e digest in GS-LIC-003."
+    }
+  ],
+  "reviewedInputs": {
+    ".github/workflows/app-store.yml": "e6ffc46a84d6992c630f7254237ba2b511ac2e518bf70328674268ae9db5c0ee",
+    ".github/workflows/ci.yml": "7d3d2124ac7c81d6b88e72487c320b7e642b669e1ebc1fb68a33305e397c6d38",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-iPadOS-1024.png": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-128.png": "7da94d8cc0361a1d8fa2f40f673a72a31de83713e6f68d63d5a382b1affffdea",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-128@2x.png": "dee40571ba25bde3976b7e0b6cef3f5eb5ec4cb2796ec459ce66ed8dc6019aa4",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-16.png": "269eeb9d57cdaa0848457538099bc383115b4c5079e7def568a46e04bf9039cc",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-16@2x.png": "1a891eb428c3a2cf5bac4fb3233401dd9870a49019bdc2cace27d6d54c126946",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-256.png": "dee40571ba25bde3976b7e0b6cef3f5eb5ec4cb2796ec459ce66ed8dc6019aa4",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-256@2x.png": "b54f304ab20fb2c03b0c4729926a6e26fe138fc9d567e457bdc43eababd5e443",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-32.png": "1a891eb428c3a2cf5bac4fb3233401dd9870a49019bdc2cace27d6d54c126946",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-32@2x.png": "90ec675eb4ac9121de21930cc9dbf82194561c1a9bc63ca98d675919ac6aae6d",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-512.png": "b54f304ab20fb2c03b0c4729926a6e26fe138fc9d567e457bdc43eababd5e443",
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-512@2x.png": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+    "Config/Licenses/bdd-tools.txt": "4031f3de35638d2d3bd578ab448b46929cc946157c3cc4420c178a410b755679",
+    "Design/AppIcon/AppIcon-master-1024.png": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+    "Fixtures/Linguistics/it-gold-v1/ATTRIBUTION.md": "eadd4b52188de68c2cfe74d3d70071bd4226603c79a3d4ba5efee7022fa5dfe1",
+    "LICENSE": "81f47968bba326e331d547c1a4030f240512d62cb6e8c537cec2616da82d7d72",
+    "Packages/GlifiCore/Package.resolved": "d7192d75b75156eb6544d3282fa4043f9ced4e28890da1312d7579981911a59f",
+    "Packages/GlifiCore/Package.swift": "e33e5add4964e2af236fd9e4021f01a863f5ef52369fa274aabc03f1cfdc5c60",
+    "THIRD_PARTY_NOTICES.txt": "dc869382f68d264c0054b209cf7f7c0926e09df5daeef8c9fd9b0895acabf944",
+    "docs/assets/glifistudio-hero.png": "672cc4fa464ba426f625ff19bf252bf33019b255de649b4a540cfbc920168f19",
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt": "4031f3de35638d2d3bd578ab448b46929cc946157c3cc4420c178a410b755679",
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-LICENSE.txt": "81f47968bba326e331d547c1a4030f240512d62cb6e8c537cec2616da82d7d72",
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-THIRD_PARTY_NOTICES.txt": "dc869382f68d264c0054b209cf7f7c0926e09df5daeef8c9fd9b0895acabf944"
+  }
+}

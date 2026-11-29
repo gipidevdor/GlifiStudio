@@ -1,0 +1,379 @@
+{
+  "sourceCheckpoint": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+  "inputCount": 1040,
+  "inputFingerprint": "0ce3e214a5859dddb46aec292ae2c18ce06d176ba93f9399cd92bd480b3b6562",
+  "stages": [
+    {
+      "stage": "native-red",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-red.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T12:56:13.102881+00:00",
+      "finishedUTC": "2026-11-29T12:57:45.450947+00:00",
+      "elapsedSeconds": 92.35,
+      "exitCode": 65,
+      "inputCount": 1040,
+      "inputFingerprint": "0c8db38ca156472c13d5402deae1973c66473e01ae263bd02ad0b981c2659837",
+      "inputsUnchanged": true,
+      "logSHA256": "9b6758645e78029882840a2d98c12d52a6f49c9a8cc87078c6e98cfee30e817c",
+      "python": "Python 3.14.10",
+      "classification": "initial parent setup incomplete"
+    },
+    {
+      "stage": "native-green",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-green.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "-only-testing:GlifiStudioMacTests/StudioStudyTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T12:59:00.535601+00:00",
+      "finishedUTC": "2026-11-29T12:59:47.391147+00:00",
+      "elapsedSeconds": 46.85,
+      "exitCode": 65,
+      "inputCount": 1040,
+      "inputFingerprint": "e8eb195d89ce963f52625c4b53c02308e587b3a44c71e841707d179e58fb5e10",
+      "inputsUnchanged": true,
+      "logSHA256": "d0f4509bd98d6dfdbc6ba057f4f0cbc0bf20d613d864411d0a30058d3c1cec56",
+      "python": "Python 3.14.10",
+      "classification": "initial parent setup incomplete"
+    },
+    {
+      "stage": "native-layout-red",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-layout-red.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T13:04:26.297586+00:00",
+      "finishedUTC": "2026-11-29T13:05:13.580770+00:00",
+      "elapsedSeconds": 47.28,
+      "exitCode": 65,
+      "inputCount": 1040,
+      "inputFingerprint": "15f3afceba7bcc2e57e35890fa6229801ebeec6400e8be518a7a0684eaada1a6",
+      "inputsUnchanged": true,
+      "logSHA256": "f466c796373d7b1d2badf6a22150369788ec355706632d43a40482eb903318c6",
+      "python": "Python 3.14.10",
+      "classification": "initial parent setup incomplete; window containment is not a navigation toolbar audit"
+    },
+    {
+      "stage": "native-diagnostic",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-diagnostic.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T13:05:42.746228+00:00",
+      "finishedUTC": "2026-11-29T13:06:25.130577+00:00",
+      "elapsedSeconds": 42.38,
+      "exitCode": 65,
+      "inputCount": 1040,
+      "inputFingerprint": "9da8be9aaaf4a10971a2d9edc5a99836cba236b48457ecfb2a4fceb4255faa32",
+      "inputsUnchanged": true,
+      "logSHA256": "1e92f54b26c67d69bdd5ae673dd1b81b01b4a3169ad9ab233cb4bc838f3faa5d",
+      "python": "Python 3.14.10",
+      "classification": "numeric diagnostic only; temporary logging removed"
+    },
+    {
+      "stage": "native-baseline-red",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-baseline-red.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T13:08:17.511015+00:00",
+      "finishedUTC": "2026-11-29T13:09:04.475638+00:00",
+      "elapsedSeconds": 46.96,
+      "exitCode": 65,
+      "inputCount": 1040,
+      "inputFingerprint": "51b5e2aebba7c957b89d067df911cfb74a2c39622d38dc991b2621d75e084201",
+      "inputsUnchanged": true,
+      "logSHA256": "c38caffc9d6184137ad81b31e889a7357afeae21c8a72f802c7696393784e6d0",
+      "python": "Python 3.14.10",
+      "classification": "qualified RED with actual wide parent"
+    },
+    {
+      "stage": "native-green-2",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-green-2.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "-only-testing:GlifiStudioMacTests/StudioStudyTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T13:09:25.658112+00:00",
+      "finishedUTC": "2026-11-29T13:09:59.281183+00:00",
+      "elapsedSeconds": 33.62,
+      "exitCode": 0,
+      "inputCount": 1040,
+      "inputFingerprint": "e44d91e2b1f463d3110b410a67a50706c680187c9f307bad2f4388d491fa92c8",
+      "inputsUnchanged": true,
+      "logSHA256": "0610562c16a294a65a2783e9137e43e64a22ed27538b044f752cce5721860f46",
+      "python": "Python 3.14.10",
+      "classification": "native pass; visual header overlap unresolved"
+    },
+    {
+      "stage": "native-green-3",
+      "command": [
+        "xcodebuild",
+        "test",
+        "-quiet",
+        "-workspace",
+        "GlifiStudio.xcworkspace",
+        "-scheme",
+        "GlifiStudio-macOS",
+        "-configuration",
+        "Debug",
+        "-destination",
+        "platform=macOS",
+        "-derivedDataPath",
+        "~/Library/Caches/GlifiStudio/study-349-layout/macOS",
+        "-resultBundlePath",
+        "~/Library/Caches/GlifiStudio/evidence/GS-VER-349/run-20261129-layout/native-green-3.xcresult",
+        "-only-testing:GlifiStudioMacTests/StudioWorkspaceTests",
+        "-only-testing:GlifiStudioMacTests/StudioStudyTests",
+        "CODE_SIGNING_ALLOWED=NO",
+        "COMPILATION_CACHE_ENABLE_CACHING=NO"
+      ],
+      "sourceCommit": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "startedUTC": "2026-11-29T13:12:11.430623+00:00",
+      "finishedUTC": "2026-11-29T13:12:46.512121+00:00",
+      "elapsedSeconds": 35.08,
+      "exitCode": 0,
+      "inputCount": 1040,
+      "inputFingerprint": "6dfa10e6defaf08fb9ec5ce76a38988a151960698460755cf1ae3420cc1c7231",
+      "inputsUnchanged": true,
+      "logSHA256": "58f66eb4bd70cbe986782812c7e08cba69e7fe7574df38e6d76c1942e9053cc3",
+      "python": "Python 3.14.10",
+      "classification": "native pass; corrected GUI separately checked"
+    },
+    {
+      "stage": "verify",
+      "command": [
+        "make",
+        "verify"
+      ],
+      "sourceCommit": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+      "startedUTC": "2026-11-29T13:16:44.003260+00:00",
+      "finishedUTC": "2026-11-29T13:28:12.937108+00:00",
+      "elapsedSeconds": 688.93,
+      "exitCode": 0,
+      "inputCount": 1040,
+      "inputFingerprint": "0ce3e214a5859dddb46aec292ae2c18ce06d176ba93f9399cd92bd480b3b6562",
+      "inputsUnchanged": true,
+      "logSHA256": "50850ad7b74eeff2840f29f0f93c5fe88244932b52e160471f4c49ed739cd772",
+      "python": "Python 3.14.10",
+      "classification": "complete macOS gate"
+    },
+    {
+      "stage": "packaging",
+      "command": [
+        "Scripts/check-app-store-packaging.sh",
+        "--macos-only"
+      ],
+      "sourceCommit": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+      "startedUTC": "2026-11-29T13:19:09.852109+00:00",
+      "finishedUTC": "2026-11-29T13:28:37.598677+00:00",
+      "elapsedSeconds": 567.75,
+      "exitCode": 0,
+      "inputCount": 1040,
+      "inputFingerprint": "0ce3e214a5859dddb46aec292ae2c18ce06d176ba93f9399cd92bd480b3b6562",
+      "inputsUnchanged": true,
+      "logSHA256": "26e2373bb9e7f943181685965e709af61b4e41a18f9ef6b01c18be5f760d0f9f",
+      "python": "Python 3.14.10",
+      "classification": "unsigned local macOS preflight"
+    }
+  ],
+  "native": {
+    "definitions": 203,
+    "runs": 523,
+    "failures": 0,
+    "skips": 0,
+    "runtimeWarnings": [
+      {
+        "issueType": "Runtime Warning",
+        "message": "Invalid view geometry: width is negative.",
+        "sourceURL": "Apps/macOS/Tests/StudioEvaluationTests.swift"
+      },
+      {
+        "issueType": "Runtime Warning",
+        "message": "Invalid view geometry: width is negative.",
+        "sourceURL": "Apps/macOS/Tests/StudioEvaluationTests.swift"
+      }
+    ],
+    "retainedFiles": 3098,
+    "retainedLogicalBytes": 69017410
+  },
+  "manual": {
+    "sourceFileSHA256": "cedb637b5f8cafacbdbcad68572db9b9c05b7ab963e63a8ba836c33c7db205bc",
+    "nativeStage": "native-green-3",
+    "visibleSheetPhysicalSize": [
+      2200,
+      1410
+    ],
+    "observations": [
+      "Sheet opens at1100pt with actual workspace button",
+      "Conclusion title, source heading and close button visible below navigation bar",
+      "Source A shows complete quote and final context",
+      "Closing source retains exact unsaved title and text",
+      "Source B identity and original text replace A consistently",
+      "Consulting does not select either support implicitly",
+      "Cancel closes unsaved synthetic draft"
+    ],
+    "projectInfoEqual": true,
+    "unchangedProjectFiles": [
+      {
+        "path": "Studio.glifi/manifest.json",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/objects/sha256/57/5786a1877b465bd01150452ccded9de202e06746e455f19ca6f3f8f6e378c874",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/objects/sha256/07/07f0c8eb622a607a3a62b5757bb2532831706893b5bff151f287320a12b80310",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/objects/sha256/d4/d450f82f78dae559e567d5ebe587b65b8788d4ea448edff4d9a5893477182b96",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/descriptors/sha256/26/26fae0d1a2e7b4457b9435cf761441c75ce93d548b8ec3ec4466781588667008.json",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/descriptors/sha256/83/833202c490ebda1b114f9f84a2371aa3456a80f1b9cbf0582af289e1199995db.json",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/artifacts/descriptors/sha256/25/2513431e0017628f19b8733123eb86d43b5b779826655f8bd3fc9fd2189e3a13.json",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/transactions/.writer.lock",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/sources/objects/sha256/67/67308c14c3dfaa099fe5b2c7e4b6d77985f4f85c02646f6d36b0219e0d58e9f4",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/sources/objects/sha256/c7/c70d1060d6e2826c37391b78c558a252b6a20bf5d18f9c5d8ede13ab3666cb87",
+        "equal": true
+      },
+      {
+        "path": "Studio.glifi/store/project.sqlite",
+        "equal": true
+      }
+    ],
+    "limitations": [
+      "Pointer resize and Window menu attempts did not demonstrate a size change",
+      "Programmatic native resize and .resizable contract are separately tested",
+      "No complete assistive technology audit"
+    ]
+  },
+  "limits": [
+    "Pointer resizing not qualified",
+    "No complete assistive technology audit or representative user study",
+    "iPadOS deferred"
+  ],
+  "localDossier": "GS-VER-349/run-20261129-layout"
+}

@@ -1,0 +1,24 @@
+{
+  "baseCheckpoint": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+  "baseFingerprint": "0ce3e214a5859dddb46aec292ae2c18ce06d176ba93f9399cd92bd480b3b6562",
+  "currentFingerprint": "22da33287998f7ce336bf2b630b45fcc3c561bb26c293b6600981c2207853a72",
+  "changedPaths": [
+    "CHANGELOG.md"
+  ],
+  "changes": {
+    "CHANGELOG.md": {
+      "beforeSHA256": "e10c4e0796f20f954537bb2f31ade3f542533db2f93d33a1da667640c4f4884a",
+      "afterSHA256": "3f4111ff5a623687ca924e58d2d9bcb9a4d92495b686ea48dfe7b34c59faeae8"
+    }
+  },
+  "allOtherInputsUnchanged": true,
+  "validation": {
+    "command": [
+      "make",
+      "quality-static"
+    ],
+    "exitCode": 0,
+    "logSHA256": "502301217a9a367943d7fa7bfd9c59c7eece60b391b4497b1b09025cc60e3b8d"
+  },
+  "functionalGatesReexecutedForNarrativeDelta": false
+}

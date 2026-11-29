@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "evidence": "GS-VER-348",
+  "baseCommit": "6d2a61fa7938d6403c045256b25f1a7332ca4fd8",
+  "inputManifest": "GS-VER-348-inputs.json",
+  "inputCount": 1039,
+  "fingerprintSHA256": "69c54e50d0cc4e0f570a048ecea19230e198c433c91ee7dc92e31e164c8729b8",
+  "inputsUnchanged": true,
+  "scope": "macOS",
+  "toolchain": {
+    "xcode": "27.2",
+    "appleSwift": "6.4.2",
+    "swiftLanguageMode": 6,
+    "swiftPMTools": "6.4",
+    "python": "3.14.10"
+  },
+  "stages": [
+    {
+      "name": "bdd-list",
+      "command": [
+        "make",
+        "test-bdd-list"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.126,
+      "log": "bdd-list.log"
+    },
+    {
+      "name": "bdd-dev",
+      "command": [
+        "make",
+        "test-bdd-dev",
+        "BDD_SELECT=TextQuery.feature:20"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 112.196,
+      "log": "bdd-dev.log"
+    },
+    {
+      "name": "bdd-complete",
+      "command": [
+        "make",
+        "test-bdd"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 144.496,
+      "log": "bdd-complete.log"
+    },
+    {
+      "name": "verify-macos",
+      "command": [
+        "make",
+        "verify"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 731.336,
+      "log": "verify-macos.log"
+    }
+  ],
+  "inheritedFilters": {
+    "CUCUMBER_TAGS": "@glifi-refinement-never-match",
+    "CUCUMBER_SCENARIOS": "Features/Absent.feature:1"
+  },
+  "targetedBDD": {
+    "scenarios": 1,
+    "steps": 6
+  },
+  "completeBDD": {
+    "features": 18,
+    "scenarios": 824,
+    "steps": 3367
+  },
+  "scriptRegression": {
+    "newMethods": 3,
+    "redFailures": 11,
+    "finalMethodsPassed": 19,
+    "finalDurationSeconds": 3.172
+  },
+  "profileRegression": {
+    "casesPassed": 6,
+    "sha256": "72ee6646abe7290fccbd60b7df67f5a16abeb334725b928d2028b2f35f0689b6",
+    "path": "$HOME/Library/Caches/GlifiStudio/tools/bdd/environment.zsh"
+  },
+  "independentOracles": {
+    "numericalLines": 248,
+    "binary64Cases": 64,
+    "skipped": false
+  },
+  "pdfA2u": {
+    "conformantExports": 2,
+    "skipped": false
+  },
+  "kitCLIParity": {
+    "operations": 165,
+    "completeComparisons": 330
+  },
+  "macOSTestSummary": {
+    "result": "Passed",
+    "totalTestCount": 203,
+    "passedTests": 203,
+    "failedTests": 0,
+    "skippedTests": 0
+  },
+  "staticPython310Audit": {
+    "pythonFilesParsed": 45,
+    "embeddedBlocksParsed": 11,
+    "grammarVersion": "3.10",
+    "obviousNewerAPIsFound": false,
+    "runtimePython310Tested": false
+  },
+  "diagnostics": [
+    "IDELaunchSession completion-handler warning",
+    "Any Mac placeholder operatingSystemVersion warning"
+  ],
+  "cachePolicy": {
+    "reusableCacheRetained": true,
+    "explicitCallerOverridesRespected": true,
+    "perRunTemporariesRemovedByEntryPoints": true
+  },
+  "limitations": [
+    "No iPadOS or distribution verification",
+    "No manual GUI or accessibility audit",
+    "Python 3.10 compatibility audit is static; executed runtime is Python 3.14.10"
+  ]
+}

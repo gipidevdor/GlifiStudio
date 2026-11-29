@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "evidence": "GS-VER-350",
+  "sourceHEAD": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+  "baseManifest": "GS-VER-349-inputs.json",
+  "baseManifestSHA256": "48900180a8880ac8c1d00c3fb9b4a64f3e9ff05c21fd944c707a3b0b79f6e5bf",
+  "fingerprintSHA256": "7e3790e052065781276ea35e8789135b7ca3dcd983b6b1824ab4bbfdad702e54",
+  "inputCount": 1040,
+  "changedFiles": {
+    "CHANGELOG.md": {
+      "beforeSHA256": "e10c4e0796f20f954537bb2f31ade3f542533db2f93d33a1da667640c4f4884a",
+      "afterSHA256": "3f4111ff5a623687ca924e58d2d9bcb9a4d92495b686ea48dfe7b34c59faeae8",
+      "beforeMode": "0o644",
+      "afterMode": "0o644"
+    },
+    "Scripts/verify.sh": {
+      "beforeSHA256": "79b5d390647d201778bf05e717c9fca32ba339260a32f073dce231bc9ca4d413",
+      "afterSHA256": "3e380387fb714e51954bc3cad9568ffca79fde72f43d9af398ec3d10254acfb9",
+      "beforeMode": "0o755",
+      "afterMode": "0o755"
+    },
+    "docs/tracciabilita.md": {
+      "beforeSHA256": "3a57a12f707e0ba4e9d0695c5de759f43a5319c44d03f09192ac819e2101d7b7",
+      "afterSHA256": "505d0a32fd6b4df0936041093a8ab3b7d2c70c619c0d292265ca3103b5bc8fc9",
+      "beforeMode": "0o644",
+      "afterMode": "0o644"
+    }
+  },
+  "scope": "macOS",
+  "command": [
+    "make",
+    "verify"
+  ],
+  "status": "finished",
+  "exitCode": 0,
+  "durationSeconds": 564.458,
+  "sourceInputsUnchanged": true,
+  "allWorkingFilesUnchanged": true,
+  "sourceHEADUnchanged": true,
+  "scriptMethodsPassed": 19,
+  "negativeExitStatusChecks": {
+    "expectedExitStatus": 3,
+    "beforeAcceptedStatuses": [
+      0,
+      3,
+      7,
+      143
+    ],
+    "afterAcceptedStatuses": [
+      3
+    ],
+    "fragments": 2,
+    "fragmentExecutionsBeforeAndAfter": 16,
+    "scope": "Actual extracted gate fragments with stub exit statuses; not a mutation of the complete gate"
+  },
+  "bdd": {
+    "features": 18,
+    "scenarios": 824,
+    "steps": 3367
+  },
+  "macOS": {
+    "result": "Passed",
+    "totalTestCount": 203,
+    "passedTests": 203,
+    "failedTests": 0,
+    "skippedTests": 0
+  },
+  "restoreVerification": {
+    "bundleVerified": true,
+    "isolatedRestorePassed": true,
+    "restoredHEAD": "f91bd7ffdac4fe168c4e9a0b20e9ed76e4e48263",
+    "workingPatchByteIdentical": true,
+    "untrackedFilesRestored": 3,
+    "bundleSHA256": "187c3f6980765b5ed6c750e75c7edcf23ec2fc9aa2cfc9d2f7b06d3355823310",
+    "temporaryRestoreAllocatedBytesRemoved": 42213376
+  },
+  "gitAdministrationArchive": {
+    "purpose": "Preserve local objects, pseudorefs and reflogs before expiration",
+    "sha256": "4d9f608183aec2045a75d85eb7c0a2de69c6acf377f556aba8de4207bf9a4e58",
+    "archiveBytes": 9549514,
+    "fsckExitCode": 0
+  },
+  "remoteBefore": {
+    "heads": {
+      "refs/heads/build/bdd-runner-preflight": "ddda04211a7b0c05f6344568a09959380e9995c9",
+      "refs/heads/main": "a39c4677bdfc4c2bfc6660fd9aea982f7f3284c9"
+    },
+    "visibility": "public",
+    "defaultBranch": "main",
+    "pullRequestRefsReadOnly": 45
+  },
+  "logSHA256": {
+    "script-tests.log": "b782f86766de89df50d6140b1564a952052070467ab744be4c7b3341802ddd99",
+    "quality-static.log": "c9e58bb79747c7cf9198b213df7404d0e8edee595195cf8d735faa6e4923f113",
+    "verify-macos.log": "393b40850e7a82acd616627dbb5d4e36012e6670e6c54401ba29c24735c9cf27",
+    "status-fragment-reproduction.json": "b137eea38b6ce09d1a9eeedec197cc1964aa4325994c6f526ccc9384d72770a4"
+  },
+  "publicationRecord": "~/Library/Application Support/GlifiStudio/GitBackups/main-reset-20261129T134537Z/rewrite-map.json"
+}

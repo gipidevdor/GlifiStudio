@@ -1,0 +1,320 @@
+{
+  "schema": "studio.glifi.verification-evidence",
+  "schemaVersion": 1,
+  "evidenceID": "GS-VER-346",
+  "status": "passed-automatic-macos-with-runtime-diagnostics",
+  "sourceCommit": "dcc2af1fcd2b4d782ad02704a8fad7c6ba3496f1",
+  "profile": "macOS",
+  "inputCount": 1037,
+  "inputFingerprint": "642dd86a0d07a4f79a3683b5a721e3d7c9cba8ea379056e1de59cbbc4479ee2b",
+  "inputsManifest": "GS-VER-346-inputs.json",
+  "excluded": [
+    "docs/evidenze/**",
+    "appunti-1.txt",
+    "appunti 2.txt"
+  ],
+  "environment": {
+    "Xcode": "27.2",
+    "AppleSwift": "6.4.2",
+    "languageMode": "6",
+    "SwiftPMTools": "6.4",
+    "Python": "Python 3.14.10",
+    "veraPDF": "1.30.4"
+  },
+  "finalGate": {
+    "command": [
+      "make",
+      "verify"
+    ],
+    "profile": "macOS",
+    "stage": "verify",
+    "sourceCommit": "dcc2af1fcd2b4d782ad02704a8fad7c6ba3496f1",
+    "startedUTC": "2026-11-28T13:47:03.956474+00:00",
+    "finishedUTC": "2026-11-28T13:59:06.480416+00:00",
+    "exitCode": 0,
+    "elapsedSeconds": 722.52,
+    "inputCount": 1037,
+    "inputFingerprint": "642dd86a0d07a4f79a3683b5a721e3d7c9cba8ea379056e1de59cbbc4479ee2b",
+    "inputsUnchanged": true,
+    "gatePython": "Python 3.14.10",
+    "logSHA256": "24f8acc75509e93f99d58efe5fc3c4fac6c00a72e29e26e81120ba0389a9b525"
+  },
+  "bdd": {
+    "featureCount": 18,
+    "expandedScenarios": 823,
+    "passedSteps": 3361,
+    "studyScenarios": 28,
+    "studyPassedSteps": 97,
+    "publicVariants": 194,
+    "publicCases": 631,
+    "supplementalCases": 192,
+    "workflows": 7,
+    "newScenarioLines": [
+      106,
+      114,
+      122
+    ],
+    "previousScenarioMetadataPreserved": true
+  },
+  "developmentCycle": {
+    "red": {
+      "command": [
+        "make",
+        "test-bdd-dev",
+        "BDD_SELECT=StudyWorkflow.feature:106,StudyWorkflow.feature:114,StudyWorkflow.feature:122"
+      ],
+      "profile": "macOS",
+      "stage": "red",
+      "sourceCommit": "350594fdb0ada5a4ffb6df20df87d5780e7fae2f",
+      "startedUTC": "2026-11-28T13:29:33.389515+00:00",
+      "finishedUTC": "2026-11-28T13:31:24.057992+00:00",
+      "exitCode": 2,
+      "elapsedSeconds": 110.67,
+      "inputCount": 1037,
+      "inputFingerprint": "239243b94c54e6bdc44ba0af56739a3df93d9b6cf3061f89c435d5aa30cdeda7",
+      "inputsUnchanged": true,
+      "logSHA256": "584c5ffeb6ff82962097a6e11cd42b16007b9d509a2c4e8cf46b3cfb4ea975d7"
+    },
+    "green": {
+      "command": [
+        "make",
+        "test-bdd-dev",
+        "BDD_SELECT=StudyWorkflow.feature:106,StudyWorkflow.feature:114,StudyWorkflow.feature:122"
+      ],
+      "profile": "macOS",
+      "stage": "green",
+      "sourceCommit": "350594fdb0ada5a4ffb6df20df87d5780e7fae2f",
+      "startedUTC": "2026-11-28T13:37:20.114782+00:00",
+      "finishedUTC": "2026-11-28T13:38:03.965222+00:00",
+      "exitCode": 0,
+      "elapsedSeconds": 43.85,
+      "inputCount": 1037,
+      "inputFingerprint": "012e5bcb8cacf0356250c08ecb1072a0b55bdde762ae21b40b5be684d9b3fd66",
+      "inputsUnchanged": true,
+      "logSHA256": "ee51408a81e9c48bbb3da92bbd5de7b250bf1ed57f3677cb63d42154eaa1c9b4"
+    },
+    "bdd": {
+      "command": [
+        "make",
+        "test-bdd"
+      ],
+      "profile": "macOS",
+      "stage": "bdd",
+      "sourceCommit": "350594fdb0ada5a4ffb6df20df87d5780e7fae2f",
+      "startedUTC": "2026-11-28T13:38:39.247214+00:00",
+      "finishedUTC": "2026-11-28T13:40:51.379926+00:00",
+      "exitCode": 0,
+      "elapsedSeconds": 132.13,
+      "inputCount": 1037,
+      "inputFingerprint": "012e5bcb8cacf0356250c08ecb1072a0b55bdde762ae21b40b5be684d9b3fd66",
+      "inputsUnchanged": true,
+      "logSHA256": "e8acf4fa454a2ff84f80d66dd4605792574c279fc725f76d8922720c63a6d15e"
+    },
+    "quality": {
+      "command": [
+        "make",
+        "quality-static"
+      ],
+      "profile": "macOS",
+      "stage": "quality",
+      "sourceCommit": "dcc2af1fcd2b4d782ad02704a8fad7c6ba3496f1",
+      "startedUTC": "2026-11-28T13:46:33.076852+00:00",
+      "finishedUTC": "2026-11-28T13:46:39.637607+00:00",
+      "exitCode": 0,
+      "elapsedSeconds": 6.56,
+      "inputCount": 1037,
+      "inputFingerprint": "642dd86a0d07a4f79a3683b5a721e3d7c9cba8ea379056e1de59cbbc4479ee2b",
+      "inputsUnchanged": true,
+      "gatePython": "Python 3.14.10",
+      "logSHA256": "fbe732c877a405355755f2b442fa4abb4a8e0c862ff0382f74fa92ee27bc40eb"
+    }
+  },
+  "priorGateAttempts": [
+    {
+      "record": "verify-license-blocked",
+      "result": {
+        "command": [
+          "make",
+          "verify"
+        ],
+        "profile": "macOS",
+        "stage": "verify",
+        "sourceCommit": "d0d25cbaa7790ac789eb75b073a7c0434e683b63",
+        "startedUTC": "2026-11-28T13:41:32.243520+00:00",
+        "finishedUTC": "2026-11-28T13:41:33.114930+00:00",
+        "exitCode": 2,
+        "elapsedSeconds": 0.87,
+        "inputCount": 1037,
+        "inputFingerprint": "012e5bcb8cacf0356250c08ecb1072a0b55bdde762ae21b40b5be684d9b3fd66",
+        "inputsUnchanged": true,
+        "logSHA256": "d302347c304da0fff522b87a95575227ad55bdb86364f46cdf4c0a8d1036f97e"
+      },
+      "qualifiesAsFullGate": false
+    },
+    {
+      "record": "verify-python-blocked",
+      "result": {
+        "command": [
+          "make",
+          "verify"
+        ],
+        "profile": "macOS",
+        "stage": "verify",
+        "sourceCommit": "02f80403674986067c1545ebfa3e922971039bfb",
+        "startedUTC": "2026-11-28T13:42:55.260952+00:00",
+        "finishedUTC": "2026-11-28T13:43:05.842634+00:00",
+        "exitCode": 2,
+        "elapsedSeconds": 10.58,
+        "inputCount": 1037,
+        "inputFingerprint": "0947a3c9a1821627935a80a1a391f9fa7653ecf500d404f0507c75af8552c5ae",
+        "inputsUnchanged": true,
+        "logSHA256": "52ad48271213c1dcaa0d94ca326fc2738de086e248fa57d200bd68ca3ad8f07a"
+      },
+      "qualifiesAsFullGate": false
+    },
+    {
+      "record": "verify-dependency-contract-blocked",
+      "result": {
+        "command": [
+          "make",
+          "verify"
+        ],
+        "profile": "macOS",
+        "stage": "verify",
+        "sourceCommit": "02f80403674986067c1545ebfa3e922971039bfb",
+        "startedUTC": "2026-11-28T13:44:12.367296+00:00",
+        "finishedUTC": "2026-11-28T13:44:25.395318+00:00",
+        "exitCode": 2,
+        "elapsedSeconds": 13.03,
+        "inputCount": 1037,
+        "inputFingerprint": "0947a3c9a1821627935a80a1a391f9fa7653ecf500d404f0507c75af8552c5ae",
+        "inputsUnchanged": true,
+        "gatePython": "Python 3.14.10",
+        "logSHA256": "c45acb227d387b4597cd7eddbe8ef234ba0ec4770b316fc3632fc0420809986a"
+      },
+      "qualifiesAsFullGate": false
+    }
+  ],
+  "packageTests": {
+    "coreDefinitions": 823,
+    "kitDefinitions": 205,
+    "bddDefinitions": 132,
+    "allPassed": true
+  },
+  "parity": {
+    "reviewedAPIDeclarations": 3224,
+    "operations": 165,
+    "completeResultComparisons": 330,
+    "sharedTextFixtures": 63,
+    "textCLIChecks": 196,
+    "processKillRecoveryCheckpoints": 22
+  },
+  "oracles": {
+    "numericRows": 248,
+    "fractionCases": 64,
+    "lexicalPresenceProvesAssertionUsage": false
+  },
+  "native": {
+    "result": "Passed",
+    "definitions": 196,
+    "parameterizedDefinitions": 36,
+    "argumentExecutions": 354,
+    "executions": 514,
+    "executionResults": {
+      "Passed": 514
+    },
+    "failed": 0,
+    "skipped": 0,
+    "runtimeWarningRecords": 2,
+    "evaluationRuntimeWarningNodes": 2,
+    "warningUniqueMessages": [
+      "Invalid view geometry: width is negative."
+    ],
+    "warningCountingRule": "Modern summary records and detailed Runtime Warning nodes; legacy aggregate counts not added."
+  },
+  "nativeArchive": {
+    "bundle": "native.xcresult",
+    "fileCount": 2938,
+    "logicalBytes": 69320892,
+    "perFileCopyManifest": "native-copy-verification.json",
+    "perFileCopyManifestSHA256": "df749e54f3a83de340caf9fd2df6c1e3075b00eed71b4c9155a1596d645b4c57",
+    "note": "The digest identifies the copy-verification JSON, not a serialization of the result bundle."
+  },
+  "pdfa": {
+    "gateDetection": "skipped-validator-not-on-default-path",
+    "separateRequiredValidation": "passed",
+    "validator": "veraPDF 1.30.4",
+    "flavour": "PDF/A-2u",
+    "pdfCount": 2,
+    "elapsedSeconds": 1.39,
+    "files": {
+      "verify-report-long.pdf": "f1cdf1e58d55b2afdc33a0033c40a7038d5aa4989464b4cd97c316622f288f09",
+      "verify-report.pdf": "d70053fe21bd9241521e49624220d44da1a24426f8dad4d21e19dc3735352294"
+    },
+    "capturedOriginalsByteIdentical": true,
+    "regenerated": false
+  },
+  "productionScope": {
+    "baselineCommit": "350594fdb0ada5a4ffb6df20df87d5780e7fae2f",
+    "currentCommit": "dcc2af1fcd2b4d782ad02704a8fad7c6ba3496f1",
+    "checkedPrefixes": [
+      "Apps",
+      "Packages/GlifiCore/Sources"
+    ],
+    "fileCount": 274,
+    "allTrackedBytesUnchanged": true,
+    "filesFingerprint": "bcc12fd8c40b09dcd0cb5d654f23bed4ba3325242637af79efe5a923ae693fd4"
+  },
+  "packaging": {
+    "localAppStorePreflightRepeated": false,
+    "finalHeadCIAndAppStorePreflightRequiredBeforeMerge": true,
+    "submissionPerformed": false
+  },
+  "cleanup": {
+    "cacheAllocatedKiB": 2717568,
+    "temporaryAllocatedKiB": 688,
+    "totalAllocatedKiB": 2718256,
+    "cacheRemoved": true,
+    "temporaryRemoved": true,
+    "externalLockInodePreserved": true
+  },
+  "cumulativeCleanup": {
+    "priorEvidence": "GS-VER-345",
+    "priorAllocatedKiB": 14720840,
+    "currentAllocatedKiB": 2718256,
+    "totalAllocatedKiB": 17439096,
+    "measurement": "Allocated KiB measured with du; not net APFS free space."
+  },
+  "limitations": [
+    "Two geometry warning events remain in the native Evaluation runner; the cause is not qualified as exclusively external to the product.",
+    "Headless BDD does not attest GUI scrolling or assistive interaction.",
+    "Full VoiceOver, Voice Control, Full Keyboard Access, contrast, pseudolanguage, RTL and representative-user usability audits are not attested.",
+    "No iPadOS verification or G4/G5 promotion.",
+    "Bundle verification does not attest secure state restoration at runtime."
+  ],
+  "localEvidenceDirectory": "GS-VER-346/run-20261128-bdd",
+  "artifactSHA256": {
+    "red.log": "584c5ffeb6ff82962097a6e11cd42b16007b9d509a2c4e8cf46b3cfb4ea975d7",
+    "red-run.json": "085369e2870f81780de51b61847023729b38cdd441b32917b993558ff1ef76b1",
+    "green.log": "ee51408a81e9c48bbb3da92bbd5de7b250bf1ed57f3677cb63d42154eaa1c9b4",
+    "green-run.json": "d7ce0d5dd9374faa1739f331c1561c91e867b7eda298c2d2a945d0d6919df268",
+    "green-cucumber.json": "2febfc63a5aeeeabeb6517c3571cbcec241d7ecb81339d492ef21591accaf27e",
+    "bdd.log": "e8acf4fa454a2ff84f80d66dd4605792574c279fc725f76d8922720c63a6d15e",
+    "bdd-run.json": "bc1a03c493706c3db758239076a93763fa031f9a543e528acde7959860d4cf3a",
+    "bdd-cucumber.json": "1316237f9b1f1684c9f3f4ba03ca054afbe8e739dda83c0a2989dd4add973700",
+    "quality.log": "fbe732c877a405355755f2b442fa4abb4a8e0c862ff0382f74fa92ee27bc40eb",
+    "quality-run.json": "fd3e925d85f3941579d79c5d586862bbc54dc3d4687429965da6f9612055e5c6",
+    "verify.log": "24f8acc75509e93f99d58efe5fc3c4fac6c00a72e29e26e81120ba0389a9b525",
+    "verify-run.json": "27d2251022743965bb02ed8e0a9057e4bfd27994cec56cb7f8fa89d9bbc830db",
+    "verify-cucumber.json": "27eace5496cc206a4fd4e875594e70c522e43cfac093bce656a52790502a0f4a",
+    "pdfa-required-run.json": "9f4721f0f0ad83febb960f030af9d66d98fcb50f6afab2f10aec08137baf0834",
+    "pdf-byte-copy-verification.json": "898f6c8b73ad2f40e5db01400f4e0a5dbdecede297d1bf4f6eecc9019ccd3005",
+    "native-counts.json": "7e27348f855d8b51259b57efc2d5ed0c121a7d6e12c0756e47210b776dfc8f50",
+    "native-summary.json": "cefeb136f940f348726cc8743d9ec5012dc519a22b5b28d07d7b98e1c6eb6339",
+    "native-tests.json": "fd82c01e9bff608140f35830745a9bc3d64a5412e7b3e046d3973712a60e0f4b",
+    "native-test-details-evaluation.json": "3a7d2182478c2735f19a2253736576bfe5d35ca76ae6d73c4ce362f5f95bdf33",
+    "native-copy-verification.json": "df749e54f3a83de340caf9fd2df6c1e3075b00eed71b4c9155a1596d645b4c57",
+    "cleanup-final.json": "bfa6bb97f5983b215779b30d3837a301ed9cb0a4e6627d1bc7380afe77fbf436",
+    "production-input-identity.json": "f873aa984be3e0af37962d5122ab2828f1e17092a96d96d9baf5b86d2f280b4d"
+  }
+}

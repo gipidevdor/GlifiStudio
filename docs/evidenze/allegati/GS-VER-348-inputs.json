@@ -1,0 +1,4167 @@
+{
+  "baseCommit": "6d2a61fa7938d6403c045256b25f1a7332ca4fd8",
+  "fingerprintSHA256": "69c54e50d0cc4e0f570a048ecea19230e198c433c91ee7dc92e31e164c8729b8",
+  "exclusions": [
+    "docs/evidenze/**",
+    "appunti-1.txt",
+    "appunti 2.txt"
+  ],
+  "files": {
+    ".editorconfig": {
+      "sha256": "426d0c2d25e6bcfb679f56032b79ac1f1965d1fc2024aa5e731c1df6ce6aa943",
+      "mode": "0o644"
+    },
+    ".gitattributes": {
+      "sha256": "128511ca6a941a4dc303d112817f3ddfa6fa264772bea35ae6a8152b48d57d37",
+      "mode": "0o644"
+    },
+    ".github/CODEOWNERS.template": {
+      "sha256": "336713368e7bb089451672023909be1abeae676b0faf9bf466c09a6bb1bd1c45",
+      "mode": "0o644"
+    },
+    ".github/ISSUE_TEMPLATE/architecture.yml": {
+      "sha256": "29ec09b629e33b85d0a6393a29aa49c1412cd91c69e26b651fbbdcbd90fb51a3",
+      "mode": "0o644"
+    },
+    ".github/ISSUE_TEMPLATE/bug.yml": {
+      "sha256": "ec41146f633c71e7851e460f4746c4a8ec9a170e003bb64d669b653ef62133f1",
+      "mode": "0o644"
+    },
+    ".github/ISSUE_TEMPLATE/config.yml": {
+      "sha256": "7e60b80d11bbe327f23a9560e59292f4e106b6dea40446fbed00a55d2205f434",
+      "mode": "0o644"
+    },
+    ".github/ISSUE_TEMPLATE/documentation.yml": {
+      "sha256": "9ac130ca608cfce91908e8e83964d3fa1131cc250fde8c98c6cb6fec686af874",
+      "mode": "0o644"
+    },
+    ".github/ISSUE_TEMPLATE/feature.yml": {
+      "sha256": "bea5ca1b895da5582adbe2fe8477f858758a4481410de42c7844fa8c8c961f1e",
+      "mode": "0o644"
+    },
+    ".github/PULL_REQUEST_TEMPLATE.md": {
+      "sha256": "de25cd0ab8b5adce3ae8f05e7a7ac923e7d18aea246f77f3ace9118cad4c51d8",
+      "mode": "0o644"
+    },
+    ".github/dependabot.yml": {
+      "sha256": "51a19b50137c592411ffca2115e31e236716a11ead8f715cc5bb4ae764236ccf",
+      "mode": "0o644"
+    },
+    ".github/workflows/app-store.yml": {
+      "sha256": "e6ffc46a84d6992c630f7254237ba2b511ac2e518bf70328674268ae9db5c0ee",
+      "mode": "0o644"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "7d3d2124ac7c81d6b88e72487c320b7e642b669e1ebc1fb68a33305e397c6d38",
+      "mode": "0o644"
+    },
+    ".gitignore": {
+      "sha256": "d4ac324cead16382242d561aafe54100df60ef09aa7b795e1a026ca71a9e0276",
+      "mode": "0o644"
+    },
+    ".swift-format": {
+      "sha256": "c538e302a87021a1adf6913da8b3d697243fc3d4e07f6c17e006343e460a815e",
+      "mode": "0o644"
+    },
+    "AGENTS.md": {
+      "sha256": "b26519d8ff139dda85f6e0bf08ebde124d07d477ac6e9b5f88890d26ffba1481",
+      "mode": "0o644"
+    },
+    "Apps/Shared/GlifiStudioDocument.swift": {
+      "sha256": "28276a600f344d702a08cd2dc659ce022686f60ed3f66c494701f10dadd70015",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-iPadOS-1024.png": {
+      "sha256": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-128.png": {
+      "sha256": "7da94d8cc0361a1d8fa2f40f673a72a31de83713e6f68d63d5a382b1affffdea",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-128@2x.png": {
+      "sha256": "dee40571ba25bde3976b7e0b6cef3f5eb5ec4cb2796ec459ce66ed8dc6019aa4",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-16.png": {
+      "sha256": "269eeb9d57cdaa0848457538099bc383115b4c5079e7def568a46e04bf9039cc",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-16@2x.png": {
+      "sha256": "1a891eb428c3a2cf5bac4fb3233401dd9870a49019bdc2cace27d6d54c126946",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-256.png": {
+      "sha256": "dee40571ba25bde3976b7e0b6cef3f5eb5ec4cb2796ec459ce66ed8dc6019aa4",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-256@2x.png": {
+      "sha256": "b54f304ab20fb2c03b0c4729926a6e26fe138fc9d567e457bdc43eababd5e443",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-32.png": {
+      "sha256": "1a891eb428c3a2cf5bac4fb3233401dd9870a49019bdc2cace27d6d54c126946",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-32@2x.png": {
+      "sha256": "90ec675eb4ac9121de21930cc9dbf82194561c1a9bc63ca98d675919ac6aae6d",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-512.png": {
+      "sha256": "b54f304ab20fb2c03b0c4729926a6e26fe138fc9d567e457bdc43eababd5e443",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-macOS-512@2x.png": {
+      "sha256": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "sha256": "16c3034020e7752274edb57e5e0ae0cef501c71cdafa0fae96043d8a103714ba",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Assets.xcassets/Contents.json": {
+      "sha256": "f5fb0e1f3a8142892ed092efb5955c1c2cc537003a89ad7bbdb9dade7fe8985f",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/InfoPlist.xcstrings": {
+      "sha256": "221102ee5b52f3f8006fd899ea97302e7729c4a55e771625cd90f23c21482ac9",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/Localizable.xcstrings": {
+      "sha256": "2d4cc5ed30e1e8971592f8bd24fc0fd168b45207aaa0bb53c75dc850d69167cf",
+      "mode": "0o644"
+    },
+    "Apps/Shared/Resources/PrivacyInfo.xcprivacy": {
+      "sha256": "0fc909b3844f0d2d86f053362d5ca3088fc8fe5f9883d0b895c407a5fbcafb68",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioCodingView.swift": {
+      "sha256": "0411ef1d767c6d4c87dcae145141b12582a3d3b1f7cc675bb0a51a75f6fff974",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioFactorAudioGraph.swift": {
+      "sha256": "e9e4c0a8f19ebd429cdc7cc12bc201308d7ceaad5b13c2b6efa750141f708db9",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioHomeModel.swift": {
+      "sha256": "1a62b7405923eacc2fca57e40c0776911da01b3b645a69dd3595c1fd801f52cc",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioHomeView.swift": {
+      "sha256": "eaec7dac4603119cd195a9cacd2c38ba281d94a488b4a63fdb281fef50f52eaa",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioLocalization.swift": {
+      "sha256": "37574c498b640ac880a36c503e3b57880c6259e155dae2f991c4afc122c5919f",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioPlotSeries.swift": {
+      "sha256": "72593e4782a9de76edc91ada14ad707c40871eff9c9156425d4a0575ec17da8b",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioVisualExportPreparation.swift": {
+      "sha256": "96ede4d504ef420e9ece6f8a3c141580a051924fad15b360754b03e85bead2c1",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioVisualizationView.swift": {
+      "sha256": "8777a0f403bd6fe41113112c33cc074eda63db52f82db1e4b6fe7d149f06a4eb",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioWorkspaceCommands.swift": {
+      "sha256": "a1203232c0558cf26b7cea785663866ee640e2a754f7dc2c0ef8390f685901a5",
+      "mode": "0o644"
+    },
+    "Apps/Shared/StudioWorkspaceNavigation.swift": {
+      "sha256": "7994cd44fc6f35bfa7e44f4ff0c3ddbd4fa808036c83f4b91b55df3c06c8be6a",
+      "mode": "0o644"
+    },
+    "Apps/iPadOS/GlifiStudioPadApp.swift": {
+      "sha256": "01200ef367b032ad57c63f81579b36d41352dc6072fe05cadf9336d45d1de97f",
+      "mode": "0o644"
+    },
+    "Apps/macOS/GlifiStudioMacApp.swift": {
+      "sha256": "1adaf897cab49d2b882a7a4c63264cdb6e8fa399f67ed9d07c0231e56fe1d1f1",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioAdvancedAnalysisModel.swift": {
+      "sha256": "2c512847f41d331b7faea76b228c9ebf794668bd1b392474834b4af28994f39b",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioAdvancedAnalysisView.swift": {
+      "sha256": "dc805938479dbefe1bdaf1077ff69ba0cfef5b11e327b0422613318596420051",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioCoreMethodRoute.swift": {
+      "sha256": "cf88eb8ffa1066854521716048440f9066b95e098cdc49f56bcbf4d14d81dcf0",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioCorpusMethodsModel.swift": {
+      "sha256": "65cf23d2a172c38f6da7fe04a10b6befc9a6e38d62721b09fc3e0b5a31e05c10",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioCorpusMethodsView.swift": {
+      "sha256": "ed069b3142cf292817f09267765f829581ceddfd7c3884e19a6cbbe89d8c0e3f",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioEvaluationModel.swift": {
+      "sha256": "1518b9e295ca98dbdd666bd5d2af840dd5b87394f8f4cc31aee3810ff4de038f",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioEvaluationView.swift": {
+      "sha256": "9c35fdedc9e262f40e30db2b7a4bcc17c9a7b00e8c26a0ad3674c18f4cd74bf9",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioKHLanguageModel.swift": {
+      "sha256": "c3455888325b2ca199919ea82c0061102cc8d5beb329f0ec7dac9f74744a3707",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioKHLanguageView.swift": {
+      "sha256": "e819a6b5b0ce48f0bb8a3fb24ccb0fcd4049d5794567d07e3fe09d9ef6bb5924",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioKHMatrixModel.swift": {
+      "sha256": "9be19eadf34327ba231e5c9d616a0689bfbac1cab9d94fca14472ee6dc99e6ed",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioKHMatrixView.swift": {
+      "sha256": "843c1d39c5d5c3883960d4f2c59364daa088cf512d24ea0b57fcb6eb0392463b",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioKeynessView.swift": {
+      "sha256": "c5bf4c6849d1dd21022cae191f42e973b76c05df2d6c173298500d60985e47ff",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioLexicalLawsView.swift": {
+      "sha256": "57168022dd28edd72e2d573a1071a754be6da91b8061007fe3371ae6c9ec33bc",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioLinguisticModel.swift": {
+      "sha256": "2cfef8a6e1bcbc9b690d193546acfd615ce3bd918bc5533c4e4fa172e1009df6",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioLinguisticView.swift": {
+      "sha256": "b8703ff9950388bd4289f7781d80c7b24dc44283516bc4bd278cdccf972249d1",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioMacRuntimeMonitor.swift": {
+      "sha256": "11229f4f02eabbf8742b4af1b070f3097f52cdfa17ea71a334851e7795662339",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioOperatorsModel.swift": {
+      "sha256": "fac3bb52065569bcabc28baf2a853bbddf27b157eaa1ee0536feefc53ffc22b9",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioOperatorsView.swift": {
+      "sha256": "8956fe501fc93ad950d3502dc9bdf10bdffc93ad6eded1969e7d4b3763d9425d",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioResearchModel.swift": {
+      "sha256": "a10539c75a7b040f7127a9aa5d10b289c7d484b2dca51fa0805f059fce5fe450",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioResearchView.swift": {
+      "sha256": "2b5d7291df71dbe6ccd1ef87629f4250e699884d8bbb3d82bcd12fe0a48ab346",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioSourceLookup.swift": {
+      "sha256": "db90c0a69b575a88c5a245d107fac4323683d8e393727167c5c7c7c09a98940e",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioStatisticsModel.swift": {
+      "sha256": "6154e63442913aa50544f4a2d309345615c20a7a0d7765df12cd3fbe04c1f108",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioStatisticsView.swift": {
+      "sha256": "cd499d9514b89c7c5719d2209853fa3fdc739522353736cdd9307d467d7aa433",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioStudyModel.swift": {
+      "sha256": "c9aedfbdebfce586829fe6f553649dffc54c435eee9c3fd1993b51eaf79dbcae",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioStudyNativeReaders.swift": {
+      "sha256": "4832736c511ec768ba60c2864920b87060c55f3d1896ca36cf027a4ab0f149cb",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioStudyView.swift": {
+      "sha256": "7661a010450e734982a68e7bad3978bfbc9ecd5b559e8670f96be99376f44bbb",
+      "mode": "0o644"
+    },
+    "Apps/macOS/StudioTextAnalysisView.swift": {
+      "sha256": "507b79354c4671bd45ff61170536c517932171f82aa68e766e748ee70d5a0d8e",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioAdvancedAnalysisTests.swift": {
+      "sha256": "38d1c8897cb6564a1471312e861541a8c56b397b279d1100ef81e2b11bc75fef",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioCorpusMethodsTests.swift": {
+      "sha256": "606e51c3639c8254a5111cbfebd027514ba38b891659c4b245e659aad11cda0a",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioCorpusPresentationTests.swift": {
+      "sha256": "40850979f726ec3037c37985e8bd0de03eaa51588f8099918093bd8877571973",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioDocumentLifecycleTests.swift": {
+      "sha256": "833b8200d42604d8bd428d56076904f9b9c08bcaa009330dc271d09d8f383d8c",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioEvaluationTests.swift": {
+      "sha256": "e82fc8d2af52868b4859c88b4422e605a6eeb3fb0750bff3f9b05eb41c37c029",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioFactorAudioGraphTests.swift": {
+      "sha256": "b8db86def35b8b371dcc06ba0facd6e647b044471d721e32a9aaff8175b58c8c",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioKHMatrixTests.swift": {
+      "sha256": "f980c7815df24b62bb95f81fa2503df982954373b1b14f026920aaa5592f3522",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioKeynessTests.swift": {
+      "sha256": "8378c4245e6f3a31d254929b891f9d06c9ef95ba936bdb35346275813bd927c8",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioKeynessValidationTests.swift": {
+      "sha256": "6776ae4ebe50cf756089e6b8655e3f0524dbbf2aeeedf012b07701eafd4e70a3",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioLinguisticTests.swift": {
+      "sha256": "bdae1635d34c8c1c2e06dba09f2dcb445be222db7efc0eec05eda7173186d5ed",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioMacRuntimeMonitorTests.swift": {
+      "sha256": "75c5491bb11dff9460fb49c199c8d3ac40c56213287bde38fad9ea61d3356a3f",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioOperatorsTests.swift": {
+      "sha256": "1421c7dca7e596c276930b503aad98519fa22ecc14311449fc12f4324fc494ca",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioResearchArchiveTests.swift": {
+      "sha256": "7b0bbbe2fdb0ce61e9027b0bd41436eaa0463a772aec72624ad00976096074f6",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioResearchTests.swift": {
+      "sha256": "0335bc20af6e3ab7710e2858ed04d18591aefa0d5cfc778211eb19bdfccf3a4e",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioSelectionConsistencyTests.swift": {
+      "sha256": "2a34f740b36b98cc32a06cee1cc96d9d017cbf6d553811a24599cda3f02a24b5",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioSourceLookupTests.swift": {
+      "sha256": "d3ebde7717c07a7285aed49d1ff7470daba069002e1f96f00cdd06da98284589",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioStatisticsTests.swift": {
+      "sha256": "0fae585b6ac37ba14c6397305ff6952d5f1c7226ef06bedd6acbe1fab159951c",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioStudyTests.swift": {
+      "sha256": "b35fd43fae10a3cdd03961bad424c85662f1e22e4bd910474442b159f8dd083f",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioTermWeightingTests.swift": {
+      "sha256": "b55f18b5dd9828d71b357b4a360e4069d058818ef2138870018c91bf94660e50",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioWorkbenchArchiveTests.swift": {
+      "sha256": "d56108fa86eb68ff05401e720b8b9e0b424ab53808ec74acfce3108b0d4cee0b",
+      "mode": "0o644"
+    },
+    "Apps/macOS/Tests/StudioWorkspaceTests.swift": {
+      "sha256": "ee8d09c77d6cb0563d28a9e03c025cc355eab18ffb410147980c710d1d825cf6",
+      "mode": "0o644"
+    },
+    "Benchmarks/README.md": {
+      "sha256": "f1a8ce0c042afa24e9b3aba32fa3addce77bcf8e38acd14f0cce77045ceb66aa",
+      "mode": "0o644"
+    },
+    "Benchmarks/macOS/StudioPlotSeriesBenchmark.swift": {
+      "sha256": "74ddb81ceec783793271328196acd9fcbae6ca54b6e7b95ca04024fae5d5a800",
+      "mode": "0o644"
+    },
+    "Benchmarks/macOS/StudioSourceLookupBenchmark.swift": {
+      "sha256": "3565dc2d064a48623d69210481f58cc862e2674e31640cdf5c889a65b2d29fa4",
+      "mode": "0o644"
+    },
+    "Benchmarks/macOS/StudioVisionTextProbe.swift": {
+      "sha256": "a06af138566e93cca8e5eae2475ec50251b3bd81e179a4332ced41d0856e0854",
+      "mode": "0o644"
+    },
+    "CHANGELOG.md": {
+      "sha256": "e10c4e0796f20f954537bb2f31ade3f542533db2f93d33a1da667640c4f4884a",
+      "mode": "0o644"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "sha256": "dff643bb3256ed227b62cf001af059d2828fd5f624d7b31f2b271f0c55f52a64",
+      "mode": "0o644"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "4093ff961f1e7577faff3c2cfa406507898cc6c1db1ffeee5dd946a6a211a908",
+      "mode": "0o644"
+    },
+    "Config/Base.xcconfig": {
+      "sha256": "75a43f3fb4fef77a59a94943730a8e16c3c74162025fd1f7fcd5fd6ca09536e0",
+      "mode": "0o644"
+    },
+    "Config/CLI/kit-api-baseline.json": {
+      "sha256": "04de864ed64532769921ee3b35e59fa197071ef39b1ebe3f2139ffc938e88208",
+      "mode": "0o644"
+    },
+    "Config/Compliance/specification-matrix.json": {
+      "sha256": "a3e24de3321dfe7419cef16c9047986789119c2b6eb1b121bbfc37c8c21da3cf",
+      "mode": "0o644"
+    },
+    "Config/Debug.xcconfig": {
+      "sha256": "0ab80d1bb6eebddcb797266f6a8a734e31aff6faa87739a4141d316d442b98bf",
+      "mode": "0o644"
+    },
+    "Config/GitHub/labels.json": {
+      "sha256": "861adf9f9e26f703ef51a16c8b5e551d44e800c9bd304f9e08584a239d2f7b47",
+      "mode": "0o644"
+    },
+    "Config/GitHub/repository-settings.json": {
+      "sha256": "8a8536557f712921010a163e44a33cf5b17165bf9ad62a2bc8958a3eb79261f7",
+      "mode": "0o644"
+    },
+    "Config/GitHub/rulesets/main-solo.json": {
+      "sha256": "29a8e3dbd56409cdb99fb49e4bcef59446d325bd09b257deb839fb1cbd1e3293",
+      "mode": "0o644"
+    },
+    "Config/GitHub/rulesets/main-team.json": {
+      "sha256": "1286d5decd69c863b68bf850620ea0f2063ce4d78afdd576bbad8d3276271657",
+      "mode": "0o644"
+    },
+    "Config/GlifiStudio-Info.plist": {
+      "sha256": "19195a6976d87cdf196f16967153f670d090a5fdfe3841ff1f0cd75e7e4430e5",
+      "mode": "0o644"
+    },
+    "Config/GlifiStudio-macOS.entitlements": {
+      "sha256": "890db6aa9e40cd12413a12cff21cdc10f20584b4eaa0432e2ab43b06316704f0",
+      "mode": "0o644"
+    },
+    "Config/Licenses/bdd-tools.txt": {
+      "sha256": "4031f3de35638d2d3bd578ab448b46929cc946157c3cc4420c178a410b755679",
+      "mode": "0o644"
+    },
+    "Config/Licenses/materials.json": {
+      "sha256": "ed724e06fde6d141802d99985363abf74e4a98d103e7653b2473ceddbc9b9c83",
+      "mode": "0o644"
+    },
+    "Config/Release.xcconfig": {
+      "sha256": "3ef9a023af3e1f1b479e4dbd443372fb7ace8b0153bfac3ffdf2b27b393c56cc",
+      "mode": "0o644"
+    },
+    "Config/Testing/analysis-scenarios.json": {
+      "sha256": "6f3eaa182935697446c7277196aadb6adecd4476e023bf77e6c7c39c69413705",
+      "mode": "0o644"
+    },
+    "Config/Testing/bdd-contracts.json": {
+      "sha256": "79e4624e7542e9407000076e906f079309bbca43743f95ee1a046bf2b3e725c1",
+      "mode": "0o644"
+    },
+    "Config/Testing/bdd-coverage.json": {
+      "sha256": "5471fcb073d0107b79748a3bcc078ce1659d563a3cd9098bf94ddf62b6619ec7",
+      "mode": "0o644"
+    },
+    "Config/iPadOS-Debug.xcconfig": {
+      "sha256": "a7d5089b81e12216e17328204d68e738f9ae77acf6d7dc3274d6be632bef40fe",
+      "mode": "0o644"
+    },
+    "Config/iPadOS-Release.xcconfig": {
+      "sha256": "160fdcf138867e47632ac988078ab52316b834bb5c3d09b69eb50083fd33c707",
+      "mode": "0o644"
+    },
+    "Config/macOS-Debug.xcconfig": {
+      "sha256": "1ea6fae36834252610dd65f977a7d3398d27dce0b6d27989dc886b3756616165",
+      "mode": "0o644"
+    },
+    "Config/macOS-Release.xcconfig": {
+      "sha256": "174736e772b3193338bb9c61a1e4a569c1757b986c412ebda6c3c8bbd7cde05a",
+      "mode": "0o644"
+    },
+    "Config/macOS-Tests-Common.xcconfig": {
+      "sha256": "b57802c9fc887bd9c7bc56a14baf40df192ed1a6c082518062bb6e53c26d1cac",
+      "mode": "0o644"
+    },
+    "Config/macOS-Tests-Release.xcconfig": {
+      "sha256": "7df786297e8126a41d08276f2827b35de6a3660d36f39fcad2af7f63cd9b3d33",
+      "mode": "0o644"
+    },
+    "Config/macOS-Tests.xcconfig": {
+      "sha256": "9933053d52dd12574cded9b1ec9d9e15feb52296278707b85bd27d74260484e5",
+      "mode": "0o644"
+    },
+    "Design/AppIcon/AppIcon-master-1024.png": {
+      "sha256": "80e0893f803c4dcf30b9ebce534674b60dfb1f73ec248bc2581f90deebfcd337",
+      "mode": "0o644"
+    },
+    "Design/README.md": {
+      "sha256": "c89188115541b053293ef2f870de86f736e08d11b117a5f3fbca65eb7692142d",
+      "mode": "0o644"
+    },
+    "Design/glifistudio-hero-prompt.md": {
+      "sha256": "0482fc930ab0e3a78d95c48ef529a3a4080963ffdcdd0c35417cc42e479f3c90",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Configuration/accessibility-declaration.json": {
+      "sha256": "f5ed6dfe9116f4a15c917568c3a59489db54104f43988ca8a65e4d74e217ef61",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Configuration/app-store.json": {
+      "sha256": "819908164cb363bab6f306696aa052654521aac5d250eb97b02f60bd09fcbc52",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Configuration/privacy-declaration.json": {
+      "sha256": "ec3f81c4a83747631f79d044f7956bfd4ea8d61fe0703087c4e65ae20cbbd27f",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Configuration/release-readiness.json": {
+      "sha256": "fdb4efc7e390ef66f9e9db74ec4cf5ceee2a616d624ae11629062fbe6dcb7c7f",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Metadata/en-US/product-page.json": {
+      "sha256": "c0bb412e87e9f950e31fffd97cf8fde0e55df25aadbe36c3ee94bcc5559f8562",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Metadata/it-IT/product-page.json": {
+      "sha256": "8734f861e109206cd362dfdfc67a78032df943f86145e3898f16ec34573e87d1",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/README.md": {
+      "sha256": "cef09bdaf709ee457e416fe41258f329a30a09bdf3561592a986d03a91805c2a",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Review/review-information.json": {
+      "sha256": "ce29599c55946ea6c4e71b93e588489dcec3c938164b4f19e2328221e7d15568",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Review/unlisted-request.json": {
+      "sha256": "bbabba528ae21fc2553da61d08d874f686d16b7d95260b05d6534f24be9b58fc",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Screenshots/iPadOS/README.md": {
+      "sha256": "8c8b6db41e91852acee230d02a97015d10d7511f613bfddcb91c592d7a3e4202",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/Screenshots/macOS/README.md": {
+      "sha256": "a249a90cb1d061d16cafdf33e44b6e9144367e701b78f767e11840ab191eea9c",
+      "mode": "0o644"
+    },
+    "Distribution/AppStore/TestFlight/README.md": {
+      "sha256": "700fce2fbbb8fbcb480fe1dd7273bf5c4c6af508996c18c0966c127ed8b1ab2c",
+      "mode": "0o644"
+    },
+    "Fixtures/Adversarial/v1/manifest.json": {
+      "sha256": "95aa37f18a47ff3e02af247f94b59987d8d13ce924546925c80db207183ecbd2",
+      "mode": "0o644"
+    },
+    "Fixtures/Adversarial/v1/security-cases.json": {
+      "sha256": "242b43ef0d849733a1a456d009763710a8ca1f54b1e96f92074af374f2256b9c",
+      "mode": "0o644"
+    },
+    "Fixtures/DocumentImport/v1/README.md": {
+      "sha256": "29e5e6ccdfc227d724d1b4635d5dbc9178f987432c066da82dc12ae6d4ed6511",
+      "mode": "0o644"
+    },
+    "Fixtures/DocumentImport/v1/book.epub": {
+      "sha256": "e5f73b7f1eee70ba8d7fa40338e7b081e222b8579aae88ccc716d374f8c08979",
+      "mode": "0o644"
+    },
+    "Fixtures/DocumentImport/v1/digital.pdf": {
+      "sha256": "2a9ebd1e7b944e0e23e3e3dcdc882d3e1e75d396b87289950d448b8d1b6cde3a",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v0/baseline.json": {
+      "sha256": "5ad3b4365684781282c5ed4f5c19aa486a8a36d983170381d95d714f1f6dd676",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v0/manifest.json": {
+      "sha256": "ba411b7c5f8901ff5225e3a9c8d1fb049f8bcc7f6ef5a0fe68d8ab526ddba1f9",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v0/token-boundaries.json": {
+      "sha256": "f0ad65c9f2c2bcbeb1d041f3b15e06c58d60c23b380d83ebc9f78afbfeab2eed",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/ATTRIBUTION.md": {
+      "sha256": "eadd4b52188de68c2cfe74d3d70071bd4226603c79a3d4ba5efee7022fa5dfe1",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/adjudications.json": {
+      "sha256": "b3074dc1ad34cb8df47fe962eb5e9c725b7fca122013141a233e62ee9137c1bc",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/baseline.json": {
+      "sha256": "45bca16c493b37b2eed306054abb516defa5316449d1e639276192b99744c9f4",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/manifest.json": {
+      "sha256": "c75f636a9955ced163653ce84db6c390f47e83c05db2111fbb909e206c3f4e6d",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/source/pinocchio-capitolo-1.txt": {
+      "sha256": "5905dc6d5c72ed8a0695046614593f41dff059d5c0902a394343f40ce512cd58",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-gold-v1/token-boundaries.json": {
+      "sha256": "af3e19ae33a642dbab59f5647530deea7ecf67597d3103a6a4e8256719e3684a",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-v1/manifest.json": {
+      "sha256": "d863a3d988eb7148feeeb1aba0e3f2fbab56ab472eb6132db37a2c5ef387e4b0",
+      "mode": "0o644"
+    },
+    "Fixtures/Linguistics/it-v1/token-boundaries.json": {
+      "sha256": "867d66e5dc5e57f22fdcfa8f37ae0c648a177309430fa96ab051900450738b07",
+      "mode": "0o644"
+    },
+    "Fixtures/Markdown/v1/expected.json": {
+      "sha256": "44983222b91f6e362c4580cd2fb466a09d93444d5fc4be737f44dee147b0f8a7",
+      "mode": "0o644"
+    },
+    "Fixtures/Markdown/v1/manifest.json": {
+      "sha256": "237b40929f30c799462d5f3bae43f5b07be2a9146e74ede19a43f3c7e8be32ef",
+      "mode": "0o644"
+    },
+    "Fixtures/Markdown/v1/source.md": {
+      "sha256": "8be2d0ed7769b08242d52bbcee614e59e4ee946a7b7937693dd5ecd22e7b5aed",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/manifest.json": {
+      "sha256": "71e9f6ef170c04786ae8ce13946963fdcd144e276a12d330182d79d83e789702",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v1/basic/case.json": {
+      "sha256": "0cf4c84942e2d79656fc0672e824729c3fdc78f3b5357f1a099fdbfe71369335",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v1/basic/source.txt": {
+      "sha256": "452c3685076c0453b973f61960a6773f3a12dd6af95c3891600e29fe55a98dfd",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v2/selective-invalidation/alfa.txt": {
+      "sha256": "36b9b4ed02c3bc992a328891de697774125319677ccccd6984797aa8c20d5558",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v2/selective-invalidation/beta.txt": {
+      "sha256": "b1a38f3432e409c3caad1ab823c22e149a60f3a53160c0ed9d8b7e164eb0c130",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v2/selective-invalidation/case.json": {
+      "sha256": "f9f1d2e7b7e2b776de4237a0bb7047c3feb46f1d8d98fb890bb405593ccb9097",
+      "mode": "0o644"
+    },
+    "Fixtures/Persistence/v2/selective-invalidation/estranea.txt": {
+      "sha256": "fe4de0274c1bbe44a29bfbf7de61cef2377c5240f07c82565c3916fe2ccc6d80",
+      "mode": "0o644"
+    },
+    "Fixtures/Query/v1/cases.json": {
+      "sha256": "296bf95c9451f13c5ddd951d44800bce13a01d3a9b133818a9037f68498d81cf",
+      "mode": "0o644"
+    },
+    "Fixtures/Query/v1/manifest.json": {
+      "sha256": "ec6c3756a5069fe52becb9f8773a3ec157caf6b86bfcb4a3f858d802d1302819",
+      "mode": "0o644"
+    },
+    "Fixtures/README.md": {
+      "sha256": "b28c406f7c936f08892ebbf5f7fb044baafd284ff890f6277d310179b8257167",
+      "mode": "0o644"
+    },
+    "Fixtures/Scientific/v1/manifest.json": {
+      "sha256": "5cb33ffc984e7c5f6b446f8b797402cf457fa6436f60d43a1ad2a626695a1af3",
+      "mode": "0o644"
+    },
+    "Fixtures/Scientific/v1/reference-cases.json": {
+      "sha256": "77853c5e3544d842ed56af1b32a99324a95816d0d24a41e1b7e74c19a19d03f2",
+      "mode": "0o644"
+    },
+    "Fixtures/TextAnalysis/v1/cases.json": {
+      "sha256": "8dd9308f86a9fa062c68857b76d51aa0f28cb0fd9add73f18a134e21486adc11",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/analysis-execution-v1.json": {
+      "sha256": "69de09af753f19617fb983b87c2e37eb233a03eaeb3b82886be2fe4372cce855",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/corpus-profile-it-v1.json": {
+      "sha256": "5c951e0b96a75f584d2ba2cb28f1c4766a40b18bebf42de8e1cedd5ad746c31b",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/extractive-summary-v1.json": {
+      "sha256": "5cb89c133ead05aafd84c67d703a6335dc4850da0cb2c2eaf7bcdd36eed71098",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/glifi-query-v1.json": {
+      "sha256": "9bdd9cc486b47ab8378a6dd8fb975d0ef39bca01a22557a8d2e1495918d786f3",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/interpretation-mvp-v1.json": {
+      "sha256": "888b3e8c3f1b15fdfad9738086ef389ca11e20b0853185ed0b6e13718383b3b8",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/investigation-history-v1.json": {
+      "sha256": "4764dc73ca589ae03ac4ae5c111dde5fb2a44bca9bd90ec2c377ae7b461ee8f5",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/keyness-gtest-fisher-ha-ci-bh-v2.json": {
+      "sha256": "6dd79abf907b984d399eff468f46f4b30c7236c9fbebc439cab3acfb32a54e1c",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/keyness-gtest-ha-bh-v1.json": {
+      "sha256": "f87d6f176ec7e0016d6670a0cd42e1de1067ac19a567a96dc24f8d0adf858342",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-clara-review-v1.json": {
+      "sha256": "564d6e5f42f42c38ceb476d5df389ed6eccdfaa31cc9512ad79eba26da3ee39f",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-coding-review-v1.json": {
+      "sha256": "93d85c9d028e285483e60b9898fb8507e11b7a2cb0c3778d3cc203ad30d51f20",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-lda-review-v1.json": {
+      "sha256": "332c4ede54be9b6ed70729e159f88e288384ca9d20ba70b0970cb13db7bca859",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-mds-classical-review-v1.json": {
+      "sha256": "1983c5d30cb7b6dc0c906e143ae6da039bfc7e5e4cd6ffdf4998442dfa3d46e2",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-mds-iterative-review-v1.json": {
+      "sha256": "faafa50dba87f335dd76ccd2b1b9e0b2af3435f263d5d1a81adceb7eb181ba49",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-naive-bayes-review-v1.json": {
+      "sha256": "1701f604fd10d76eb56aa5f909e409450471e2425a80d69a16b57cab36d42f56",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/kh-som-batch-review-v1.json": {
+      "sha256": "07b6e1bced936d555f3aca234ab56c12739e7aa815f491e192135ab74c9212bd",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/lexical-diversity-mtld-v1.json": {
+      "sha256": "5cda225a6f00554b7276c2603c7a4fff7a6944d6de36932d99a61068ecf54a3d",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/lexical-laws-v1.json": {
+      "sha256": "9dccceea8ecea08af66d5b6022763dc69ecf99bf92d41e62b352629cd31f766d",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/lexical-statistics-v1.json": {
+      "sha256": "73c6e31260c4799ad03a490e1b9a88e4da318ed83d90f813066d66d74ac7b3ca",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/linguistic-evaluation-v1.json": {
+      "sha256": "1645b263cf9139367300a88bdce587b5dba7b7e508a4721d7de7d974e699bff0",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/manifest.json": {
+      "sha256": "cf9fb302680a8109c3aff1ee3a129bd59438bb33f872eca5ff4f07fe26e4deb8",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/ngram-frequencies-v1.json": {
+      "sha256": "d172184b830bfd0a4ac3830b32c5091ab501b726c0af920d51209915da6003a6",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/planner-mvp-v1.json": {
+      "sha256": "97a0ae799261c94f4d83d5b553a8af78a7b8aefdf59a436fe4ef08335f01725c",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/scientific-export-v1.json": {
+      "sha256": "3debff01e639cdc6ccc7f207e2cbbfa6599b6a0926b448bf7d031f0f017743ca",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/summary-graph-v1.json": {
+      "sha256": "c110a1f3afca50029145267765a99518af55109c9a01deee9a5c404444c0d1bb",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/temporal-calendar-v1.json": {
+      "sha256": "fc79613e2c2b3b3d38fb638f45e662c60ca1907bfb79a2c161d0b6d7fb9f482d",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/term-weighting-bm25-v1.json": {
+      "sha256": "63b5841224303e5952b48e57a11d2eefccaa8830058d5f954d5fdbeebcf47936",
+      "mode": "0o644"
+    },
+    "Fixtures/Validation/v1/welch-anova-v1.json": {
+      "sha256": "c3ffb39a46f9b882279cb1237ec42c6035ee395bd3c9b10020457149ecb381a3",
+      "mode": "0o644"
+    },
+    "Fixtures/manifest.json": {
+      "sha256": "bc33fbddb1a7f39130886a45117551a9656be011545aeb9c804e74f94a206d40",
+      "mode": "0o644"
+    },
+    "GOVERNANCE.md": {
+      "sha256": "385342b5ee237f9afd67665ce9cfa68d68f29f4cf6312d4971a56ff88d24bcc2",
+      "mode": "0o644"
+    },
+    "GlifiStudio.xcodeproj/project.pbxproj": {
+      "sha256": "defda6bc9cdb4a944cb8bbf785b2e24896bc95ababcc37e084d65df3438f57c2",
+      "mode": "0o644"
+    },
+    "GlifiStudio.xcodeproj/xcshareddata/xcschemes/GlifiStudio-iPadOS.xcscheme": {
+      "sha256": "ad66abcc9bb4a96c4b9cbaf8e95d1c0ad1ef484acd60169f61f79ea3f6d5535f",
+      "mode": "0o644"
+    },
+    "GlifiStudio.xcodeproj/xcshareddata/xcschemes/GlifiStudio-macOS.xcscheme": {
+      "sha256": "fc42b1696104f452f8898a864fab335ebc4c93510eed2eb7cc86223e6f876427",
+      "mode": "0o644"
+    },
+    "GlifiStudio.xcworkspace/contents.xcworkspacedata": {
+      "sha256": "774789658520644a074488d89ebe49fbbc4ef3d6cd3ec8740ca543c17e5ed82f",
+      "mode": "0o644"
+    },
+    "LICENSE": {
+      "sha256": "81f47968bba326e331d547c1a4030f240512d62cb6e8c537cec2616da82d7d72",
+      "mode": "0o644"
+    },
+    "Makefile": {
+      "sha256": "c52def4a8609ff7aff242572bf6204c1c40fc857d6b315c3bd2c3f5dc9c610b0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Package.resolved": {
+      "sha256": "d7192d75b75156eb6544d3282fa4043f9ced4e28890da1312d7579981911a59f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Package.swift": {
+      "sha256": "e33e5add4964e2af236fd9e4021f01a863f5ef52369fa274aabc03f1cfdc5c60",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiBM25SparseOptimizationBenchmarks.swift": {
+      "sha256": "08544a6115d6fb5aead054e8828f12349cd9836ae7bf32d0ada922c353525c20",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiBetweennessNumericsBenchmarks.swift": {
+      "sha256": "7a3d6e2187b032e3fbe22e0af665541fbaa823f991f4a73eeccc3a60a04580f8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiDescriptiveRefinementBenchmarks.swift": {
+      "sha256": "564aa1b17a3f343c6c662129e88c5ffd17388a32f36ba492ca62006fbb620a6f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiDistributionBenchmarks.swift": {
+      "sha256": "4fcdc6d191ebc019dcf758f8b8f87c5ff577a6e411bb24eae2e622571d4e5928",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiFactorizationRefinementBenchmarks.swift": {
+      "sha256": "61e65d38254ee3b24d6aed455dea78b99a570547503fe66673d5eba04cb447bb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiFactorizationStorageBenchmarks.swift": {
+      "sha256": "dc95e5325b28919fd8dfb29add25f3e287d6b9d3380a57305fb71bae3e9c77dd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiGraphOptimizationBenchmarks.swift": {
+      "sha256": "7070262e4f5a309fbedec6a38845c11d8f23f43de5a944794f0300b8f4828113",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiLexicalOptimizationBenchmarks.swift": {
+      "sha256": "9df6d1bf56d5457241b699d766160807302f905ce5be638ee8fb07875046f97a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiMetadataOptimizationBenchmarks.swift": {
+      "sha256": "2301ab43783216e2bcc079df0a716005cd7552bcc7a6fc65d53c8f77d22c49be",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiMultivariateOptimizationBenchmarks.swift": {
+      "sha256": "d09793e589b3d3ca77cca6fdb48da9bf667cd16f6e17fd179c2db0b969083d44",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiQueryEvaluationBenchmarks.swift": {
+      "sha256": "7242c0a6967d7aa8d3163e0eb6668164bd9da10274ea90579fc23822d7192e09",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiResamplingOptimizationBenchmarks.swift": {
+      "sha256": "389f24096e6af0eced1490b2f897e953d8c10edaa6a024693ca6b15ba93931bd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiSilhouetteOptimizationBenchmarks.swift": {
+      "sha256": "6c778f70fecdfe0b30ad5b1d094b247208f172af0a193800cfce22da937b7142",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiTemporalRefinementBenchmarks.swift": {
+      "sha256": "4d8ca59d365701b78a1a3cc0b5e59c8daf54239fcbfe27d40ac9dfea6a669235",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiTextOperatorBenchmarks.swift": {
+      "sha256": "58036202a23502198b71046b3da1e96d84d21b326dc96d0064c26d3574e60bbd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiTraversalOptimizationBenchmarks.swift": {
+      "sha256": "d91bbec1e54d66bec52b55fe4631b249fb56f589ad0ef71dbe1d2c02bab37ec7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiValidatedReadBenchmarks.swift": {
+      "sha256": "670788f7234343173ca344d923d3bfb4d5b8215b8ebb4b95856ad7967bfb5dde",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/GlifiWeightingRefinementBenchmarks.swift": {
+      "sha256": "fbcf63012f74386c4200fc5eb89838f2c1a3cc0bbd7aedbc1e6d59c8770544e6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiBenchmark/main.swift": {
+      "sha256": "a2d009034c6de7daa307ec0549e7a5885986bd5d68f264401894962a992eaa49",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCLI/CLITextAnalysisInput.swift": {
+      "sha256": "69f96a269a643a940f498717be7aba2ba128a19e4356e46194297d542da79778",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCLI/GlifiCLI.swift": {
+      "sha256": "7c2a3dd4b3e9ae5d7c95804170c8eb6d34a499e93efce9b0afeb2c3bb5200f91",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAgreementAnalysis.swift": {
+      "sha256": "d7cf1951043a00fcc68a816588a35cc16dcec7725b379c392fa3abb7319cf5a2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAgreementExtensions.swift": {
+      "sha256": "13abc5f0f18e64ca22eae65a86b639ba0a05ee545631b354ba35245531139740",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAnalysisArtifacts.swift": {
+      "sha256": "63a71fbb97d1428837f9849735c00e8aa2bdbf18464bbcb7507dd1a41776c799",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAnalysisExecution.swift": {
+      "sha256": "dcbadc7e5e926f7d68b078266bbabf6549ad67a09285654374e651aa9a7fb55b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAnalysisGraph.swift": {
+      "sha256": "7fde3f0ebf3da8e0fce5a832f3f9a1b75622c71ae1428d42605c831c9086c0d9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiAnalysisPlanner.swift": {
+      "sha256": "04c8b46fc7e880ec5223d9aa9de668518e0c296e60e7ec04184cdd72baa56859",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiBM25QueryPostings.swift": {
+      "sha256": "c6083d2f12cb863d5316ec04e643912bd5c7c8b8af12edc4d5ea3226b76e7a4a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCodingAgreementAnalysis.swift": {
+      "sha256": "11015f42b18a480fbaa6beaadafa9418f4c45ab6c51231fa7cd7433a9e183816",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCodingRules.swift": {
+      "sha256": "402506989ff15f725a4e57bdef28137affda80cb7f702e5e4f9fca9ede4224e6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCollocationAnalysis.swift": {
+      "sha256": "e6164899eae9796fc9184d91e8281e7830ce4524d1b9fe70601b8fcbba09dffc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCommunityAlgorithms.swift": {
+      "sha256": "b2f90a4427756b6c91fc3eeaf87c22a26a2722e0d7fa3ae93dbff29ff2dea6e5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiContingencyAnalysis.swift": {
+      "sha256": "c0a47e5dd0cc29f352856f287bdff1eb4d18d5d77445887d3ebaeee748920e76",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusAnalysis.swift": {
+      "sha256": "71e63cd6b8877de175a725203d3c07b27de9c365b26d3ed4851f327b7d66caf1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusDerivedAnalyses.swift": {
+      "sha256": "1df3120cdfd6b286605e27073d5d607ff909f3860bbb127739258449e7c14c86",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusMultivariateAnalysis.swift": {
+      "sha256": "a78e49eda1abc673fd1128d88f2cc08edabb0255e0722e557f24e5f9e89f23a7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusNetworkAnalyses.swift": {
+      "sha256": "686f96414738171c15ae0c44d3086c348ff0f39716415a82e635b0e5c0858c60",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusPreparation.swift": {
+      "sha256": "c0203098daf298f955654d90069998d9c7fd1e8b17fdb3c96b69b8a7876864eb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiCorpusSimilarityAnalysis.swift": {
+      "sha256": "939e77a4abe0c91e53d7ff7c33aa687229204855acda0abea6bf45258247cad8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDerivedAnalyses.swift": {
+      "sha256": "8f610ded6f52ce33dd090deaf378fddd4d04296777d8702ac5018e4a1a7a7ce9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDescriptiveStatistics.swift": {
+      "sha256": "5fe71442e61382ce12a10641d2364cec033e91a91b2626c9798ec4404221aac4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDiagnostics.swift": {
+      "sha256": "e322749295c99bbfa14fe303674e530a9dcffd93b51565913a01944bb45d6976",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDigestEncoding.swift": {
+      "sha256": "ec5593b55a10bebe4e2a796f881b2d296b697dce9a0571a1bd5897bb66114c1c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDispersionAnalysis.swift": {
+      "sha256": "ae1b7c2c8fe9f3d76eb0e15de2bec43a4927b8b72d06120f2527302da3ad6f0b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDistributionFunctions.swift": {
+      "sha256": "e25bed48362a23d1b66350c0dbd2487c5b9d323a6004d15ebbee1caf66baa442",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDocumentExtraction.swift": {
+      "sha256": "e73396abb9368bebf05333d607cab51d60949d08549032ae2c12762ea7b99132",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiDocumentExtractionPersistence.swift": {
+      "sha256": "e0fcf6d5571d8e05f665e6a5456ad7ac40db95d7165a7348f80a0017a60bab60",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEPUBExtractor.swift": {
+      "sha256": "0b38e006bc5ab4a3dde04caf4e6eced2e45c9b922b6102276295170bd3ed2319",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEffectSizeStatistics.swift": {
+      "sha256": "8f199b683c5bd895952ea54bae9b4aa617b9e9f8977e1f7907cf4904113cfdfa",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEngine.swift": {
+      "sha256": "5e2722ce19bce4b0b95f7ef2dab35cb3c5c02d4dde135adcd950ae0e2af97556",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEngineDerivedAnalyses.swift": {
+      "sha256": "898e4ac35866d27a4bdebc25e2bf365aa2e18d88d8639c2fa239d4d587ddab53",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEngineQualitative.swift": {
+      "sha256": "c497919c46eabad8dbea2864302bb3cd85d8fdc90b94cdca68e3c2389b351ea5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiEngineSavedInvestigation.swift": {
+      "sha256": "9cbab754984c00a2eaa7e636d9c3b89500a835f80eb720905b4673c1a7415015",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiExploratoryAnalysis.swift": {
+      "sha256": "b801a6f5422e3cbd3749fd05c0d79b6c97d1a95cbf70718799d454e949beae50",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiExploratoryCompletion.swift": {
+      "sha256": "6a228876e5544330a96926a431a6e0d0d849837ad91fdfbc8ce5e6ebc7bc92e1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiExtractiveSummaryAnalysis.swift": {
+      "sha256": "b74fd38556099ad3270eff82754aa589d6a52c2c7c849c8902e0a7cec0e4a324",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiFailure.swift": {
+      "sha256": "d13b46640b0bad94ea67abdbac30e962a31118817a0e1f50ef58a607825187b0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiGraphAlgorithmSupport.swift": {
+      "sha256": "66ecd4c63234a1a5e6d3f2c7d46b304d21e525485e2d586cd92b2979b821905f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiGraphBinary64Sum.swift": {
+      "sha256": "95c43358839f0caa8ec92bf5bc4851bf4a1af88df1feb7f5c4ea323640af8db0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiGraphLayouts.swift": {
+      "sha256": "15c7851dd8f3c6ff33c37b8ecf5b30d29008c11103495ff81ee89cdc80880b66",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiGraphSpanningTree.swift": {
+      "sha256": "af6e3ba4f1926344ae1ab7b7ca2fbf846a80b0eacb76c8427b93463361d6e0b2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiIdentifiers.swift": {
+      "sha256": "7e518c114fe27a66456a1ad30c0bde383631ce179266b58e7fa0468e1bb935e6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiIncrementalNaiveBayes.swift": {
+      "sha256": "2692a32d67fb219ca1bf2d40a9dca0e110679cad3c55c93a1798c5be31d49117",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiInferenceExtensions.swift": {
+      "sha256": "2219aa49d9946e6d8d5f6c567f94568cfb9bed0a63bbcafd51c6dc9eb469bf3d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiInterpretation.swift": {
+      "sha256": "41e2b9ef3a8d7c182ccbe94f5fd91aefd004b68fb421eb08c85e42f16cfbddfe",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiInvestigation.swift": {
+      "sha256": "0dda0c936bcf64a27432a56b1a6a73c51698b313abe0541e0e03e7147ee0b7ed",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiItalianStemmer.swift": {
+      "sha256": "6b47e18ef8ed74e3eb40b54fd4c3c40223bce7a8c460ce07f3b79d8858daca31",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiItalianTokenizer.swift": {
+      "sha256": "536073b18e01d4d853e1a5f4df6a95c799218de4ebb9a746c4a1ad912031f1b5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHChiSquareAnalysis.swift": {
+      "sha256": "724f3e1dfd805cb1177b3db9cb3f3d62626b4107ecb7425af943fcaa75c6b832",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHCollocationScores.swift": {
+      "sha256": "399c1df550fa03eeca49ee3dfccbd87178a27670162c84119bfcec9aabd808dc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHDocumentScores.swift": {
+      "sha256": "152a637a4de02efb2437a6ba7981446f8991b1360891c0648aa9081fddd49bce",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHLegacyClustering.swift": {
+      "sha256": "b64b52eb204eaf1f97c0fb9427260be99546799ffe45d4b37158ea69f9c89b95",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHMatrixPreparation.swift": {
+      "sha256": "3f9a1630444c8d540fcce77af02c038d35ee98b228ad03470ff9b1c392882b72",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKHSelfOrganizingMap.swift": {
+      "sha256": "541db5a7b9c18765a58a5b1ce0f76be8be9d64fa4d77f55812d9f3f819b045c9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiKeynessAnalysis.swift": {
+      "sha256": "f3da8d2d47dbb960515ce737138cfb7434c2610493ec24b4745f3f865c505b65",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLDAModelSelection.swift": {
+      "sha256": "80e26200c032dfa6331ecf70ef6bef682d79e526e7782c7bfeb94c89f57e02c0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLanguageConfiguration.swift": {
+      "sha256": "683ff6ab5eedadf762740352949aaae25095ead0e1f5e52c319da39ac751f2b4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLexicalDistributionAnalysis.swift": {
+      "sha256": "346a5e10cb923537ef86131678b3d9f0cbe555bfbe92a22a4ad549301e110eb9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLexicalDiversityAnalysis.swift": {
+      "sha256": "049799517e20d8cb47a9c15ec1cdc7f84168ea53686c715a56df6b27e9ca7c00",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLexicalLawsAnalysis.swift": {
+      "sha256": "7fa186459af2c3ffb78a809179797f028c51fa001e27326b6c6c1be2d59556d6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLinearAlgebra.swift": {
+      "sha256": "728314821b2c704d4ec5d876cd142b0e6fbe213ac9b74e47341ba300e0270689",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLinguisticEvaluation.swift": {
+      "sha256": "fa2a8e64e50235e0846399bf796ef60ef15def188535b3c0b6c668a7e7f24f65",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiLinguisticPipeline.swift": {
+      "sha256": "2d24d395c60819fac56b3508ada91431064d4b7445c7a35ea6bbb3c8518b2865",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiMarkdownExtractor.swift": {
+      "sha256": "1690a7e4daff7dae12777242d0a0a653b8b11a82559e00f7955990838aa5c0b9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiMultivariateMethods.swift": {
+      "sha256": "419a603d2c674f55a2c14e4dfedbb97add4e17d9dc9927d0b5afc366add48999",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiNGramFrequencyAnalysis.swift": {
+      "sha256": "4e7d80123b55d703031d2208ccaefed807cefe01ba79934f530c97f8c920bcb2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiNetworkAnalysis.swift": {
+      "sha256": "e6b793b5504a3a86c111f457e1ed5db0c71547f6156be0488b96171291fb19c9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiNetworkExtensions.swift": {
+      "sha256": "4795b3b4ff33d11316d6b593e7c1c0d55c0f9a80e944c30f45424c45721bfc5b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiOperationalPolicy.swift": {
+      "sha256": "8c74393c3abd74d2de364209edca499f855648a768679d58d37cd1799b6250a0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPDFExtractor.swift": {
+      "sha256": "311ff1e6a96242957f915ede159282eb6c1eb44543991141facc691944e08ac0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPDFOCRExecution.swift": {
+      "sha256": "e399f6455bb4b6947fee20e9f6026cb6a00607c135d85d59196e346822606c18",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPDFVisionFailure.swift": {
+      "sha256": "972e672e19f4d0e31f31b44facec3974f21079b4159d9a9da019e9883aea1c85",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPackageDirectory.swift": {
+      "sha256": "b4bb21fabcb407206165f1db518e180646161b3d0356e318c9c27972cc0aa5b0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPairedLocationStatistics.swift": {
+      "sha256": "ee6b70f9811f210a4d21fbf75b04e727bf6c5fbcd8d2e1f58b9d7f6110b0d207",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPostHocAnalysis.swift": {
+      "sha256": "d572877c6b5e7bf4939aac361e13585bf804b38c137c0b75c4d5d74bf6d41620",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiPostHocStatistics.swift": {
+      "sha256": "2b4c1798532f9b2e8bd48fad812e5fb2cadaed2b9dfadfcfd143fb4914e94e1f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiProbabilisticTextAnalysis.swift": {
+      "sha256": "f23425001ae743b1aeceb8736f47072fde2c4660c47968778442b04919cab32e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiProjectPackage.swift": {
+      "sha256": "0e86f16d14435f4962226e7d9b07d9be6d2812d05ba7169db55b91f6eeaba7d0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiProjectRecoveryTesting.swift": {
+      "sha256": "ba0237dce837c67e92927b6ae52b06cab47c917d0b0b55e2c8ad1af0fe1a5fdc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiQualitativeHistory.swift": {
+      "sha256": "06fb20fc79bca28e1ecb3f3e66493e71db2d25f94184e26a9e6ee09d7af14497",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiQueryEvaluator.swift": {
+      "sha256": "881686352929ada695cf6d06c07072a9189a409dfbd46726a304dfb21c0916f0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiQueryModel.swift": {
+      "sha256": "e42bc70732a1f85ff9ef68ff898eb537c4fe4e37e132fc59caa966ebfe689bec",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiQueryParser.swift": {
+      "sha256": "979762649c8054bb686c827de83bd3644704bca9c923bff669bdbad5ca05db88",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiRankAndCorrelationStatistics.swift": {
+      "sha256": "f0e05703beb5be25471bb0ee6797f8867888c5c602289d5bb1f9b59ce0d87731",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiResamplingStatistics.swift": {
+      "sha256": "fc135cc59eeef806efe7c87c19d83f2e7fa579f8dee81d7094ada6b4f72dcafd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiResearchState.swift": {
+      "sha256": "06b63e3b5887f75e9d85b957f658be1c0b538c618522dc07ef273e9a87f8796b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSQLiteProjectStore.swift": {
+      "sha256": "9c94ac657eef7d3b1ac086bc8a1f47f1dce2da36e1a477ad5d5bda97b22bc9eb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSavedResearchAnalysis.swift": {
+      "sha256": "3c68632a3fe1f83f5bbe56f0262e4cfb88c6fd99669a2c9b3b7360dd46e33717",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSavedResearchReport.swift": {
+      "sha256": "6ea03b9fa646ed67d197a0d038d99186991a21c5a2e91bcb1f1ba5f41425b35a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiScientificExport.swift": {
+      "sha256": "615b13d958cd60e7b195352989d280adcea46cbf754f8c10b37d7d97c4e018f3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiScientificExportRenderer.swift": {
+      "sha256": "cc247777fe792ee5169bdbfbe4f1b40b7690487e15a20ff47226198c1babc01c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSilhouetteComputation.swift": {
+      "sha256": "1c99272f4f3e260145c8eaa290ea2f8ebdb3439f2715bc122cb4995eb820d821",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSimilarityAnalysis.swift": {
+      "sha256": "f5cb73cfd9f456737372c29e264fd6891614221fa276b6a9d77ecee871094704",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSimilarityExtensions.swift": {
+      "sha256": "63b01cb3a646e43e7df9f934dc86fdff560dd4625e1484b277f0dea73ca1e04f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSimpsonSimilarity.swift": {
+      "sha256": "55acac734faca5278da1189f047820ed3dd53c14dd204297fc57eb7728a116e9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSourceFileReader.swift": {
+      "sha256": "93a8fffd270c7f3ecc501e0daa069a99c6d47b69940c97003551963395a88098",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSpanMap.swift": {
+      "sha256": "04bee0d21445bfbcb480db104cefb48881abe123e0a27be4552febf5f287e53b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiStatisticalFoundation.swift": {
+      "sha256": "63eab0bde8dcd69e2c1d693a1ff07162fc854d8f6df621b1b55a3a44126adaac",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiStudyPackage.swift": {
+      "sha256": "933a0624c8d181400814f0dab6e21b21e822a043b96b4aa49ef97792d906423b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiStudyState.swift": {
+      "sha256": "69c7f880065a3690ff69203be9ef46e2d0cddad40926c5754b524dcc82a3c42e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSummaryGraphScoring.swift": {
+      "sha256": "3c1511c569b91ae5d14c15be4c5d8f830528ef112f52a34fb5237650a6f6800c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiSupportPolicies.swift": {
+      "sha256": "e87ad852fb077eba43b77eec3ade7b1ea435cd71af9d7a8ffbdc28f037357473",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTabularImport.swift": {
+      "sha256": "8737db0a78efebe63566532dad36caa0723ffc5adace585f88261cb9ccc79073",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTabularXLSX.swift": {
+      "sha256": "db74428ec06d1d30ba41d435007cf0b4d4857e1f4b4ab4dad8a1ad46146054cb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTemporalAnalysis.swift": {
+      "sha256": "68ffa99e9693168d054a9d6e9131217d2a9e186850fb1282571281bbd0705d51",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTermExtraction.swift": {
+      "sha256": "63191009581edd36ffa8c3970e7360d32e0e5dff7aaeccf27ef261fbed7fdaf5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTermWeighting.swift": {
+      "sha256": "75a638ec5e623e665d7e501673488c1c1e313a5b6ec6c84b8c338903e0ebcbab",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTextAnalyzer.swift": {
+      "sha256": "7f39bd8c76aa0fbd6241dadc1f9a851dfd2fd542d5b8d9cfac3101a3989a56a4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTextMatrixOperators.swift": {
+      "sha256": "7dda45827c4dcd5aec47387d142a671fe1fe81df72073f88997add21e77ba4be",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiTextModel.swift": {
+      "sha256": "69645237f28f5aaf9c7a4e6940fe06f2a61d0832e6ad7441e76a6a46c3f4c583",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiWelchANOVA.swift": {
+      "sha256": "6ec0edddd80122e9e3aa2702d625f4aa5fefa2889d110b9e88286da201338ae0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiWindowCooccurrenceAnalysis.swift": {
+      "sha256": "050bd7a0c0812b6101e56c2c3021ab4fea21190a43a8f2b5eca184a7d756e223",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiWorkbenchCaptureEnvelope.swift": {
+      "sha256": "155d550b171fc5be429be0b78c216a1795ac276ad3b15028d2d7bea0a54bfabd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiCore/GlifiZIPReader.swift": {
+      "sha256": "aacf70a8fb03d17ba791a7480b4e7430d0dc3e6c64f7974761dbf3eef9f68e7d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiAnalysisExecutionPresentation.swift": {
+      "sha256": "1b3e017a47fd703af7f089199cf2601c692e958be58ddcb900ac66ca9efaac22",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiAnalysisPlanPresentation.swift": {
+      "sha256": "2edebf4544e2058f81eb11a71c37f2267cd83f7bda9fca2ed58c709a1cb51f45",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiCorpusAnalysisPresentation.swift": {
+      "sha256": "4c361b3db879dfd0980a8b0ad36bea1f20c1c482c19ef29d52927364b5930894",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiCorpusSimilarityPresentation.swift": {
+      "sha256": "c2b29c5bb4dfd338e05d2c235a6ac80a3ef6676e7d0b1c9647c262a72ed45da1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiDerivedAnalysesPresentation.swift": {
+      "sha256": "a3172cbed3a807d751871016982ce90535664018d729bb7976d6981426fc69bd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiExtractiveSummaryPresentation.swift": {
+      "sha256": "f1c6a3e781dfbb524b9706e6b1513a70e7015d65f94672198b9b1e33016912eb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiInterpretationPresentation.swift": {
+      "sha256": "c221f5427d0d639018ef62fc3ef3e76718f0b305f5aa97149b5b396dce58e995",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiInvestigationPresentation.swift": {
+      "sha256": "ae4583c53dc7cfa911f0b3a1cd81179ffe46c3648c057e22da6912db0c1e1bc9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiKeynessPresentation.swift": {
+      "sha256": "d00b24c04af2aee51468c596a4f3d15a46aa74e7be8acf69d95823b3d8c3ef13",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiLexicalDiversityPresentation.swift": {
+      "sha256": "5be8ca11f1ab1f5c35d30331a796590653a02ec98971c78ffe4c282d967dde21",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiLexicalLawsPresentation.swift": {
+      "sha256": "f4c170d1f0356f9f88897172b69dfd4b5706a2c04cf07cbc72ae342077783794",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiNGramFrequencyPresentation.swift": {
+      "sha256": "b29e98c1f918d10a9fa4dd70f97cbc353db8992d4808e6bae900b2d77bfc9dfc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiQualitativePresentation.swift": {
+      "sha256": "71656bc8bee36491dfd1102107559f357a1c52c6a2a038810b32115a3f82f929",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiScientificExportPresentation.swift": {
+      "sha256": "99ddadffc2008d606090815a730146f97ff8d90650691449bbed9fea43ae4d3c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioAdvancedTextAnalysisRequest.swift": {
+      "sha256": "1f4a3313ba83e919fce013f2470b13f54a811c47776a2c18a3a3982aad886e40",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioCommandJSON.swift": {
+      "sha256": "b4633a3ac3504dbca56d449fe9111a62ec16fee869cf0d329919a981965b9c39",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioCoreOperators.swift": {
+      "sha256": "b53c9fe3fac1704474d61752c10a0d79f8d0a73ac9f4a62564752b9227beff9a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioDerivedResearchVariable.swift": {
+      "sha256": "a0865549e9a1d711c02114a982d1b30c6e964441a878acb737184c6732f7a7f4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioDocumentProvenance.swift": {
+      "sha256": "77f880d97239bbdcf05a4528a6c0217f5edb2ad3448810d808bd72dd1066153f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioEditorDecimal.swift": {
+      "sha256": "6ce536dbf08f8a59110be5327b9813d562e29f09152fa69f0fa05d0ef58a8b38",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioEvaluationCommand.swift": {
+      "sha256": "247c7da2781a511699010762d80010b5efdf8c789afe8342ea67184b6477c637",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioEvaluationWorkbench.swift": {
+      "sha256": "f9f0631dc2f9df0d1b37fc468589f4fc06e510719d7aa65632c903f5e48c46f2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioExploratoryCompletion.swift": {
+      "sha256": "6159cce98bcec826d79f1c34999b6e26392e13c196d4e1e200810a749c8e70a5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioGraphAlgorithms.swift": {
+      "sha256": "dd9cb982f917005c05dda9d9ac5657dbd8c35fc06e4d1ba4d80173e5ff1d5792",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioKHAnalysis.swift": {
+      "sha256": "3d8241f83359526bbfa7dda98e1f8a671ca4f32fe8144eac7d97e6b0f1decb86",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioKHAnalysisModels.swift": {
+      "sha256": "a5181115074ecdac36b6185d95392e7561df1f80d53b6e6b217654a923955d95",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioKHAnalysisRequest.swift": {
+      "sha256": "74fd67a3f4dd30c467b6e5a2a1ec00d996b24d073a67e47e18da8e1fa6fc5eaa",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioKHAnalysisResults.swift": {
+      "sha256": "5079db78948d1e9f38fe5b4c7b243c67bb794fde7c616a93f9ea8d752a8e6969",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioLDAModelSelection.swift": {
+      "sha256": "7957d0a79e2c5d1e904f0dc18cb970813bf7f2588ac1c506f24d2a8b2910c98b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioLexicalStatistics.swift": {
+      "sha256": "88fb56006e11af3f64b60004cc2606be4cba37a5164dc714c92a5b1febefb113",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioLinguisticEvaluation.swift": {
+      "sha256": "045aa4ee8da41a056b11783a29ed107a87b3cc643f6573f3e3ffe760202dd56c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioLinguisticPipeline.swift": {
+      "sha256": "11754cdba615767eb580ce33558ec099436779b068ade11a40fba012c0f0019d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioProcessActivity.swift": {
+      "sha256": "87f21e80f0168205341dd9d03c1a1dcf3dce770252b3fee9647125868fda09ad",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioProfileCommand.swift": {
+      "sha256": "43befbebe75bff2a53ced57425b82a271c504e26968f0c6231666cf5a109dac6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioProjectCommand.swift": {
+      "sha256": "bf25f6f273f693682efb60586a39167f8b6738ee50c4829082905d9e52e71e61",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioProjectSession.swift": {
+      "sha256": "997695bc1c1fe7fccc6e28fd1c56bd147dcc28f44d54855555f0c5bcbebde31f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioProjectTextAnalysis.swift": {
+      "sha256": "8785ba8d4e8b0f7acdb81104360790e0b324aebe4d5ecfbed83321ccdaa7b7f2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioResearchCommand.swift": {
+      "sha256": "47632ffaa56fae3e563d6234722a26f3aa30daeffed92347495cb8cd4b3c4cfb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioResearchPreparation.swift": {
+      "sha256": "35dca46199692050251604c8c41222c021d0c2ff6801ae78c678c6081c60a78f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioResearchSession.swift": {
+      "sha256": "933bce3913b8059024cf6121d3ad362e5c4bce7762ec7ee8ceec3a415a5ac0b9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioResearchState.swift": {
+      "sha256": "f3436ae9b8b8602a5c8103300f23c3fd0f6ba68165a9a6176b4b13e449e59eae",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioRuntimeEnvironment.swift": {
+      "sha256": "7f00221921983e45837b65b0d837aa15d786eb139a26f877e020f9ce043df869",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioSavedAnalysis.swift": {
+      "sha256": "f76a13b51b1721bda27774338c729fbe86cddaa0762f79af488640370c5ccaa6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioSavedInvestigation.swift": {
+      "sha256": "4e541932a7a54c415d075970148710c4c99e6ff17fcc244bf3dc11bba897cb61",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioService.swift": {
+      "sha256": "b2de1a4529139aa43d9519c48963efafbb2d298e1ba85470287f409bb074ce85",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioServiceModels.swift": {
+      "sha256": "5d260cc7be6161eeacf4da40ba6c7696da7e2b2b5b933690baf3106a25250ec7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioStatisticsWorkbench.swift": {
+      "sha256": "7b5bf60a9d71a311fc0b7fd9f7851a493e5c26097bca7cc52e4fd45ca7bdca93",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioStudyCommand.swift": {
+      "sha256": "68368591f6f122b6c8b9594f389ae366f2c6a0cdd21ac36bf930187617ce1864",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioStudySession.swift": {
+      "sha256": "2cbf0c7d7aeafa6ea4c0e3deb20b84e2b14922816243a7d0727010e4269e8d57",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioStudyState.swift": {
+      "sha256": "e06f89f60d92b40a77e0774ad1240419ee48d1f8bddfd3063bbf88b23a1ce63f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTabularImport.swift": {
+      "sha256": "d90d34efd25250f59a645741eb2c97ae06d8c85326f1b30cf9d6dd3a4f2f80ec",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTabularProject.swift": {
+      "sha256": "e8d38853c97e97a2d8413058062a20a61d52553fab566ac0a6e64229e1c5cdf0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTextAnalysisFailure.swift": {
+      "sha256": "a559e51911d94c40feb0e6ef33e99fef82366eca8db81e2805baefdcb210eeed",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTextAnalysisJSON.swift": {
+      "sha256": "7fa4f41bed4e2a6967361a2bab97cc08d07d3397d1f6863eaeb48e778d232c2e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTextAnalysisRequest.swift": {
+      "sha256": "71d4fec730f0a7ca1df8e48fda0a712572e3664fb92eae9efbe0baa1970318f7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioTextAnalytics.swift": {
+      "sha256": "7d59ac6bf99d3359442dbd5dcc0bee1f9ae3413c7f56b417ae13d0515570e8a3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioWelchANOVA.swift": {
+      "sha256": "58d2c1873d3c54f8babf8bb709a649d1f0a5fe91711ac33514362c372bd4dd34",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiStudioWorkbenchCapture.swift": {
+      "sha256": "3a88a6b17e0f06682742e4e880a16d88aaf1b7880627821ad8f0b84c254f91c9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiTemporalAnalysisPresentation.swift": {
+      "sha256": "0f301857d49e1f5b5819053b34f638c9e8a8e6bd117e066ac362ccd8fabf1a9b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiTermWeightingPresentation.swift": {
+      "sha256": "014988d4d5f610e5638a311a9fc1b5543d22800321dbbcafecc76c1bed44c849",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiVisualizationExport.swift": {
+      "sha256": "f1593c35fd0ed717b9418dd4bedc5a329978f80595d04a5c7a5fa04261b09d0f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiKit/GlifiVisualizationPresentation.swift": {
+      "sha256": "d47251416668915b95ff97cb6b46d24c9557173f9712717e9d99cc4c7e6c70c7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Sources/GlifiRecoveryHarness/main.swift": {
+      "sha256": "a23492643d569c905b7a7edf19d92fd555c471773b3c31209420177b07568411",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/BDDExecutableLocator.swift": {
+      "sha256": "7d21d528cb5aabdbd72beb50ce2b43c57b9a9a04753dcdda74afacf5ad4dc669",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/BDDSubprocess.swift": {
+      "sha256": "9107e24737e0f8616836909fbfe3efcbdab5016811822bcf36aecc644ec97a8c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/BDDSubprocessTests.swift": {
+      "sha256": "ce090c4a20cd7ff321f45169551d490f180fa5dd75e9d14f682c044312c9f259",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/BDDVariantAssertions.swift": {
+      "sha256": "b5b038cdffdbe257714ee59365f0ccd9bd79eb1675e5bf7414e0495a17ae94b5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/AnalyticalMethods.feature": {
+      "sha256": "a66f553e759551ea4b6bcd162f6e7ae43b0baa9c6f2b83b1b27acfc285b38eaf",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/CLIParity.feature": {
+      "sha256": "daf15bc974ec9bf27a9cf1e135d0ac73dded1dd71edf115108c3588e263e3425",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/CoreOperators.feature": {
+      "sha256": "bd7f549262b258aa3f48956c5692559a1cd6469f7f6dababe6256753a376b113",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/CorpusAnalysis.feature": {
+      "sha256": "befe6abc1d6a3dae6648ed1f0c0daf29dce0b3ea758081549dab1ca9067a6a7b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/EvaluationVariants.feature": {
+      "sha256": "b1ee98eb729a98e0fe9c357d69c1dd28eecda2709a01cca9b02bd922a5142802",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/InterchangeContracts.feature": {
+      "sha256": "7a1bb594118745effb11780bbf21b7b0d75748885bf5ddd60743792aee79be1b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/PlannerContracts.feature": {
+      "sha256": "5b62fe60a3ffbcc7421cb71c83ce4ed4f66d9ea42ff6ecdf3138ea461dceb105",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/ProjectLifecycle.feature": {
+      "sha256": "e6e893d985d814b50f992679f0aed5554e2eb55741e37360d8fa7fa5d90c6971",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/ProjectOperationVariants.feature": {
+      "sha256": "e26e1273471e38921ca91ca780404073096a262c0304ca4d278ef2cbb916915b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/QualitativeCoding.feature": {
+      "sha256": "5c0205ac253c0825097ad0566c1f75729d2b5ce523ad46f9ccb41636a29cb5e8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/RequestValidation.feature": {
+      "sha256": "c93a867553b9b9f4444c276d9cc76493c13b45a15631b7bb2d16c6147823d01e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/ResearchWorkflow.feature": {
+      "sha256": "8795aba28dfe6baf0e49b299002c1a9375084d435ea11bc8b72267a36cb2fc54",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/ScientificExport.feature": {
+      "sha256": "5e5ceec549bf1e67f8850b89f30be04607f9828eb35a51899da59a84484e9958",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/SourceProfiles.feature": {
+      "sha256": "e9dd7813a386a60d502ce45506c725626758d9b0190276d77d53bb740a87f6af",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/StatisticsMethods.feature": {
+      "sha256": "1f3a2f0253bc91414bbcb03fe1629666ac23c30cdd8d667bbbcf75506ec63747",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/StudyWorkflow.feature": {
+      "sha256": "972ad1b3ab3c63a953afb38a5622a270984935e3034fb959e4efcd49aee992ec",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/TextAnalysisVariants.feature": {
+      "sha256": "e04698c721b8546ff0487dd948e3977750709a71d0c5ae258c5adab7b79aca62",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Features/TextQuery.feature": {
+      "sha256": "bf47da7f5142e34f1f0d0665f6ca7ff26aae840a53f301a8949b7f37f453ac26",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiAnalyticalSteps.swift": {
+      "sha256": "6d7253349e267a52849f4a53f642a119ec3aad6d19fbda2904d038aace141deb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiBDDLicenseTests.swift": {
+      "sha256": "a8250e5b27f8b0d8e5ddb66533d73b1bb2ca1be2a279401370c7733a8fffdf8b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiBDDRunner.swift": {
+      "sha256": "22fe67b6c8dd5f1e6876fe68eb2e02884ca44d9012ae7b325eb2ecb6ecdd115d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiCLISteps.swift": {
+      "sha256": "aee93cd87bbc39e78b6d2d195a7093780db0693f3feb13b87fc6f29f86650dc7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiCompleteMethodSteps.swift": {
+      "sha256": "a9bffff0083375535ffc756025a48afb52daeb0fbfe15b160b99561c8592771d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiEvaluationVariantSteps.swift": {
+      "sha256": "97827f43cc879bc8aae86b2a4dedcc7e70470c0ab64d2321f28eaaedabe36bed",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiInterchangeSteps.swift": {
+      "sha256": "e9596a77d68d32724ea964456d2e3f81441e5a61f012026e1809883cfdc63cda",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiPlannerContractSteps.swift": {
+      "sha256": "a81837e3bd2b5503b81b6154493a2a79e299874310cf98e03131f3afa6ed0ae8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiProfileSteps.swift": {
+      "sha256": "5ca01c78e2fbc0c6cb39c44912422a901305d6639a0ff62b10529ae5d19287a2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiProjectVariantSteps.swift": {
+      "sha256": "5c78d7010f131ff3e75ba839629dac073272b9041fac28f3eca7c65f1a26fce1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiResearchSteps.swift": {
+      "sha256": "6ac621a3b74cb62e4d5e28274484ebc798c67ad954d5d69c705750acdc4c2729",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiStudySteps.swift": {
+      "sha256": "272c4d597a1c3628444c31cc7c1b2bdbe901197431071c1d21e064e70ef62e4e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiTextVariantSteps.swift": {
+      "sha256": "098ecd46b070dec4d9469ee90251aaa09ebd95766c970c0186bf33108cd88ea1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/GlifiWorkflowSteps.swift": {
+      "sha256": "f09b644b6ac53203d7f4cb13fec5eb62be08dd0795d5223d5a9ffac98324f0b3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-LICENSE.txt": {
+      "sha256": "81f47968bba326e331d547c1a4030f240512d62cb6e8c537cec2616da82d7d72",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/GlifiStudio-THIRD_PARTY_NOTICES.txt": {
+      "sha256": "dc869382f68d264c0054b209cf7f7c0926e09df5daeef8c9fd9b0895acabf944",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBDDTests/Licenses/THIRD_PARTY_NOTICES.txt": {
+      "sha256": "4031f3de35638d2d3bd578ab448b46929cc946157c3cc4420c178a410b755679",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiBenchmarkTestSupport/GlifiPipelineBenchmarkSupport.swift": {
+      "sha256": "f80f78f47e4aa01d1c4b80e0e75d61dd6bb2f766524feef9f62117952b7e9655",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAgreementAnalysisTests.swift": {
+      "sha256": "b2e3dcb457d85230eb8a5933d4650c792a869abdb9207adada647c5be2ff9eba",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAgreementExtensionsTests.swift": {
+      "sha256": "c57cf825070dd6ef8513c71acbdac70c838799c90a62a6ff344c1f95bc86a630",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAnalysisExecutionTests.swift": {
+      "sha256": "1e517b64200ebbe5f95b22fa08e6174a9f4c3084f3a97673261e410b7b9ae16b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAnalysisGraphOptimizationTests.swift": {
+      "sha256": "ec45d7d6e615692536cfa8aaa9929c6258e7d7c6efa4fae438296212e5c585da",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAnalysisGraphTests.swift": {
+      "sha256": "89a305512e697656a5e8fbf00b8fa6e5880486692edd149d19c3df87daaa2e73",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiAnalysisPlannerTests.swift": {
+      "sha256": "52914b7fd3b43418daf33298eb8a3ce03982abad8457b2348a8fd5693ee66b7f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiBM25SparseOptimizationTests.swift": {
+      "sha256": "4be38916560e13e71a4e19812ed87951e52db6346bce450c92699ae21688ac88",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiBetweennessNumericsTests.swift": {
+      "sha256": "2cbdce8fb55afa24cb1278003ddca43f12fcf2a09cfb00e8f1ccb8245ea0628b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCSVExportOptimizationTests.swift": {
+      "sha256": "1d5eed7f7bb5d84f250922cc4d06ebac12684ffbbc912608162d28207f89f04d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCanonicalInputDigestOptimizationTests.swift": {
+      "sha256": "0fc8e1cc660a463e0337c099f320618d35ea05416e062f9e24e427de2daf5852",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiClusteringOptimizationTests.swift": {
+      "sha256": "84b29b540f5ef6a7f715ef4f67aaf6f6da547ad3062ae5bb70e47acd24463063",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCodingOperatorContractTests.swift": {
+      "sha256": "31a1ceea1bdaddc64d481f24797a3a6ab35dbb822a4318be1533ef5d6b433774",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCodingRuleReauditTests.swift": {
+      "sha256": "279c9564102566fa4f9c9271a2577fa74bad1d6e49f0a0d100f0b59e2734d92f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCollocationAnalysisTests.swift": {
+      "sha256": "5e280c667647f689cfeec32405e7df396411ce5f3cfd1c1790ecdd5e2a181920",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCollocationOverflowTests.swift": {
+      "sha256": "fb37c93d02017a21a2715bed3dc8ed3504a7fb5ec8adb9d84e67464ef14b6aba",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiContingencyAnalysisTests.swift": {
+      "sha256": "978abd9f9a760b0739f3e5b28d3e622dd63edabec3ba23324f64d48b218f734f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCorpusAnalysisTests.swift": {
+      "sha256": "bbea6ff495b71ec7181b01cb19f72187a11686d86c3370dcad81abccd62ddf06",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCorpusCacheBudgetTests.swift": {
+      "sha256": "4c685d46bfe6b1d139c11237a649bb4a735a8ef5c074e8441d803f9255963818",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCorpusDerivedAnalysesTests.swift": {
+      "sha256": "84cf3a7a4f9a70b05fd18ff031821d1abf962afeaad9c6de96a581d017da54c1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCorpusPreparationTests.swift": {
+      "sha256": "6cfa7f80c09defa210442597f4260cffe8e23b805348680c3b3b2f346400fc1c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiCorpusSimilarityAnalysisTests.swift": {
+      "sha256": "656b061c5deaca2850b056c8eef327a4234eb8831f8f6391ef30bf1fa7e1bdcc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDigestEncodingTests.swift": {
+      "sha256": "dbb71597b02141e2e49efc9ae9b88b132f618f0082f6315c9e6dfd56c106e778",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDigestOptimizationTests.swift": {
+      "sha256": "8a91099b99b3410025de5b982019d43a1539f3d9fba03f07778d6ad91d763362",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDispersionAnalysisTests.swift": {
+      "sha256": "d4b2e5935416383876c34a53f265aea1a7b6f56352c8f8d0d9c55e65ef569eb7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDistributionBoundaryTests.swift": {
+      "sha256": "6affceec6d219bad989df90d8a24e3cb978850e48cf906aad3e0b460cbf7eb86",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDistributionOptimizationReferenceTests.swift": {
+      "sha256": "9ebb3a27b477d841aa395caf96556781e168bb18d978809e9b59b2279d716a27",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDistributionOracleGridTests.swift": {
+      "sha256": "dc4ee4d10a9b4fc82b440e9da339940d475eeab383a024cd40c8a60c9f419508",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiDocumentExtractionPersistenceTests.swift": {
+      "sha256": "23223851a03dfe3b750bd7742cf3dd6e287409be72828dd5c0b4a4131a8e36a3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiEPUBFixture.swift": {
+      "sha256": "fa3b6e9f17ecd79239a82afa402731644157ce9150dd741e0c54cbeb85db96c4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiEPUBImporterTests.swift": {
+      "sha256": "dbf692db2ccdeed3ba1f49e9bd62757b56183dc1376e04b405b012111274b4b5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiEngineTests.swift": {
+      "sha256": "7975e1bd4b997c161870d464f6d14156b938f97d2676d45156bd84e5467bfb05",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExploratoryBudgetRefinementTests.swift": {
+      "sha256": "c2ba473d4cdb6904c3ce62a7ebcca83894d1cc7fde92a0eab89030300d1737ad",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExploratoryCompletionBenchmarks.swift": {
+      "sha256": "e67712320c84c6b09c4b50c5ab9f45f906c92a3c2ded807f064b8fa9e395de96",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExploratoryCompletionTests.swift": {
+      "sha256": "ea4d53d7dddc64d5d366da731ed47e4c9fb7186ebd36789e4b399b8ee83979f4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExploratoryReauditTests.swift": {
+      "sha256": "bc4d24ca474d657e998653a4526c2af60b6c2cebca0da5960944c918ab4e4ba0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExternalOracleTests.swift": {
+      "sha256": "87834882392ae3946a63493b0f3260e91e18d36a9f1ba1f650ef75a5bb9416cc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiExtractiveSummaryTests.swift": {
+      "sha256": "a9c0c47de84ca33da8ae72624362052132c9e09461d8de3b6d4afed7322d117c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiFactorizationRefinementTests.swift": {
+      "sha256": "058cee139a32725b397b0a00ca7125f11282c8cb512470d07ad38ddb7115b8b3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiFailureTaxonomyTests.swift": {
+      "sha256": "42d3c0cfba3298713b9b32e7811dfea74b5a2c5cf4d19329a270d5ca0b249562",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiFuzzTests.swift": {
+      "sha256": "b193f36478e445e3ded8ab7408c1c531d6e9a04b6a6d754d66eea6fcbc0344b0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiGraphBinary64SumTests.swift": {
+      "sha256": "1b7d980663cb47483c5f600546c373a904740d6801e71e1009e73c81acb0b52b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiGraphCompletionBenchmarkTests.swift": {
+      "sha256": "bd978b2271764b65cccae155f59ca76e9bc9d86fbbf6f3275a143e456e4d09af",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiGraphCompletionTests.swift": {
+      "sha256": "2c6f16f2c784bd9aae9510f7910531c9ee8dbdb28b86abf32cee6a2f1a38d26b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiGraphFractionOracleTests.swift": {
+      "sha256": "08aca48dca1662215fcbb637e4e8c12bfeea6f13a8b5841500f34d87a543dd88",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiGroupMetricConfidenceCacheTests.swift": {
+      "sha256": "bb853ad8d2883638398599d0d3a2bd1e16b281a9f5003265e16af100365be1f8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiHarmonicTraversalOptimizationTests.swift": {
+      "sha256": "8de39c8a88ff52a38704905c22ac1c593330bc836f37cbdc4e8d085dd69c5ac9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiIdentifiersTests.swift": {
+      "sha256": "a1d5c332157be0d5f7aab0f91cde24daba07d066bda04c97c03e838097fa19bd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiIncrementalNaiveBayesTests.swift": {
+      "sha256": "f5fdd47bb7c68c67348d3d8cfe0c2fdb3610c350bba8dca58709daf8e408cb47",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiInferenceExtensionsTests.swift": {
+      "sha256": "c0061fbfc58f1d52989e1d2748f22bef7dc513aaaaf8289976cefe4dcd914b76",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiInferenceStabilityTests.swift": {
+      "sha256": "87135945e54458cbaca9064efdaa93f4e26c581162e1895fa4b140d892a86025",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiInterpretationTests.swift": {
+      "sha256": "c80491a3665499e8d73448c77fb8f43dc707aa6e991f328537b76c7a5460b3ab",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiInvestigationTests.swift": {
+      "sha256": "9286698aaf6c608836a0b8edad3c6ee03f2cb7ed98c6ad18d83811d3af03c3b8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiItalianTokenizerTests.swift": {
+      "sha256": "4c1ef242e00bcb2402282587248de58cade5cd397489e4aa00bc4786c8cb8701",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHChiSquareTests.swift": {
+      "sha256": "425c628df28c1193d903d4ef2666691e9664ed03c903926920b1374ea9ee1648",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHCollocationScoresTests.swift": {
+      "sha256": "dad042d4b95ce36a3a8ff7b94977b83475b1a515e1ef00f59207e46b8ce500c3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHDocumentScoresTests.swift": {
+      "sha256": "dc1c7f61f629688ade5c6bdbe63485381c981ecc1ce0e90ddb9de68dc2ca7215",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHExploratoryProfilesTests.swift": {
+      "sha256": "9fc8c741559b41cc1322bce0035a0a43c1ab7136f13bd18675dd49aa9e594452",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHLegacyClusteringTests.swift": {
+      "sha256": "b96e0e0e95c4766fc99f7714fd388398e3c7c73453949f8299b26d67f165cb79",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHMatrixPreparationTests.swift": {
+      "sha256": "5decf84b9873b77e459e542e0a28401d2e5cca1393991a46fd4c27b88e4b282c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHNumericRefinementTests.swift": {
+      "sha256": "ed9fd1fb8ffac183617912b3fd14953dca303fa368ab868b43e8923cce5af897",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHOperatorTests.swift": {
+      "sha256": "37fc2f769d46e4025972641042c29010a24f771572078415e3b5b32bed716ceb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHReauditContractTests.swift": {
+      "sha256": "9ea5b0bcf5546e9d5e6ca5e2894b6de7bf688c4574e7db06e977052a96f529bb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKHScientificReviewTests.swift": {
+      "sha256": "e828dedc05a87d9c809df78e8d29bbbb458518e12ed3b1faa6b3c366a4907814",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKeynessAnalysisTests.swift": {
+      "sha256": "3e6237bd4d7f6fef7ce9f587271136160975ce5e770309c0747cc60229238b90",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiKeynessCacheContractTests.swift": {
+      "sha256": "ad424baf4f0a87067da881607259468c17b158e4b7955e2174431138c6855f39",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLDAModelSelectionBenchmarkTests.swift": {
+      "sha256": "7322d2569aea35de4c96e33accc0be088c61898b95a36ab773df400460c5fef0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLDAModelSelectionTests.swift": {
+      "sha256": "a962b8eb099680e9b275bd1e8d4bd7497338054906dec9941b0fdb68f8ed6079",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLexicalDistributionTests.swift": {
+      "sha256": "da2814ff6a68947a05ab133f947826c3489f0552cf8ef8d86f4ecc2793c8be75",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLexicalDiversityTests.swift": {
+      "sha256": "f08e10de89cfc7a4f97c7e522ee5c89589b72d3464f533bd952b57e1be60171b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLexicalLawsTests.swift": {
+      "sha256": "467df3008ae747af89708a7214ea45a03e31e2256c40774210ef049383a27066",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLimitClosureTests.swift": {
+      "sha256": "f653ae49f19b5abd5343ac4700fdd2ffd098c5abd2fa6c45cbe87ee57468f0ff",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLinguisticEvaluationTests.swift": {
+      "sha256": "7e32c602a0cde90752aeb37676de91b71c8293cfddacdbf5182632b035f6fbeb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLinguisticPipelineBenchmarkTests.swift": {
+      "sha256": "d1d4500e178b33fb3733185c3d0c98c6c5aa40efee85c43ecb31e8fad7efc424",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiLinguisticPipelineTests.swift": {
+      "sha256": "d9af9df52a5f9449a758c3eef26ab52c697a086f9cfb6b9e854e4048295a162f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiMarkdownExtractorTests.swift": {
+      "sha256": "e40d592cdfa87623a9269d75b152a82bcafed29eca22525d81ad83b9a2c399ea",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiMovingBlockBootstrapOptimizationTests.swift": {
+      "sha256": "52bb470b8f787551b54e2605f831c1d4239a317478a891f874b8408e56151e57",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiMultivariateMethodsTests.swift": {
+      "sha256": "8cc615f598da2f63bf81aa4fa40a2ae66f0d3b27d6a753a8b54a3c6593283a61",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNGramFrequencyTests.swift": {
+      "sha256": "8b53bd9d007389ec9ec828230ef506a56518f98602c18f53a340dae763c375a7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNaiveBayesNumericalRefinementTests.swift": {
+      "sha256": "db9c9d5b0d1ab31e6762603d8f4a0dbcb08c0a3835cb966702d5a4d2d432d264",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNaiveBayesReauditTests.swift": {
+      "sha256": "fc109d0b666d37746ae8899f3bf9e926ac118d891181d86fce73e220d9b0260f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNaiveBayesVocabularyBudgetTests.swift": {
+      "sha256": "1ad7de6caec223d345b2248a36801fe563c880d58211b345fdda66909ef0e05e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNetworkAnalysisTests.swift": {
+      "sha256": "ea8b0e7740405cf3556c855ade5d417391c9cd51710d18c42c183d634fefdc64",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNetworkExtensionsTests.swift": {
+      "sha256": "edb601cd073428c4ac5ddf4246a10422bddea49d082d5718bc3ca79ff4da57c0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiNetworkScaleTests.swift": {
+      "sha256": "7f8be141031f8656930111017710a76db4e41868e95e4a6cddc96e508b738acc",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiOperationalPolicyTests.swift": {
+      "sha256": "698be7fc5914857ee4276a655e12285f832271403ffa856c918eeb12b503ec82",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPDFImporterTests.swift": {
+      "sha256": "7172a1216d10b108c3f5573de1209b304988baae5320fd032d3c560b2ab658d8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPDFOCRExecutionTests.swift": {
+      "sha256": "eedb6777302edbc127712d883c72c69dcaffec0dc5ebe60f0dae65df7c66eb58",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPDFProfileProvenanceTests.swift": {
+      "sha256": "76426168b23422a9d6d1732aebdc6b6fcbb4593684a7d433cca612f6ad19ef0e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPDFVisionFailureTests.swift": {
+      "sha256": "5775030d88ac628717516fa818915d7e004860855b5cdc34a7a9c37e477533fb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPackageDirectoryTests.swift": {
+      "sha256": "bb3b87c1fb4e88c4fa3be66e90bcabcfc894726546e7bf4ff9d1675d7144bf8a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPairedLocationStatisticsTests.swift": {
+      "sha256": "a4aec364f0422187b5df40061979942ca35943c2066f97d2d6d6946f94f95903",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPlannerBudgetScenarioTests.swift": {
+      "sha256": "c0fb0466797de4e8788df61be1666a38ad3bbe0d26fb9ab255380a25f779a8f8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPlannerProducerRefinementTests.swift": {
+      "sha256": "71a2791af25978be22e8dcc7b359f73a7cdf6051b21919368b37a6466b0d5084",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiPostHocStatisticsTests.swift": {
+      "sha256": "d49dea6cf02b7062def40bb0626be9d54ee78654aa91d756566644ca6d93b14a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiProjectCandidateManifestTests.swift": {
+      "sha256": "6fbbece59b2eb86d46c4084dde3cd263015d71b46248f0202dd65debbebad2db",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiProjectPackageTests.swift": {
+      "sha256": "d07c06554f3eb6b3fd8f0de06dcfbad77faecaccdb378555b60e80f151c4a7de",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiQualitativeHistoryTests.swift": {
+      "sha256": "082154a39f64a72e648555469feb8ff94cf46791706b230490196e4fb1eb86ea",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiQualitativePersistenceTests.swift": {
+      "sha256": "db2f87815437ae5f69202c43e3145277a191b4bba769f6e8d292218033aff535",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiQueryASTInputTests.swift": {
+      "sha256": "6d546b4c46e68f30d21a7d6a0cf1c57638d9640d5c1ccf17f17de3fabdc90e22",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiQueryEvaluatorTests.swift": {
+      "sha256": "3c9d29b01418d60b71e77ac914a8976a4f8c683e8649e22873487e54f686b67b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiQueryParserTests.swift": {
+      "sha256": "27265652d51e63a8016f1a7470a12fb1f5b08f025b6e0f59c5667c1aa6d05607",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiRankAndCorrelationStatisticsTests.swift": {
+      "sha256": "27ce2f6115b3637dccc724b4b26d643910a16b47e11d3b900ea32eacb534320c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiReportDigestOptimizationTests.swift": {
+      "sha256": "a77cb9876f33a54207ac04ecb7b424ea34eafa6f0be20697b492edcf7fed1b09",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiResamplingCancellationTests.swift": {
+      "sha256": "d11c4b2d099e69339a53376dcfc8e61aa75169583142c6db39263e2b7d745bab",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiResamplingStatisticsTests.swift": {
+      "sha256": "e8d813186d40f2eae60cfb5dc81563858ef053bcf6939c1814f1861ab8638173",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiResearchReaderCompatibilityTests.swift": {
+      "sha256": "cad7d7e462751deb5c41c1c5a6d3797b5fd31b12ec60682d451c8813d9195a83",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiResearchStateTests.swift": {
+      "sha256": "147e33f1a7950826414081539dc4037b4b38323cfd687160f25b0eee8625d150",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiRichDocumentAdmissionTests.swift": {
+      "sha256": "45da21a8ad7d4f9bcb47fa632fa0ba9be785c69c299edb45a53de5bdc2b528bd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiRichProjectMigrationTests.swift": {
+      "sha256": "ea600b9877ac193a054617e1168c456455a487506d84beba24256cba9efddd0a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiRuntimeExecutionTests.swift": {
+      "sha256": "57fcccd622baf90e0b7eeda19306e3b36dfa20a041233d2fdf5f0be07f09a38b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSOMGaussianRefinementTests.swift": {
+      "sha256": "ebe58c473a3a5cb400236b270babbe81be6244f1fa84e72c796459370053cfa5",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiScientificExportTests.swift": {
+      "sha256": "597f05523d5ffb5791625df2199a3bd16492c36328c9b05a343a6aeb0bf46d7d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSilhouetteOptimizationTests.swift": {
+      "sha256": "6840f678408c5a951c8686d8c980c30df452a192a9c66d14a86add1bb05b4e02",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSimilarityAnalysisTests.swift": {
+      "sha256": "d0221a0c39a15082b88462ecdd1d35a9ab9a3b8f0e4fd77d4cc1ae47f51c3b56",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSimilarityNumericalRangeTests.swift": {
+      "sha256": "80d679b9a54d08a90d2b5eb7ad016cd4030b3951e24769cb3251f76688295bab",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSourceFileReaderTests.swift": {
+      "sha256": "1cf0f8b5d17681ddcef68d140915bfc2410920e615425474fdad894f8d8df799",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSpanMapCompositionTests.swift": {
+      "sha256": "d699a5d22c9abe4ebfe0e0bce41b27b4cbef3d2ffea78e50806110cd305308e1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSpanMapOptimizationTests.swift": {
+      "sha256": "6b5c693eb2d1a028eab1ae0115728c24609a9b4d043c6a53eab97c5b8254c037",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSpanMapReauditTests.swift": {
+      "sha256": "5336d1e0929c45f7682f5953c1ffd30c53ee9bab884f2d108d1d4c390598adb0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiStatisticalFoundationTests.swift": {
+      "sha256": "359b698015ddb28d8692fc2e7762441bcb260a3658a8a2a2c2a24c46488b4491",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiStudyTests.swift": {
+      "sha256": "89ef28b532cdfa2df04f41f07a4413ef6f44d78528ea7a16edfcfeae1fae8647",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSummaryGraphTests.swift": {
+      "sha256": "60443bfafcf0888ab5ab84eab0f96c6d8e98f787e40ecdc9d7231605605c23c2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSummarySourceMappingTests.swift": {
+      "sha256": "4773af31251a21ca2608c28df030e31fd5e97270f8c53e389936600ca6f39efb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiSupportPoliciesTests.swift": {
+      "sha256": "67edb6f59c8e6cc8b278c6e50c0fb3aee4180d89b6e8048fff1ff9aa0b1da975",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTabularImportTests.swift": {
+      "sha256": "caea3eaf7207f58a463997ee98a956e44af65ff511484dde371859a17003368c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTemporalAnalysisTests.swift": {
+      "sha256": "cfc376b0bba3875c89e07ce34ed9b5f6a104f8ea8fa00a694779651367b0940f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTermClusteringTests.swift": {
+      "sha256": "bf6fc0376ea7b173d24872d20b5b9a3af0805e8661f78238e3c799b40ded2b69",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTermExtractionTests.swift": {
+      "sha256": "820e38a6006b5d601e8f68b5a86b6d92cb097ed7271b41f5313328dfcfa4ecd4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTermUnicodeRefinementTests.swift": {
+      "sha256": "ec5b7b37fa9407b56953ca0f229508745bb9f54f1652fb175ce643395efc1556",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTermWeightingTests.swift": {
+      "sha256": "537ac8e44c252e64f8031ec678c43dbdcc2be9663e715b4def829a0999f4d378",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTextImporterTests.swift": {
+      "sha256": "f4098f818a36ce17f430b750bf29d33cee6ef7ec14d5b2de7afdeab666b041ef",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTokenizerOptimizationTests.swift": {
+      "sha256": "c8ca11c2140c27b9b5141a253fa7ce4308cc69761fd942e1de08733bfa7371ef",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTokenizerQualityTests.swift": {
+      "sha256": "a7a5258cc012bd005e18e9e7281faa1a36014cc27ea42b59c07d6259353093bb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiTruncatedSVDTests.swift": {
+      "sha256": "7e2c65cb0988adea988daa04feb6ad271aa458b19644a7903d364f1cafc2588f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiVerifiedPayloadReadTests.swift": {
+      "sha256": "cbc9e05de9899dd709174208c01629691710c4ffc6ee9cf79e5506d9060ef428",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiWeightingRefinementTests.swift": {
+      "sha256": "5edbdbfe5d2d1f400e38874ff80766400a16c838aa15e9445e8f4891174823a1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiWelchANOVATests.swift": {
+      "sha256": "435e2bc1c9f9ddbbc4aa5a4a64243ec69b800b7a44f35eeb606d8a9d46ef847a",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiCoreTests/GlifiWindowCooccurrenceAnalysisTests.swift": {
+      "sha256": "d2c34efcd84f347e5f61ecc43c766219266b5e123d58ba470c30cc3586701020",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiAdvancedTextAnalysisTransportTests.swift": {
+      "sha256": "b632e36c2c8475b09ba47b9de6018010418579721f2cea21ed33e73d5d858fde",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiAnalysisScenarioTests.swift": {
+      "sha256": "4992c04fd016179a8e76f05a64d9ae2bb776fd1d23279185901de748d68b7853",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiCommandJSONTests.swift": {
+      "sha256": "07fb0f2180accfa19f10e36476502735387fb50b52121a4b5764679451fcc129",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiCoreOperatorsTests.swift": {
+      "sha256": "8529008c9284664070a076abb10da5b20c2ed18abeff110765b40fec237dd7e9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiDocumentImportWorkflowTests.swift": {
+      "sha256": "b29858192dbc65cc3e7b05674a898893840bf33c2c38a204d0e7dc96b1fa0103",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiEditorDecimalContractTests.swift": {
+      "sha256": "f86df1f3849c89e29e4165d800181763dc47429fd4ff3587134a8646fb4684be",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiEvaluationCommandTests.swift": {
+      "sha256": "120c49bb238040a18494338eb94a45ba21387abbc12afba96f383e6aca8c34aa",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiEvaluationWorkbenchTests.swift": {
+      "sha256": "df1159b138a9479215686892ea262f9faf96f41b99c0f119738cafa3cecb107c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiExtractiveSummaryCompatibilityTests.swift": {
+      "sha256": "b15744e1bc59286d4b6f34c514caefbe8f4c96c1c411e0e35cb5a5645d51a19e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiKHAnalysisTransportTests.swift": {
+      "sha256": "72623dc4c34aa39cc13ccb8fc08f37ee689714ca5b79a4241a31c203383cc61b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiKHOperatorFacadeTests.swift": {
+      "sha256": "f61e28e2f86ff3c216a3fefd19b19a0917a2921f3c8f05e66c7d84e6481477d4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiKeynessOptionsTests.swift": {
+      "sha256": "8710cf931a247517b9ae086339c8417c37600295282b8b81fdd1df43c2acf256",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiKitCLIParitySupport.swift": {
+      "sha256": "b47e5e38f7ae23bba51b0e2d6ef38d05b7ae72ddd09b07707c192ffec6b29708",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiLexicalStatisticsFacadeTests.swift": {
+      "sha256": "41c52dc3b1b7ac32b14fce3d70015210276222d545a1877d8b062d33600fce8e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiLinguisticEvaluationFacadeTests.swift": {
+      "sha256": "bfb3c675cf625912182dc5490e3b538715b92a2f6c7004a9452f9b3f32f3c7d9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiMultivariateProjectionOptimizationTests.swift": {
+      "sha256": "8ebfb7a50eda5ef0e2ddd11a3c14a973c06f4af26852551b305dbdeef11ea2c8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiPlannerScenarioTests.swift": {
+      "sha256": "ad85c5797f048896f0c3cd78a8a5022c1026d65055d5e83bce4dfd667c1fb619",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiPrivacyAndRevisionTests.swift": {
+      "sha256": "f15a71ec20ce52a32bff278391077c179a0b0a5ff5aaf367ed1d23d4a9cd0eb9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiProfileCommandTests.swift": {
+      "sha256": "1ebb75d58e2516ae5e842f83a7a051d2bc780d5e010073f39b90cd29a7ece5a3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiProjectCommandTests.swift": {
+      "sha256": "a86113decf930f17487107d3886e3b6a5eceda023e0745b6950f0768e84d60d0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiProjectLaboratoryInputTests.swift": {
+      "sha256": "c2ab60612584be183b9074050c2bfe598cdb10ae8b782d4d5d9a97a3731bd642",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiQualitativeServiceTests.swift": {
+      "sha256": "37c51848999e0f1d67e1f90b81bc0980791c61aa55d73a8f8a514a1ea6b4996b",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiQueryParityTests.swift": {
+      "sha256": "45cbf6031ff98ffb0b1524c92d9b3344e2de87845a3bd16354258fa6061e4023",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiResearchCommandTests.swift": {
+      "sha256": "296802c1566ee3553df074bc1398a67b4e177b717cc9f7b39197050bb9bb6b41",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiResearchSavedIntegrityTests.swift": {
+      "sha256": "8fdc0401052d328afbdd8c50e5a1bd9a00314c96e98021da243c5b9793b5ccb8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiResearchSessionTests.swift": {
+      "sha256": "80f50f91b4ac4a8a0288d1fb500fad2f7f8e3e71b6f3408cb6b2dba8fc48a9c2",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiRichDocumentRuntimeTests.swift": {
+      "sha256": "36875e073bd84fb8b8bddd24de44a54b3ef379989883aacd5eed19edccc342d4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiSOMWorkflowRefinementTests.swift": {
+      "sha256": "44516a787ed26e99899e89989341e2fa22a65c16a1071ef7aeaabd04c70a8bf1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiSavedInvestigationTests.swift": {
+      "sha256": "7cd041128602ca5b30cfb66561f7dd054207b2c6ee1463e0d647d2dc1e8aaa5c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStatisticsRangeContractTests.swift": {
+      "sha256": "6c3b174f6c86556a2cb7c051da98a76ff7008d15ae7eef9616b570ab13240525",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStatisticsWorkbenchTests.swift": {
+      "sha256": "7f54ae0624cfcab0d87d150644df3aff16d43d07c417835aa846bf45354ba036",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioExploratoryCompletionTests.swift": {
+      "sha256": "eda2fd23d4974867389e973e514b8a1707c63f72bef4df05d26f39d876e1f2be",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioGraphAlgorithmsTests.swift": {
+      "sha256": "fbcd65ac1ea2009227df3e99f442fcb4c2bb4f73bfea9ba21ef6a429c1e94ace",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioLinguisticPipelineTests.swift": {
+      "sha256": "7e31027c2305e1a1b30280d548078df1be4714856708ad1bdec9ceec03df690d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioProcessActivityTests.swift": {
+      "sha256": "00bff9f7e2268068bdad6f6d93361cfcd7b64f2b595db5fceca98aba236be332",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioRuntimeEnvironmentTests.swift": {
+      "sha256": "011d0a461a1c949656e32e43659e25ce048a6740e7f3c88fc19a2798a0794525",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudioServiceTests.swift": {
+      "sha256": "17e07062ff3eae3ce690a97201af4b8ffa8ffb03b8e4eaf1da54f99ac83bac0d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiStudyCommandTests.swift": {
+      "sha256": "8deb917ac9d47392ac0ca5a3d9f5dad629f1b49ccf4c46fa6911dd7ae3ea14a1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiSummarySourceMappingTests.swift": {
+      "sha256": "dd37d97800f64f5c3ecc77d8d5b096f1f7d91d8fb930b0ce31b20ceda1fd3fe4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTabularFacadeTests.swift": {
+      "sha256": "e4ce255e146f0091cb536961d0df1d0caa2b8101796015d56d95591f66fb2669",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTabularProjectTests.swift": {
+      "sha256": "9b93f808194633298c27959a98ca8fc7ab8b87cb669b08a9584f0191b5b88407",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTemporalAnalysisPresentationTests.swift": {
+      "sha256": "4abdfe390723353c3a78395392a29f617da239ddc855608fd8d76f5ca55a49d4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTextAnalysisFailureContractTests.swift": {
+      "sha256": "8fd0b02c7c18f42e04ba2f5950b1a4a43c9bbe10ce8094e7044b4b360582d5af",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTextAnalysisReauditTests.swift": {
+      "sha256": "f26248fba868993bcde826a57c5844bb85c7f1bfae596936b6294f4e71f131eb",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiTextAnalysisTransportTests.swift": {
+      "sha256": "809c5fffaa8fe1b9dcf594c5d7483bd1162268900fc658c183c4f23e69f9fe28",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiVisualExportCancellationTests.swift": {
+      "sha256": "da4d4d9f6e5ba788f9fd91f08d121b10bd41c2b68377e987274694ae0ca8afb9",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiVisualExportDigestOptimizationTests.swift": {
+      "sha256": "e014f7e050a2f6c8fa0a5b1ab74d3689a2dbee07e3216ff1541dc2eb2baf7326",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiVisualExportIntegrityTests.swift": {
+      "sha256": "d99f4aefb5037d04166c7513780c556a3b8dfd5ec5107e85d27f0518e8d94a34",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiVisualExportSourceTests.swift": {
+      "sha256": "16363d97f698804872ed9319e24663a46a8a29a6b59280e7053d66b042f4811f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiVisualizationTests.swift": {
+      "sha256": "402e04e89d5b0379209609caafec6cae26e7235dbe5d74bd8965ee6e5322f356",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/GlifiKitTests/GlifiWorkbenchCaptureTests.swift": {
+      "sha256": "923f7f61a934082333182befcb19b1ba5bb6b5844b3e3ee4cb71e1e348e368c0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/kh_coding.py": {
+      "sha256": "77384569cd37c66bbdf75add587e62ad5a73f4836786958810b8e9329f98a9d7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/kh_lexical_profiles.py": {
+      "sha256": "6a5ba37125e58b1f4b2b363edfcdfc2c74af111acd7a1c331faaa285c1b3b66c",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/kh_refinement.py": {
+      "sha256": "c19f130e2a76cce5bfb5536a8842757a4d9b846bbc2fa18c428cdfc1d26240f6",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/lexical_laws.py": {
+      "sha256": "e24b00d78c0bb03f2b2a58284e3e4cb50a5a1ab0c6f50cec7df6aa4940f5a2e8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/silhouette_extremes.py": {
+      "sha256": "3ef100dbb24ac0d924fb702c0a35deb01c362fa38da3d45160503a54f1354c53",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/similarity.py": {
+      "sha256": "92b431e50c38186cffe8576d188a07c3a9282732f7f2c3a9215f576bd59df05f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/splitmix64.py": {
+      "sha256": "426d3667880f1e3b37b0c5c95d2c39254a169b668d743427263e8f34cd62b992",
+      "mode": "0o755"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/summary.py": {
+      "sha256": "e03eb38b40ba09e7215ea4ea6d63b17f423b0625634485f7714bd799301d4353",
+      "mode": "0o755"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/summary_graph.py": {
+      "sha256": "02a64b6c9b3ab0b7310384d26103caebb495ff2ec59ef208fa810163942c04bd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/weighting_refinement.py": {
+      "sha256": "6b5c63cca1f17ae9a71a866382935bca9511396ddbe1caf153d2c15195fdddd4",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/Python/welch_precision.py": {
+      "sha256": "45a0cd29fdc59a44ffb57053fad65a58e867d14d8172c284bba2195e2f6e38ac",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/agreement.R": {
+      "sha256": "cb24330513b7549a0d81de6f7bce6b3acf9ecd21e0ef39d3ff0ad8bc551d1522",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/common.R": {
+      "sha256": "c1339699cc580f2c41a829be5b39e95bb7dcd7cc1505b9d37b5340ae66a70821",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/distributions.R": {
+      "sha256": "cf226ec08d66954af6594ea6261c5822e3d525811daadce897d9f45c01dff58e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/diversity.R": {
+      "sha256": "5fb41d240067b5a272170613028ddb82bdfe1d6b65a7e407ea094f11c2520043",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/inference.R": {
+      "sha256": "6fd237b31d152e269ef6202acef2a3d8b35528518960967a863b5f8eff6086d0",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/keyness.R": {
+      "sha256": "0b31b5e777b999afcd3ddaad0837085aeb19be20ac8e9d0cf23db226db715d48",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/kh_chi_square.R": {
+      "sha256": "a1c1672b50be46b7413bafa64a40385f657487904ad878bb1a9876ce4ad3afba",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/kh_document_scores_ward.R": {
+      "sha256": "024965ce422523f8f64c4de25cdc72bd2f545156d35e85fec530ccfec9be5ba7",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/kh_exploratory_profiles.R": {
+      "sha256": "d901a5dde9e2ee33277f47c63055d115ad3c0471f846d644c9db37ae005a6135",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/kh_matrix_preparation.R": {
+      "sha256": "63424f3cf3aa9d03161fa204f70be167df28a05efe943ed0a2708f966faa6d7f",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/kh_operators.R": {
+      "sha256": "06ed9dc010b47f9ea7860c8bafb9fd0151264dfc31680272621cdbcdd76de1ba",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/lexical_distributions.R": {
+      "sha256": "64e8c609689cdab8aaad9d3f993d01d6e07b0bf364d2bec7aa278dbcbac495f8",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/multivariate.R": {
+      "sha256": "65a1fc013226169e9e622ee568c640c74b52480323d989e826c4e88bbbf3f20d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/networks.R": {
+      "sha256": "d563799e070a6809e38b5f85648bbdff85d7002c559fe2c0585408f007bae885",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/ngrams.R": {
+      "sha256": "2a71a2d998881e85e0d7420e5ff9978df0130647dfdcf5964256a5add166dcc3",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/posthoc.R": {
+      "sha256": "3e159a2cc836e06af67139fb5f9e104e9e0caca558c498a32406fa443cc3fd4e",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/probability_distributions.R": {
+      "sha256": "7df7cc1fa8226263f9c73e41c39d9cf1e0e828ce054e0c4f96287a59820b18f1",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/visualization.R": {
+      "sha256": "09bf68f3fc20d5383a2097cba957358fed8b791c6eb0bcf81e0a8adf6de01853",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/weighting.R": {
+      "sha256": "f55d84c5c91510c6c0ccef7976678c72d402651a2464a71f04ffa61ec487bbdd",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/R/welch_anova.R": {
+      "sha256": "56eb2a7667b61ecd60e344fa91c6c38f8514172e5a76a217eb8673e2f690a35d",
+      "mode": "0o644"
+    },
+    "Packages/GlifiCore/Tests/Oracles/expected.txt": {
+      "sha256": "ad91a8409189bab8d785792fadfa9cb69d9a6bde1bafa939c4b2d5ed1b80ef42",
+      "mode": "0o644"
+    },
+    "README.md": {
+      "sha256": "87af6bae100b3969a452527a37b521f5fa57f02361dcce1b7e21df4ccb9878e0",
+      "mode": "0o644"
+    },
+    "SECURITY.md": {
+      "sha256": "e299030f49b4020fef101ab88a0b44e68aa0c5be9cc13275e5db5323dcb036b3",
+      "mode": "0o644"
+    },
+    "SUPPORT.md": {
+      "sha256": "0011df6b9116dc208bd430fd8c023e0bc98159f4cd8160fc84d7d0fed2103e0b",
+      "mode": "0o644"
+    },
+    "Scripts/benchmark-macos-source-lookup.py": {
+      "sha256": "3acb69c00701eca03ce11a692cf39621672ad4954e13c71c81a923a5dda09c8d",
+      "mode": "0o755"
+    },
+    "Scripts/bootstrap.sh": {
+      "sha256": "bac6de169e2470abeeeebf71707bf1f4cfbd4cbfdc8dfbdb429c95a46ee626e8",
+      "mode": "0o755"
+    },
+    "Scripts/build-bdd-inventory.py": {
+      "sha256": "3cd8131e7b4a40eceff268eca078d8097b507e26b55a020adfe20f028302fb70",
+      "mode": "0o755"
+    },
+    "Scripts/build-cache.sh": {
+      "sha256": "2acfc869786f277c079822620ebbdc5d0e73276a87e076c1a210cd36dbb2e0c6",
+      "mode": "0o755"
+    },
+    "Scripts/build-italian-gold.py": {
+      "sha256": "92e861f6916b3553de4ba7d4390918ec7948c0fc778f7af3fb00e73642666ba1",
+      "mode": "0o755"
+    },
+    "Scripts/build-rich-document-fixtures.py": {
+      "sha256": "28074469bc2a2fb37d3160fc2f015f14c4a733d2486160ebabbec06b383bc78e",
+      "mode": "0o755"
+    },
+    "Scripts/check-analysis-scenarios.py": {
+      "sha256": "c2dbcea0d5e81b560d89010d60bc53e00b3e786034e42818ba8883fe7c2a710f",
+      "mode": "0o755"
+    },
+    "Scripts/check-app-store-baseline.py": {
+      "sha256": "056a1f5c2e9a50c04115991bac1353e28fbeb9e24762b0bd1a8ffdab8ffb2d99",
+      "mode": "0o755"
+    },
+    "Scripts/check-app-store-packaging.sh": {
+      "sha256": "360051c39b59026cb1ed336666bfd67984bf8a460bbb8ab1de813fa4fea167fb",
+      "mode": "0o755"
+    },
+    "Scripts/check-app-store-submission.py": {
+      "sha256": "a483c3dfb1deb199f2e4905fc7ce4b689d614ad1df9dd67bb4e618276512de0a",
+      "mode": "0o755"
+    },
+    "Scripts/check-apple-baseline.py": {
+      "sha256": "ea8f3a0b17fc9030e33d3286b72926a46f8118affea5c68131712b8ac71584a8",
+      "mode": "0o755"
+    },
+    "Scripts/check-architecture.sh": {
+      "sha256": "e0ed4b3cfa30c8d8d7daebe7d5dc1716bf8af6afb772cc11a5d6df436ecafe4a",
+      "mode": "0o755"
+    },
+    "Scripts/check-bdd-contracts.py": {
+      "sha256": "592da85f764d82d559e3352319669d6786e1dfb8ea6e2a7e5325c40f97d391af",
+      "mode": "0o755"
+    },
+    "Scripts/check-bdd.py": {
+      "sha256": "c823e2c0bfc48b70ff1ed06285b1b529bc563b995acedd9b0c3350b342717c0f",
+      "mode": "0o755"
+    },
+    "Scripts/check-binary64-sum-oracle.py": {
+      "sha256": "7a437d71e17d7793c421c9bd1ac2a5eea33e320489f1dc52f8b0d2013bef7ae4",
+      "mode": "0o755"
+    },
+    "Scripts/check-build-cache.py": {
+      "sha256": "8a0593c5edd1ac3b280df271827757c99350737fb7c2f95ade7f4dfdcf19138f",
+      "mode": "0o755"
+    },
+    "Scripts/check-compliance.py": {
+      "sha256": "ec2ffe7a974453a9f83c9e1c3e7296a793b8f5398509edcef425e419ff1c00bd",
+      "mode": "0o755"
+    },
+    "Scripts/check-docs.py": {
+      "sha256": "cf905dc6a58458d86cb56645cbf83d8b8256efe3215c6c93e9da781ff169ea7f",
+      "mode": "0o755"
+    },
+    "Scripts/check-failure-messages.py": {
+      "sha256": "1a90b4d7f9fa188c73752157698a7a8af22e699d8af565ac18ecf130c378bbbc",
+      "mode": "0o755"
+    },
+    "Scripts/check-failure-taxonomy.py": {
+      "sha256": "b40bf2a1bd410e2b1f5d5ae4c39600e2fa3914fcd354057f4ee817dba546a343",
+      "mode": "0o755"
+    },
+    "Scripts/check-fixtures.py": {
+      "sha256": "af89318a60c18c4c743fbc9b6e55fcd448dd725c70b6c200422ae06a61083ad5",
+      "mode": "0o755"
+    },
+    "Scripts/check-github-config.py": {
+      "sha256": "a5f69ff4ca4d8b3dd85883e741736e8cd1a922c3ee64dbed981798aa73fd0c7f",
+      "mode": "0o755"
+    },
+    "Scripts/check-kit-cli-parity.py": {
+      "sha256": "58a478970348b1a28cd21787b18f3361dad7473df4710fbdc6112a07cb98885d",
+      "mode": "0o755"
+    },
+    "Scripts/check-licenses-tests.py": {
+      "sha256": "d624bd3f482f2b458b67059dd0bab5d36753530c69d75d710a6c2df9e4bb25bd",
+      "mode": "0o755"
+    },
+    "Scripts/check-licenses.py": {
+      "sha256": "a47ef9db7d3a1b320be21ff7605ab654bb0953ebd8212e214f6edd2c46e76363",
+      "mode": "0o755"
+    },
+    "Scripts/check-localization.py": {
+      "sha256": "5eb242650a31339abb9650279cca01cd9a0b972744ae68ebbe05c44f00cb3038",
+      "mode": "0o755"
+    },
+    "Scripts/check-macos-bundle.swift": {
+      "sha256": "a3be45ba4c1cbe459aa952e37aa961c0b32e37c8ebacbe09f48eb6479b6be52c",
+      "mode": "0o644"
+    },
+    "Scripts/check-naming.py": {
+      "sha256": "9f2fde414abaa9edd88f237372deae3f4c053fb8aa17fed247222cce54babe6d",
+      "mode": "0o755"
+    },
+    "Scripts/check-oracles-tests.py": {
+      "sha256": "0b6bd9c7a086f8014522cff0da58b8fcaa4c5a94b2e8870e4ce77a5b1ab2cec1",
+      "mode": "0o755"
+    },
+    "Scripts/check-oracles.py": {
+      "sha256": "7ed8e01f05f82fc3ef0f4611f717b9aa5d4c0784eb5bad9bd63797537bc806ca",
+      "mode": "0o755"
+    },
+    "Scripts/check-pdfa-tests.py": {
+      "sha256": "db5abbf9c9dda0a54d48834c5e8ce676e6bbc048b73cf9a49906a31f7fb4cae3",
+      "mode": "0o755"
+    },
+    "Scripts/check-pdfa.py": {
+      "sha256": "b76fae1a59a90377719da08a522cff3daa0084aff235cb50f09dd18f9fc5bed6",
+      "mode": "0o755"
+    },
+    "Scripts/check-python.sh": {
+      "sha256": "9e053f18ff223bf8d96baf8e6a00409883fc3f84a4fcbdc6f86b11f1c2e2cf2d",
+      "mode": "0o755"
+    },
+    "Scripts/check-query-ast.py": {
+      "sha256": "bc0dc9829edb8f3ccedad83eeaccfc4d6b6d3d372a65a406d35854f8887290ed",
+      "mode": "0o755"
+    },
+    "Scripts/check-recovery-kill.sh": {
+      "sha256": "e95097710488f9d8a17bab1e90f07d9c43fe6980841b39de2c5718ccf7ae725a",
+      "mode": "0o755"
+    },
+    "Scripts/check-repository.py": {
+      "sha256": "e9762e96a2401d72c128a3fa74663c0013b3d97ce7939dfee53f8e4b39f19bf9",
+      "mode": "0o755"
+    },
+    "Scripts/check-secrets.py": {
+      "sha256": "405b8e606687f2fd9977dac4491137c04efb3d4319369ef390610420b9485183",
+      "mode": "0o755"
+    },
+    "Scripts/check-swift-dialect.py": {
+      "sha256": "d13f9ac021614bf0ffc61922450c2ba92de9fa796498c67a4b23b20fda565027",
+      "mode": "0o755"
+    },
+    "Scripts/check-text-analysis-cli.py": {
+      "sha256": "bd162bd366f937b841e9f32d6f47bc926c7116ef876259f33d8791efc78b4929",
+      "mode": "0o755"
+    },
+    "Scripts/check-toolchain.sh": {
+      "sha256": "74b8ecc40e03cb676692b0204a2eb08285b1c1dd9f8951a64d05170c6793c31c",
+      "mode": "0o755"
+    },
+    "Scripts/check-xcode-project.py": {
+      "sha256": "839c729176ca54acf387053e2c56b7bf4395854ad005eadcdef62ec658d1f68e",
+      "mode": "0o755"
+    },
+    "Scripts/clean-build-cache.sh": {
+      "sha256": "614f6d249b9f9360be7556502ef373cf5d0f07c8aaeac546c00f13cbfa493169",
+      "mode": "0o755"
+    },
+    "Scripts/format.sh": {
+      "sha256": "c1ff3c338677ff1cdea8f79e7110085d052161e8d00776cdf37f08e94407ce74",
+      "mode": "0o755"
+    },
+    "Scripts/github/audit-repository.py": {
+      "sha256": "8bb17c2a4318e88f7ef9924339b45ca565d5f48726830d94632c6b4702bb714c",
+      "mode": "0o755"
+    },
+    "Scripts/github/configure-repository.sh": {
+      "sha256": "5d46522c26a54f628b0bff70d955232baa87f16ab163ccea950488f394592283",
+      "mode": "0o755"
+    },
+    "Scripts/github/create-codeowners.sh": {
+      "sha256": "c4f1eb9256af1aa70193cbfafe781e5bdea6f771d49b7d8d20b30ee7a3942052",
+      "mode": "0o755"
+    },
+    "Scripts/quality-static.sh": {
+      "sha256": "bf74bc4c15859882e7c6f88755ce3e1c3d9b3bfeaecdb931556603e85526093e",
+      "mode": "0o755"
+    },
+    "Scripts/quality.sh": {
+      "sha256": "ea4d25cd14fedf2d80f9e40e10eff85c2e2aefc660a800760631f5a940d526f5",
+      "mode": "0o755"
+    },
+    "Scripts/test.sh": {
+      "sha256": "588fb1dbf887b0ecbdd1ce493b04446a1944e959851fd07f6dc2776f7b840f0e",
+      "mode": "0o755"
+    },
+    "Scripts/verify-app-store.sh": {
+      "sha256": "0dc3a2286659bb9a50b7968081be98a38e16776e1fc5c158f698ea7bcd4b45f0",
+      "mode": "0o755"
+    },
+    "Scripts/verify.sh": {
+      "sha256": "1a115acb4510b45b5937fb04b6f8ee6c1e87222641544bb60cc279490c8d71be",
+      "mode": "0o755"
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "sha256": "dc869382f68d264c0054b209cf7f7c0926e09df5daeef8c9fd9b0895acabf944",
+      "mode": "0o644"
+    },
+    "docs/README.md": {
+      "sha256": "ff3e2aa2c155160aeaa20e120f4160549174163e8838b83d03bf7106b6a00a65",
+      "mode": "0o644"
+    },
+    "docs/adr/0001-piattaforme-native-macos-ipados.md": {
+      "sha256": "7a93e02742eac278808d14666215305c6dfb6bfce859aa72cbccfeb58cf567dd",
+      "mode": "0o644"
+    },
+    "docs/adr/0002-separazione-prodotto-motore.md": {
+      "sha256": "aa68c2c67d585c52b5917fffd4a349d20fdd7830c18f48e5b401f9de80ba90d5",
+      "mode": "0o644"
+    },
+    "docs/adr/0003-toolchain-e-baseline-di-sviluppo.md": {
+      "sha256": "3c961efee1990b5656345135976e98a650eb28a578c290924a89f851a643432f",
+      "mode": "0o644"
+    },
+    "docs/adr/0004-italiano-lingua-iniziale.md": {
+      "sha256": "f338696e51fc5b60773bffeba9bda2f842f5de9dbbb983ba51564bf0ea7ac02f",
+      "mode": "0o644"
+    },
+    "docs/adr/0005-interfaccia-internazionalizzabile.md": {
+      "sha256": "202a6edc7b70a548f615cb952c2611d7322df7f38f9ea484e7b5e4fd81db2d25",
+      "mode": "0o644"
+    },
+    "docs/adr/0006-baseline-applicativa-apple.md": {
+      "sha256": "2e3894ad3dc5184f4a455911be4838791a0c09aa7d819bf8857e49e7ade4da0e",
+      "mode": "0o644"
+    },
+    "docs/adr/0007-denominazione-glifi-studio.md": {
+      "sha256": "2bddd47a670a567896176a68e15c029043aed0565f7f62d4ee2dcb45fa249f14",
+      "mode": "0o644"
+    },
+    "docs/adr/0008-portafoglio-tecnologico-apple-silicon.md": {
+      "sha256": "aa05a6cc1190883c42898f8834bb2ea4417f2fb24a5247e57def2fbab65a478a",
+      "mode": "0o644"
+    },
+    "docs/adr/0009-repository-privato-e-integrazione-controllata.md": {
+      "sha256": "3919477c2dac5420da354daf28b6fa1690ba4172148d8119e29c0adf34510e71",
+      "mode": "0o644"
+    },
+    "docs/adr/0010-github-hosting-privato-e-configurazione-dichiarativa.md": {
+      "sha256": "9488ad93b07d206846612dbe4cf1f53428faf31b54e3f33d898ccb8608b9bdc8",
+      "mode": "0o644"
+    },
+    "docs/adr/0011-distribuzione-app-store-unlisted.md": {
+      "sha256": "8fac8d7f7f62816cdb55c294bdcf5730ea71459b3e9ba6a08e7a7ec09c70508a",
+      "mode": "0o644"
+    },
+    "docs/adr/0012-repository-github-privato-operativo.md": {
+      "sha256": "f45c2b588fc9d2d81a5331f9efc0de6e241c3b262bdd3ed2a83775f3ff1d236b",
+      "mode": "0o644"
+    },
+    "docs/adr/0013-semantica-analitica-e-analysis-dag.md": {
+      "sha256": "a1e73fc12fb3d748e6435cdf5f00a0b145391986e53c6e9c37fb9249ef2194ca",
+      "mode": "0o644"
+    },
+    "docs/adr/0014-esperienza-guidata-da-indagini.md": {
+      "sha256": "c2c8fe30aecefffc757583f6610deca4e5b7b0cc947f4e17c09ac685be36e650",
+      "mode": "0o644"
+    },
+    "docs/adr/0015-baseline-swift-6-4.md": {
+      "sha256": "b1bdbe4026bd8e59e6f210425d847bbff968667804b10083fb8e5a85d49d4b0a",
+      "mode": "0o644"
+    },
+    "docs/adr/0016-specifiche-di-design-e-baseline-prodotto.md": {
+      "sha256": "63cdc19c76b03accab805acd78e359c891a3a50162182aa2e6ab06d476b1898d",
+      "mode": "0o644"
+    },
+    "docs/adr/0017-osservabilita-locale-senza-telemetria.md": {
+      "sha256": "0422ccfa4d4f932504c55862b2fad5dc4d0f3088162aefa04652c670fc2781b7",
+      "mode": "0o644"
+    },
+    "docs/adr/0018-runtime-cooperativo-sostenibile-macos.md": {
+      "sha256": "7d7f90338b6f5586bebcb87e14a9136f6fd7e8fb6a0c82e2860dffc8df3bed47",
+      "mode": "0o644"
+    },
+    "docs/adr/0019-sicurezza-api-e-conformita-verificabile.md": {
+      "sha256": "a83264291f47268f5aa788065c12b2e30c78921f276d21240b44aab61b3612fc",
+      "mode": "0o644"
+    },
+    "docs/adr/0020-loop-di-qualita-e-dialetto-swift.md": {
+      "sha256": "3ca27cab3d6b6980b28a68a86fbd0e550c9137237315ac60979c88106425b7dc",
+      "mode": "0o644"
+    },
+    "docs/adr/0021-storia-indagine-append-only.md": {
+      "sha256": "22c49e5674665010bb5498da33fbc0bdb041645c59012d7a3776e106e4113193",
+      "mode": "0o644"
+    },
+    "docs/adr/0022-export-scientifico-transazionale.md": {
+      "sha256": "71926df971b8f152b6d4d51de0a4265b3bb93f491bb0404077b410a0b902d15d",
+      "mode": "0o644"
+    },
+    "docs/adr/0023-export-pdf-a2u-csv.md": {
+      "sha256": "9a865ad8316212e5e6f128b1f31b8e1f08073546c45a192dbb942e1f540ba5b8",
+      "mode": "0o644"
+    },
+    "docs/adr/0024-eccellenza-ingegneristica-apple.md": {
+      "sha256": "c0825d3dc656bb40b00d944e50c7335592360ff7c5170fc3d82c066c8d4bbf72",
+      "mode": "0o644"
+    },
+    "docs/adr/0025-estensione-analitica-planner-v2.md": {
+      "sha256": "f8c33d9e61dacb687d7a4cb1ba728145105de8a95d1e2f7316f9f7caa178d8c8",
+      "mode": "0o644"
+    },
+    "docs/adr/0026-policy-di-supporto-per-famiglia.md": {
+      "sha256": "29360f56f0379cd42f674653288e93e4b72434b16e2a5330951ecc5bd785d866",
+      "mode": "0o644"
+    },
+    "docs/adr/0027-codebook-e-codifiche-persistite.md": {
+      "sha256": "88ceaed1d48de40bf03cfe710740c6a89a8076932a60caa17aea688f7b34acfb",
+      "mode": "0o644"
+    },
+    "docs/adr/0028-invalidazione-selettiva-alla-reimportazione.md": {
+      "sha256": "5e732ef9a1a7d0436bb8bb55024408d5eefc85ce13fdc3b01e69aea4b5c0cbd8",
+      "mode": "0o644"
+    },
+    "docs/adr/0029-codifica-qualitativa-nelle-app.md": {
+      "sha256": "e070600ff9a23812000a9adf358c53790ea0ab6db0244661df187a20912409eb",
+      "mode": "0o644"
+    },
+    "docs/adr/0030-corpus-gold-italiano-esterno.md": {
+      "sha256": "a626422af85a2bc1559d378dd92b59534263cc97bba234d1cda18f276faa3658",
+      "mode": "0o644"
+    },
+    "docs/adr/0031-approvazione-numerica-con-oracoli-eseguibili.md": {
+      "sha256": "e9e1b336400ed596905f452c493318e1c75c32ba7ebc8737ce4942af63d18cb5",
+      "mode": "0o644"
+    },
+    "docs/adr/0032-operatori-analitici-nativi.md": {
+      "sha256": "c600ae866247df5c1fbc4dc1ce6708ca822da3ea6c848d6f216e30a0621520b0",
+      "mode": "0o644"
+    },
+    "docs/adr/0033-laboratorio-analisi-testuale-macos.md": {
+      "sha256": "9e4a3743c4cf84f5693ecbde6dad44f4d7924b52db561afbb51d43e221443c70",
+      "mode": "0o644"
+    },
+    "docs/adr/0034-riprogettazione-gui-e-laboratorio-avanzato.md": {
+      "sha256": "2ef718825b157a4010d4662bd49692ce07256cc81f449e3a2465db93fd551b70",
+      "mode": "0o644"
+    },
+    "docs/adr/0035-completamento-nativo-kh-coder.md": {
+      "sha256": "02352c0d7b379d3420c2405294e2935b315ff0d54d3289190c322c8c6a6538d4",
+      "mode": "0o644"
+    },
+    "docs/adr/0036-parita-continua-kit-cli.md": {
+      "sha256": "c6a60be58a71f9914e4d28f34ccb7c0360a53df625fc5a6d4551e91d3c2919c2",
+      "mode": "0o644"
+    },
+    "docs/adr/0040-integrazioni-native-misurate.md": {
+      "sha256": "35f69f0c2e4596da5fe949b518ccd85c938c25885ddee7921a6b39a0271e896d",
+      "mode": "0o644"
+    },
+    "docs/adr/0041-copertura-funzionale-core-nelle-app.md": {
+      "sha256": "bbdecd2f21c9bcffc09dd764a978fafba9f7c97f608c9fb01994f446bacdf560",
+      "mode": "0o644"
+    },
+    "docs/adr/0042-invarianti-intervalli-utf8-decodificati.md": {
+      "sha256": "ad5355473ddc52cd0c28d4bc1f6c290e2928b4971c8491bf509e526a1518abb0",
+      "mode": "0o644"
+    },
+    "docs/adr/0043-completezza-funzionale-kh-pubblico.md": {
+      "sha256": "11a34f48c25d69dc19a73e1cc4a3617851ab599cec19f70d7f7828867eb83f50",
+      "mode": "0o644"
+    },
+    "docs/adr/0044-importazione-nativa-pdf-epub.md": {
+      "sha256": "95d5d515c22eab9dff4eb24c7425331b3e5cd09bb98cc5f53987548ed4dafbcb",
+      "mode": "0o644"
+    },
+    "docs/adr/0045-profilo-ocr-nativo-adattivo.md": {
+      "sha256": "48465ac29f5257cb21ad1ba93848e2a1b4f26d9487a5c97a77360e4402ec4428",
+      "mode": "0o644"
+    },
+    "docs/adr/0046-bdd-cucumber-swift.md": {
+      "sha256": "5f9a05271a5f1cb168cd8b16c78fdb85cac5ec9d5a7d39a2f51b4b71c11b7ba7",
+      "mode": "0o644"
+    },
+    "docs/adr/0047-flusso-di-ricerca-persistente.md": {
+      "sha256": "2959ebf46b336a54f25dcfa5b2d88fd679fe9cb5149c23a4d9d9666eafe3760a",
+      "mode": "0o644"
+    },
+    "docs/adr/0048-studio-documentale-e-taccuino.md": {
+      "sha256": "4d15e5a3d2dfdfd00f7505e1d4ad836cf1b465d18df5c581e770b4097ff309f0",
+      "mode": "0o644"
+    },
+    "docs/adr/README.md": {
+      "sha256": "abbb326db5426bb21bfca63a7e25245387e539b1a148469335a80f2e6c5b4bae",
+      "mode": "0o644"
+    },
+    "docs/algoritmi-e-provenienza.md": {
+      "sha256": "c61d5df9bb9bc4c55d54f3831c55946fd7055fe9cf37a61a3202c7c9b85193f3",
+      "mode": "0o644"
+    },
+    "docs/ambiente-di-sviluppo.md": {
+      "sha256": "574e3791dea50861c5f757ec9e6c51db58e5d3de7632ffa0ed9756bb73525490",
+      "mode": "0o644"
+    },
+    "docs/api/02-richieste-analitiche.md": {
+      "sha256": "44635c7e0f5d65e72a2e1fba9c889704bcd62d42da8ca2c6c75f3ceb6557d769",
+      "mode": "0o644"
+    },
+    "docs/api/03-parita-continua-cli.md": {
+      "sha256": "be147a0be8634a15d75d96b47beea8d16bb25d4b35167668e71c558934db77b3",
+      "mode": "0o644"
+    },
+    "docs/api/04-importazione-tabellare.md": {
+      "sha256": "1fdee0f1e95e452d7e4e347ea7429994228283137bd6ede3f7828cd5370bf05d",
+      "mode": "0o644"
+    },
+    "docs/api/05-stato-di-ricerca.md": {
+      "sha256": "3d33cc0c18310c6ca6f3a2afaf92b000fac4f06c2b4c0e2e7d5c07dfe3624d28",
+      "mode": "0o644"
+    },
+    "docs/api/06-lavoro-avanzato-persistente.md": {
+      "sha256": "6a15fb585069053fbb30bb870c7c2fb28d1ea0d04c5503adb95e2ebd52ed5a9b",
+      "mode": "0o644"
+    },
+    "docs/api/07-studio-documentale.md": {
+      "sha256": "192d9fcb011220e73764ec34b19ae8808d6aa45be842994ffcb7b960142ae103",
+      "mode": "0o644"
+    },
+    "docs/api/README.md": {
+      "sha256": "268d83ea4b0d0e34a188e741bb0d0b379499ca7159c2b2c5c2efa8383e9e635d",
+      "mode": "0o644"
+    },
+    "docs/app-store/01-distribuzione-unlisted.md": {
+      "sha256": "be368a4b54dfd1668f9494c0c0d5b57aaa78857a76752b056762027c7a7cc42b",
+      "mode": "0o644"
+    },
+    "docs/app-store/02-identita-e-record-app.md": {
+      "sha256": "eaead07b86eb7dc4fd97e783fc682c2217a868a64fe9d269a3336f6e5dc7a469",
+      "mode": "0o644"
+    },
+    "docs/app-store/03-metadati-e-materiali.md": {
+      "sha256": "9325f5a764ede093dbb6966f55e05b8a0fde637a978293e1c93dd17bad2bb0b1",
+      "mode": "0o644"
+    },
+    "docs/app-store/04-privacy-e-conformita.md": {
+      "sha256": "a554f9c2d741a402ff5af7ae7a23025310f8a2b86555e739e43fc75bf054316a",
+      "mode": "0o644"
+    },
+    "docs/app-store/05-accessibilita.md": {
+      "sha256": "e81c0f53a51059c90036ef7431d7d69b88112ac2595dcbc77f15746e3c7d0d98",
+      "mode": "0o644"
+    },
+    "docs/app-store/06-strategia-testflight.md": {
+      "sha256": "71e7d667f0e1d83fd74114bd6afa27c2ebd7d5ac739b56c427d04612bad18db8",
+      "mode": "0o644"
+    },
+    "docs/app-store/07-matrice-qualita-e-dispositivi.md": {
+      "sha256": "c3c8bfc2daf2fc1714675a1ecdfb51fe4e5c7fcc234a35087692ae8b4c4f733b",
+      "mode": "0o644"
+    },
+    "docs/app-store/08-app-review.md": {
+      "sha256": "5a96714e78f9d31addec788690ff532c02a15592d477871c2bfc40507ca5f416",
+      "mode": "0o644"
+    },
+    "docs/app-store/09-rilascio-e-monitoraggio.md": {
+      "sha256": "014a69360ef101cc71b9583b1ef51418d785262bc64782a4fb6c07ecdc0898d1",
+      "mode": "0o644"
+    },
+    "docs/app-store/10-gate-di-submission.md": {
+      "sha256": "82d55832fb182dcb9ebd3deb047fdbaca11f6850b469bca5a16dd4b526db21ce",
+      "mode": "0o644"
+    },
+    "docs/app-store/README.md": {
+      "sha256": "c5e0cd9d9feb5fc86ec9ae124553fc75982e4657e0bcf66bd77339c37f59e958",
+      "mode": "0o644"
+    },
+    "docs/app-store/runbook-unlisted-g5.md": {
+      "sha256": "b8177b6ee585866c24ce1c83bd8e5bbffba129a1228f6c492d430213dd694907",
+      "mode": "0o644"
+    },
+    "docs/apple/01-ciclo-di-vita-e-stato-swiftui.md": {
+      "sha256": "25de7636baa45beeb7f017a77cd0415719df6b4985084e94549bc8771c799cf6",
+      "mode": "0o644"
+    },
+    "docs/apple/02-interfaccia-adattiva.md": {
+      "sha256": "803286aa7a787ad79bca827d39a13e95a9c77e91bd256bcfa1642a0617277418",
+      "mode": "0o644"
+    },
+    "docs/apple/03-accessibilita.md": {
+      "sha256": "ffdc17c40a045250c3e29e778c115b1c8ca04d86b9859663281b5990f0fcb99b",
+      "mode": "0o644"
+    },
+    "docs/apple/04-privacy-e-sicurezza.md": {
+      "sha256": "9ed259538b7353b853e3fe1d9526442e201f8aaeb2db28f611aaca08b53d3caa",
+      "mode": "0o644"
+    },
+    "docs/apple/05-documenti-e-accesso-ai-file.md": {
+      "sha256": "3014543312a05b4e65e4973bb90120eba71f16bd5ddd2ab6012ec7c058e5d6b6",
+      "mode": "0o644"
+    },
+    "docs/apple/06-prestazioni-ed-energia.md": {
+      "sha256": "39649f0c58328a95299e56a678f472ca6d750c68301dac6ea92cd33ef63370f8",
+      "mode": "0o644"
+    },
+    "docs/apple/07-test-e-diagnostica.md": {
+      "sha256": "efb9f6b8b9c2e8efd2720d5da76928a2c5eb6fcdfbe4730015f247ebb080fb0a",
+      "mode": "0o644"
+    },
+    "docs/apple/08-firma-e-distribuzione.md": {
+      "sha256": "9db4ccfd10ae13d4da01a654a7fa3bf6ad046f97b1b2b8fbc8cdc57a5faf0bab",
+      "mode": "0o644"
+    },
+    "docs/apple/09-pipeline-documentale-e-ocr.md": {
+      "sha256": "66bb442a287c4ce8dac3875c38fed991fe399bb3418bdcec6f42027ed09b1af8",
+      "mode": "0o644"
+    },
+    "docs/apple/10-linguistica-e-intelligenza-on-device.md": {
+      "sha256": "a3f80dab2e00bac00f8ac94d64103b8734e3e65b26e4545d98068b94143d4c63",
+      "mode": "0o644"
+    },
+    "docs/apple/11-calcolo-accelerato-apple-silicon.md": {
+      "sha256": "26e8c29f3710477762166d13b15d512bda4afa23a81acdf2f35eeb1b948d0171",
+      "mode": "0o644"
+    },
+    "docs/apple/12-persistenza-e-indicizzazione-di-sistema.md": {
+      "sha256": "b4215f687d7338d377457a35521b90a2420b5244bf3534dd57fa766c5c1f0339",
+      "mode": "0o644"
+    },
+    "docs/apple/13-integrazione-di-sistema-e-lavoro-prolungato.md": {
+      "sha256": "93c16c9d3768065ef0400053c144d8359d53ad23330c231dd1ea87cf23b2d89b",
+      "mode": "0o644"
+    },
+    "docs/apple/14-osservabilita-e-telemetria-macos.md": {
+      "sha256": "cbc6c7fdf9bfebb677bcd2bd621ee6e8a2fc38762bc29bf56654435055f58903",
+      "mode": "0o644"
+    },
+    "docs/apple/15-sostenibilita-di-sistema-macos.md": {
+      "sha256": "afca4f280d495b792253eb29d838b30ab801b7a6baf550994ee924c41c294ae8",
+      "mode": "0o644"
+    },
+    "docs/apple/16-valutazione-integrazioni-native.md": {
+      "sha256": "ebce15ac54b7fb2b580c191ab24c16ac54b2b2bab6bcaef8c0d54b7b1e66cde9",
+      "mode": "0o644"
+    },
+    "docs/apple/README.md": {
+      "sha256": "3b76f2fba157ef3da2ccaa29cd7ab8892c0226cb453fb70d5e0a168288c36288",
+      "mode": "0o644"
+    },
+    "docs/architettura.md": {
+      "sha256": "d9aa84374d97e0d92c741696a3e3bbac42a8771b379c3d0ca2c5d5a9ca881860",
+      "mode": "0o644"
+    },
+    "docs/assets/glifistudio-hero.png": {
+      "sha256": "672cc4fa464ba426f625ff19bf252bf33019b255de649b4a540cfbc920168f19",
+      "mode": "0o644"
+    },
+    "docs/decisioni-aperte.md": {
+      "sha256": "f829295dbbe092a5e5ba96b9cd2b9de9019e530100def8b01986f1db288466bd",
+      "mode": "0o644"
+    },
+    "docs/deroghe/GS-WVR-001-integrazione-dependabot-budget-ci.md": {
+      "sha256": "72f2c0036aea928848461404b8c5b4c8b71e040706d554e98e2006bc5c13f96e",
+      "mode": "0o644"
+    },
+    "docs/deroghe/GS-WVR-002-baseline-design-budget-ci.md": {
+      "sha256": "95fc0a92f18af721694bf8accc1936e0d414223ff618af131ae60182a1620437",
+      "mode": "0o644"
+    },
+    "docs/deroghe/GS-WVR-003-merge-osservabilita-budget-ci.md": {
+      "sha256": "f3eaac2cf14da3c05baeaa9479ad34037848b0e1fcd2c9609378fce5911d7e15",
+      "mode": "0o644"
+    },
+    "docs/deroghe/GS-WVR-004-pr7-budget-actions.md": {
+      "sha256": "50be771d4cc073a90942d06b3513b46b1a38c6b13c1eb282cbbec9f796ffbe7c",
+      "mode": "0o644"
+    },
+    "docs/deroghe/GS-WVR-005-conformita-cucumber-test.md": {
+      "sha256": "83235734574deea842a17f3b896303538d93c5f555ebd4a876d18b37844fee77",
+      "mode": "0o644"
+    },
+    "docs/deroghe/README.md": {
+      "sha256": "2688e9c605153ba691880a8f9a396607ab60e636b377dc311d8378f5cd96772b",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/01-paradigma-e-intenti-analitici.md": {
+      "sha256": "aaed823567ac9b62b61a25868696ef31f6fd06dcd07e4940970ed0f128b86ffd",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/02-progetto-corpus-e-indagine.md": {
+      "sha256": "f5d44845de628ba374cf943f162fa58191d0dcbeefc18c84d984140409705f1e",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/03-profilo-della-raccolta-e-preparazione.md": {
+      "sha256": "e137e341dae93212a5af551303bb66771d80f540ab2e5752d5eb5a49d3c2c96b",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/04-analysis-planner-e-applicabilita.md": {
+      "sha256": "61e1e7aa7f3f8ce0535d967a60b7d909015625b253871a17144a553d9478e58d",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/05-evidence-finding-e-caveat.md": {
+      "sha256": "6b749ac208ed979a6eba6844f04a3f2eaef4bd5ec52f6e97eac9f2cac067e6a4",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/06-progressive-disclosure-e-solidita.md": {
+      "sha256": "84c974748e075ea659d4bb229664eab44363125bdbc0454b7c978553e2296d4c",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/07-navigazione-per-oggetti-e-confronto.md": {
+      "sha256": "3747dcd089b3809eb2dc79b35e4c5421a9035ce0ee9f0c90ea1e7f150ecbd849",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/08-sintesi-editoriale-e-approfondimenti.md": {
+      "sha256": "68872ab78a2db79b9cf21aaedc43af24f8df2fb248fbc076fd83955ff84aa50c",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/09-lineage-interattivo-e-numeri.md": {
+      "sha256": "9625616a8db790c40fadf2e4663f22df3ee67289c32c38380382b07b43ceb828",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/10-cronologia-persistenza-e-relazione.md": {
+      "sha256": "93ec6a92a14849508923431a0facc0974d6198686709dd2d8080d1ed10c5bdc4",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/11-ingresso-naturale-e-interpretazione-canonica.md": {
+      "sha256": "7c832e698e05d45cd437b4f5aaf0fa77d0955fb55afbba80e1f2c4a0825ba8b0",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/12-esperienza-adattiva-macos-ipados.md": {
+      "sha256": "ffbdda69a915a0c14240fe45a8c39f7903dc280a7055eee5010c04e04844c795",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/13-accessibilita-e-validazione-ux.md": {
+      "sha256": "18740aad19db52d16d18440625cc289c71ed091546af50a21c47a1efe465e693",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/14-vocabolario-e-localizzazione-semantica.md": {
+      "sha256": "62bae4cf1465536cb524e841d4ca0d70abcb5a04fe94daaab34e4e10e6725fe7",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/15-checklist-g4-accessibilita.md": {
+      "sha256": "fd32f01bbdafd865e8fae34c9cd45223fdf04d13bf27e842027c51ddb63642ca",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/16-codifica-qualitativa.md": {
+      "sha256": "4a943c794ab3380fa2329d024baf3477bf20406ee46bf21ed68a0d9c2b8ad501",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/17-laboratorio-analisi-testuale.md": {
+      "sha256": "ee3101c340811c4feed1498237e94099647395a8e1ef22388e16df64bb61fb57",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/18-studio-documentale.md": {
+      "sha256": "8a23c200afcd6f4df6e5dec873b6069664a25e41d39da21dffcdb8a1dd12e34f",
+      "mode": "0o644"
+    },
+    "docs/esperienza-utente/README.md": {
+      "sha256": "6b0ba11668e4848026433e113ebe33768eba736311781d1a0c3d198f5c894bec",
+      "mode": "0o644"
+    },
+    "docs/glossario.md": {
+      "sha256": "0eefeef32aa8e5842dfd18be7dd37f8acfff48b010c12c4ce91971e412e019b2",
+      "mode": "0o644"
+    },
+    "docs/identita-del-progetto.md": {
+      "sha256": "8f4cf3862af0257a3bf082418ad7dc2cbaa609abd013545f9127d0dc79085038",
+      "mode": "0o644"
+    },
+    "docs/internazionalizzazione-interfaccia.md": {
+      "sha256": "f5d122104292d6b225b58f7392014bcdacabea5c74d537c85f9305abf22c3225",
+      "mode": "0o644"
+    },
+    "docs/licenza.md": {
+      "sha256": "9d3dcc1c4de3e54f90d1f65165ed78f7e301bb40810cf456bf792dceb9f69fbf",
+      "mode": "0o644"
+    },
+    "docs/localizzazione-italiana.md": {
+      "sha256": "ef0a8efd079acc51cebdcdbb15698cfbd0faaa36a9091ab519ee63f339eedcef",
+      "mode": "0o644"
+    },
+    "docs/loop-di-sviluppo-e-qualita.md": {
+      "sha256": "e9526c766c85caa92955d05cc3ea958ab74fb97579643dbfa9b035ac18bbb120",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/01-analysis-descriptor-e-provenienza.md": {
+      "sha256": "86478277685ca27d75de7f9f29eb9c0e0eacbad28bfcd8d597f2b3cd123d0d53",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/02-analysis-dag-e-invalidazione.md": {
+      "sha256": "ceaf79239c3785c3e14783338f7d8847acd8e7354c5c26ea82b4eeeafe19dbc6",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/03-determinismo-e-tolleranze.md": {
+      "sha256": "ecce2ff50c8082cc76350338c07dec8b3eb3f730a04b65f45ff0b182ab2fa6c9",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/04-statistiche-descrittive-e-diversita-lessicale.md": {
+      "sha256": "44ee73b8267cf16db76149abfd82cf8a1d5c91b333c50a0771b93018060d4f6b",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/05-distribuzioni-lessicali-zipf-heaps.md": {
+      "sha256": "14d58c6783f78d3eb89aad06da4007e7ed6fe05be50e23e684cb6616cbd1cf8c",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/06-matrice-unita-termine.md": {
+      "sha256": "4de2e845c2c0ac10c6b700345204ca70fd41183faccd7ed75481cbba1f67d5fb",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/07-ponderazione-termini-e-bm25.md": {
+      "sha256": "0fadbc251bd46b2ee78d357479b4a4a5f2e5b6ab4545297fcf4d36139eb62d70",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/08-keyness.md": {
+      "sha256": "374c525b88e87ca1bd14d17b505af5c639396473a89eeeeb50a74fc7905bec54",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/09-tabelle-di-contingenza.md": {
+      "sha256": "d3d87dbab8befbb8de1dffe425d912dcb25e1efae8d951f88e80949e30cdb97d",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/10-correspondence-analysis.md": {
+      "sha256": "3e7553a0831f0552e16efd11850ddfab36263c50b882301cdb330a2b55f0d631",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/11-cooccorrenza-e-collocazione.md": {
+      "sha256": "4f782eee474bd644002e629cfc95e2df49cd845ef55b052a1b16b55b4e7722c1",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/12-dispersione-lessicale.md": {
+      "sha256": "99ee615bdfb7cb2d8f25ca2a097fc6306dac79482a8bc4248fc65d3509ef8985",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/13-similarita-e-distanze.md": {
+      "sha256": "43bec37718e878df31f5f7022c1489bafcf5395c4ca32646ae8ab165f88a9db4",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/14-clustering.md": {
+      "sha256": "1117c0561e02f7aca10a587ca9b5d16b66a7c217b559b73fcba5963b8105bb46",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/15-riduzione-dimensionale-e-topic-analysis.md": {
+      "sha256": "8f93ae58376db3af77f3a14df03da79d468f46fdc3860818175392f2827062f4",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/16-reti-lessicali.md": {
+      "sha256": "b0bdead39af250fb1a562bd4ff0499d655ff2568edf97d18235846f1d84675a8",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/17-analisi-temporale-e-metadata-first.md": {
+      "sha256": "94d6abe2f4a4f426d86ca2c7474e90e693e17ec4b0a3bbecfe821dc9c0f6d79b",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/18-valutazione-servizi-linguistici.md": {
+      "sha256": "9cdb6d8310b410282295c4f7779b5118cc4b5e9c8217e968e6de05bdd65176f2",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/19-riassunto-estrattivo.md": {
+      "sha256": "d0a151fc5d352f5015dbc3794ca5c6b0f74423e80f7b0fb1aaae3f47eca0b7d0",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/20-content-analysis-qualitativa.md": {
+      "sha256": "24e20a0010861f0219bc2c2cd09177dff1c52a877ea77f7712a037ff08a83b06",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/21-fondazione-statistica.md": {
+      "sha256": "f54403d693d4afa939a61ccb53e66386d259b5d7cfc2a54f556020336dad04bb",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/22-visualizzazioni-scientifiche.md": {
+      "sha256": "50105262503151c9105838e8bce89fff390a13a261d227376cebccfe8a29790f",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/23-operatori-kh-coder.md": {
+      "sha256": "016e6297c971d17f11a99bd9912fb1973eea18e26f26c33f424d443fa7716235",
+      "mode": "0o644"
+    },
+    "docs/metodi-analitici/README.md": {
+      "sha256": "1f0b584ad52655855259eb72a27c725956c3b9cd688ee60c15bb8f4183f88a49",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/README.md": {
+      "sha256": "4a47cc23c4547c5bd2bcef9759e22d0c1cd2149396e93d6e452b603591c655be",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-accessi-file-package.md": {
+      "sha256": "bd2bd9347c1b186b79a19f0f06e1fcfea8c32678944987792d5295b838dafebe",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-affidabilita-verificatori.md": {
+      "sha256": "635f58b75bdc0a723ae8ccc9c5dcdf166d2dbd528171fb54ca765294a8adb2e1",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-altezza-laboratorio.md": {
+      "sha256": "38a066568fb997e9750fe55cdc73297688528c098ab45ba29e21184ac16baaa5",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ammissione-documentale-batch.md": {
+      "sha256": "5fe417bfe062056c018be5633cae8f8caee62910b5e34b31a602d6bcaf260b83",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-anteprima-export-macos.md": {
+      "sha256": "b4287cd3c305f1e3529bc34d4e85e8be7749f9bd4e59b88e37026a4967ae1a02",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-attach-documentale-macos.md": {
+      "sha256": "1b934c2ea93d040f7654a2efdb1513410da480fd798f92ee8db5c96e2a7bdde0",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-barriera-reset-laboratori-macos.md": {
+      "sha256": "41902a5e9e81eacd215dc51a43ea76d51dc30ccc1ce5690a5cee9d2522bada85",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-bdd-cucumber-swift.md": {
+      "sha256": "548e4a0e348e8c70bd3585cc836c31f07756bc808b4f87b78a443c0b6bd00bec",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-betweenness-cammini-estremi.md": {
+      "sha256": "dd6b98254dc892289bbbab38c687a3078efb2d774b2577e5f8cc5b734595ed97",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-betweenness-indicizzata.md": {
+      "sha256": "743fb0cd51fae092d12696b8894339213326ace3a9cc6f822a070fbb204f2fdc",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-bm25-macos.md": {
+      "sha256": "1011726bf92be1c96ae5cebaa1bc101613abd75d024f0819fee3a42fa6151952",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cache-budget-corpus.md": {
+      "sha256": "ce3a3fe5f5f59492e20a00ddb15acd738ddf4c2d949eb0d7aba5e7b9c27e8032",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cancellazione-analisi-dirette-macos.md": {
+      "sha256": "1904c54210fef45c25ae94156e2d34557e776dede0b960c9f026b168e396351c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cancellazione-export-scientifico.md": {
+      "sha256": "49d42312dc24b115de1178ef95cd7706fd7fabb786936f8c5ab7fcd5c4706be8",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cancellazione-export-viste.md": {
+      "sha256": "388af2b9746ce844978dccb2f1eb4e47e4bb4e2e39b8599805ee1d3c9b7565e3",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cancellazione-modello-macos.md": {
+      "sha256": "fcb95e2a244803a74f5bb408c14379518d3fcd1c9e192df3ae79ad5202a6610f",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cancellazione-resampling.md": {
+      "sha256": "736348ed4cf994e0da26f351c242256af0ef8c4cb50527dd1f250b1ae7dc1b26",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-catalogo-tastiera.md": {
+      "sha256": "392ffabaaaa988bdae2e68743804c9b2f0c3003a84367aeb9553930d1e85e23a",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-chiavi-localizzazione-dinamiche.md": {
+      "sha256": "c405d8639bff3f10f1a72ee1ee500da5eb327a0af73dd9b98032023a1bd0ec3f",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-cleanup-validazione-pdfa.md": {
+      "sha256": "132cdb05f92fac0229ebe0bf046f31552049d1aded4f5a7fd012f50ee852dc0a",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-codebook-e-codifiche.md": {
+      "sha256": "16df910270068528adae7441e96bc8ca77370bc2182776512a277ef80d328343",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-codifica-nelle-app.md": {
+      "sha256": "e182e6422357857f4380301a869aa68ad76e776751d05f547f6f878921c539d9",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-completamento-algoritmi.md": {
+      "sha256": "85b1d352fe283586216fe8cd423265b1402511db7e4b3e80da8180dddc7dd958",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-completamento-kh-coder.md": {
+      "sha256": "55f2fb8898f98b7eaaee93cfb11c6c5d0ff5044a9fcfbd4b4ca622e9086d03d4",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-completamento-metodi.md": {
+      "sha256": "3da5f27c5d6feadcf0b8bae5aeb825baef3a6b1d40a02fe996436ae273196364",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-completezza-funzionale-kh.md": {
+      "sha256": "37e4968c2951df81b8cd9e641c1e2bb04a68576ba1f1ae011c49d9ef7be3204f",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-consultazione-fonti-conclusioni.md": {
+      "sha256": "e48bc138b92a1dbbd9719262dfa58e5921f96346246ec58ce18a0b979e36d02e",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-contenuto-accessibile-macos.md": {
+      "sha256": "236fff13b29de7fb250133be84400f93f5e614bdd54d389f6856b124f93c6232",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-contesto-fonte-codifica.md": {
+      "sha256": "4bd8310d774e72040a828d841c3c9bd9b8923e420a7e7436c72647ed203786ea",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-controlli-statici-failure.md": {
+      "sha256": "b474a8fc217db6643ed04fc5b0d181305705df8e38303293c041aaaf04007299",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-copertura-core-app.md": {
+      "sha256": "46a64e29e9a733265003d455e5bdf9f1e210749ebafe0d304c0e07007a8bea13",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-correttezza-algoritmica.md": {
+      "sha256": "10a7777f577d63d5494662d447c4bef378c9d54f1996dea9b33191fb6a73095d",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-csv-crlf.md": {
+      "sha256": "feb4e7ec35ea5b0c129e1cc4b446e0b40f9b407f5a96a3e695d91bd3eb426edc",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-digest-export-viste.md": {
+      "sha256": "221e561f165c307e8f034afe2c0f49fe925b8d0f1b2856cbe94782d54e8233a6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-disponibilita-e-failure-ocr.md": {
+      "sha256": "3fb7a5fad236d5b6f6f432d51ed1f94907dd3c2a937ef9cc6a32ca93aa3942b7",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-distribuzione-licenze.md": {
+      "sha256": "2b9d237b222dc48503f8027bd6c513076c620f04518cb12f3bbcbf71d5119faa",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-documenti-macos.md": {
+      "sha256": "cbd2af1816ab34ad042589a92f6c834083f092e3ef70d50cfd581a440c8942ae",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-fixture-lr-flr-originale.md": {
+      "sha256": "036718615da8c9e283efcfc7c8e0d5e5aef1606e3e98f8051dde8a5b16272593",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-flussi-tematici-e-dendrogrammi.md": {
+      "sha256": "2a0cf07b3d7ba5a966f609e528af1e025f825df55574ca77e1dcbe234489966d",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-frequenze-mtld-macos.md": {
+      "sha256": "214b4f51a48190c26f89c58b98432acc9b30e13074f004d74d35216e89f49fe6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-gate-macos.md": {
+      "sha256": "f38a41eab7847e6775ad77de894aebdec12e3ed9b4e887cd1e950a19b0a3867c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-hig-laboratori-macos.md": {
+      "sha256": "61701dba47086ee4fb90a71b727169505c93794e3375ce2ef1de22c6b8f77f75",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-identita-canoniche.md": {
+      "sha256": "018e7a867f1649c892f9fff574a2f704c59e3bb13fa3b21704701192f9ccfa3c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-identita-keyness-macos.md": {
+      "sha256": "413ef9e7273d04b2b8fa92810bbe293174e669ae13631d68dda36cd7df65fb3a",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-importazione-parziale.md": {
+      "sha256": "73836b13bc7d8750a26b9b7d0f8295b3d71126dee4076749019c68aaff4776a5",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-importazione-pdf-epub.md": {
+      "sha256": "9158876540d71c87158d114971a1c7535ab091c6b3a33ef99574e6b0f208f172",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-incremento-analitico-post-0-1.md": {
+      "sha256": "11dd12bf27ad36b10344f9bd6453cbce25037d3e72f4c348c042ab22befb3e36",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-indice-fonti-ui-macos.md": {
+      "sha256": "6e71a3d69f45cb4502450705baed6a19ed21c8ed58b038929ca69cb0e03362e9",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ingegneria-verificabile.md": {
+      "sha256": "1f3528c9ca79a0a342e2e0de39d7a943c3594822d85173bb4eb3328e1014a595",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-integrazione-algoritmi.md": {
+      "sha256": "a7e3c788ee376b37acc1892d3189597a66117cdfa676553cdc45da414d6584c1",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-integrazioni-native-apple.md": {
+      "sha256": "f02c8743429a9c33a6f1564238aebfe2bd66ac107e3f2863ccebc43c52b38b41",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-integrita-export-viste.md": {
+      "sha256": "d8f3f645dd97b69d49a4e571115a29787c192d2547480c57a0f53eea881ce72f",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-interfaccia-essenziale.md": {
+      "sha256": "0f512bfa7a04c3399d11fd7805c1dbd96b6f9b36bc89321d5610f315460c63a6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-invalidazione-selettiva.md": {
+      "sha256": "685e0f4f40684e1b1f9eedad541a9e9663bc14e97599bea13f2cc791c7ec2c1d",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-keyness-macos.md": {
+      "sha256": "73dd91dbe49498376055f6938c27ca08829160e1cd42a133308a5380c6b06086",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-layout-e-visite-analitiche.md": {
+      "sha256": "76196ec015c345d3f2b8592b0a03cef69bac9319c5c8a3bf440c29584d24c605",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-licenze-e-provenienza.md": {
+      "sha256": "d6b45cf2d59b586e7f664dc7b6c537e95629be995b3d08bac7069e244589d81e",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-lineage-e-parita.md": {
+      "sha256": "c74447a8fc629f4d27c2bbefe0f3a3eca3096b232095d99cf45c9ef13c41e311",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-manifest-candidato.md": {
+      "sha256": "9589c8425b8fb1311648ff7253646a3da9583126a2d89206f5186c5a1428d277",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-metadata-origine-export-viste.md": {
+      "sha256": "af048a2a5a61c5d1045875a1d7a2bcd1f340a74d7fa57155f6b1c3006a966561",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-operatori-analitici.md": {
+      "sha256": "ba19bcd770c72be3ff13149311ece8dcb5366e6d761043947f3d3345c59b7669",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-operatori-tipizzati-e-failure-coese.md": {
+      "sha256": "c70a72130f16388ea099b69aaf55581ef07b6592092fdd4d02b79ab932673e1b",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-oracoli-valori-piccoli.md": {
+      "sha256": "bd61b399a2f0b7e00f7c772d51359bc5fc04814012ca62e25c2a0e5bde1b9fde",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-algoritmi.md": {
+      "sha256": "11f999cb4ed530be50fece29a0687dedf0035c1ea32a0e0b15530c377fe8b706",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-beta-gamma.md": {
+      "sha256": "fa0afda75241f59694e120c8be7b801aab14cd992f6ad706cc57e8907977edf0",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-coda-dag.md": {
+      "sha256": "caaf32e3599ec23fa803f226c9dfa3a5d9f8fe1dce9f1547be1f69c82f4779d7",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-codifica-digest.md": {
+      "sha256": "35967a85e45d74e782f6d9e66396e78c56c3b4e48dd936ec3354562259ab8b81",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-indice-export-csv.md": {
+      "sha256": "353a11583ce962cbf274aa211b80487ef0fd63885e2437535a21aaa883c86bd5",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-letture-verificate.md": {
+      "sha256": "0858f1a3aee6b1294013536431efffa2ea15b32c7464107febf665c6a71cce3b",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-proiezione-ca.md": {
+      "sha256": "c34a445c675978ae8bf382ffad4d11772fab57f3af1bce1aeb94cbcc9bccc8a1",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-spanmap-indicizzata.md": {
+      "sha256": "0d797d588854f769e9f54136dd523cb413a479341eb41810f497bd0c5d532b44",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-supporto-benchmark-test.md": {
+      "sha256": "c5956b52db5680e939eed0841eaa171370ea4718c942ee3fa04e2ca35eeed3f6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-termine-query.md": {
+      "sha256": "4777a56ef86dec615411280afb99fbf43697dcd340f28ec9d46bae1567a3bfb4",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ottimizzazione-token-speciali.md": {
+      "sha256": "c54e795ff829cf11e03e7e0ccf5f010d95a781aa7cb4ea3bba965fa61bf51f37",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-parita-continua-kit-cli.md": {
+      "sha256": "edf4318e01eeadb6df8cdd317b69043e9f9a03da550d22391c7e9912c9672634",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-percorso-produttivita-0-1.md": {
+      "sha256": "34592851f0112cc49517b2782168c8ed2d7b211d75bbbc1650af78dfebf9d136",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-performance-statistica.md": {
+      "sha256": "494f64bd435ac7226a390d80acd47b8208a9805d1efa4fdbbb43cf784efb6c49",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ponderazione-termini-macos.md": {
+      "sha256": "69f5e665c522952896746c67e9c3cf326ba54ccd9e602c6b1cdd35177c8833e6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-presentazione-corpus-coerente-macos.md": {
+      "sha256": "5ea373a3ebb357c35984b02483e18e334006176deb2ede48708565bcdab28c70",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-privacy-e-revisioni.md": {
+      "sha256": "9544263bf72db56b793dd893b2b1bb44a52c80f1ccf6a4169309929e639a881e",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-profondita-query-testuale.md": {
+      "sha256": "a532e5fa100c450dd7a5fafa933cfc9a8d23943f7171ff654dd75a8435b84591",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-progetto-xcode-completo.md": {
+      "sha256": "c0540700f267fe6df4f417fe3fa82a47a981c282490d4cf479e4bc04fe772e4c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-quantile-normale-newton.md": {
+      "sha256": "52fc9ad7529c7711570ffeea52ebca6ef54ffe43ea670aee90fbbf05e60f2c63",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-query-ast-cli.md": {
+      "sha256": "9603f8cd154ec4670363698db3def025e41300572e2f834620c5cf5f66de02ac",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-query-sparse-e-silhouette.md": {
+      "sha256": "b1f2b5c305526508741f1e62153be160cde32054b9d09bc869ce0b0061f14015",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-raffinamento-algoritmi.md": {
+      "sha256": "660e6c414fd90ad7d75d540edc6b5b547f73cb272b5908446c0dcaaff4f204bf",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-regia-del-piano-e-input-numerico.md": {
+      "sha256": "c213275c10bb613ab3d9a36ae855793fe5a3764df85a3f97ccbead44ab18571e",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-riapertura-nativa-macos.md": {
+      "sha256": "919d6885c1374118c3656a680c61521c152ffe5889ef55908b6b7efd85dd3190",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-riassunto-estrattivo.md": {
+      "sha256": "23cb5d56d9c945e56bc08791a78bfdb149a7cb2c8b24aa36bc8b17ebe270512b",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-riassunto-macos.md": {
+      "sha256": "14f22bffe594c3f8aee185b3a4de2d3157ec53f1cba7a6bd9f032017332bc0dd",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ricerca-contesto.md": {
+      "sha256": "bebaa824fe9a76749077acd8f66b76df3f8d832c2a39729028f88bc55196770e",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-ricerca-statistica-localizzata.md": {
+      "sha256": "20816e8bb61633f081044f79aa2c2f441203ab0e732c0bdb2a7d6fb384fc5dfe",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-richieste-analitiche.md": {
+      "sha256": "514b085481f384fb192584444f7d5c24a3be8679a78fe77c115db70233022858",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-rifinitura-kh.md": {
+      "sha256": "d7ee48df1a82b194af7fafa70c73a24563bd062cf32d4128089d4df01a41ed99",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-riprogettazione-gui.md": {
+      "sha256": "2b5f26a56387f2850e801dd768b63abb7f4d4fbbfdffccf202647ed11b67aaf1",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-riverifica-correttezza-kh.md": {
+      "sha256": "980662eafc7c2b1aa23412f4bc31b577f5f392715951ad872e2ea699fd739710",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-robustezza-e-contratti.md": {
+      "sha256": "44c1245a4ebd2fe85694248d81dc63784973cf3918728a785b781570d5ed291a",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-robustezza-trasversale.md": {
+      "sha256": "d90eb44a0c2fc4521cba55ba475178bbcc8c42857a29df9f958bb46d37251e1d",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-runtime-eventi-macos.md": {
+      "sha256": "db84b3b29df3ff1a907bbc9753623594e3ad86f14b413abf239e3b55d7f8cd40",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-scenari-completi.md": {
+      "sha256": "d26d99a4de931a21c06bfb37236d49b25e0a9d9703c2db039e1b7faaab5dc7f6",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-scenari-di-analisi.md": {
+      "sha256": "3b09b9a01beaaeed4baf096600882e14640e9a66851b573847f015a4e984da7c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-selezione-kwic-coerente-macos.md": {
+      "sha256": "08f4a31e0f98f14b690350502073d0701b7f227ef666d840f9e4d4a75e59217c",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-selezione-libera-del-passaggio.md": {
+      "sha256": "0bf412b08973231b83b65036d6a02eb12f56252f50a7fc78b88a28d463d262e4",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-selezione-visuale-coerente-macos.md": {
+      "sha256": "b7a8fd993cc68d429907362cc032afa1b064e00db934a0f9807c69ca8b31fb89",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-semantica-query.md": {
+      "sha256": "ca85d9cb8c1613320f901bdc638ef365e87c64e0ac1e51502b00319ebd41d171",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-stabilita-inferenza.md": {
+      "sha256": "09f5e25eebe94979996ec7fbd6ca0c20bfd3500947456cfb3718b0bac2a81de7",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-struttura-e-coesione-del-codice.md": {
+      "sha256": "426e7571c3d6784a2e78b4c78bf3da325be7fc7c32e93af14ad0030b4980669b",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-studio-documentale.md": {
+      "sha256": "169a21fd914e337214f785d84f60b0f020b65d8ff6fadf0218fae6a3e25f4fb0",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/dor-sviluppo-bdd.md": {
+      "sha256": "280ef7d70d7f9be6ebb5eea12aabf7f4e44e320aa84aae386ceaa8404b35b966",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/programma-analisi-testuale-macos.md": {
+      "sha256": "6c6fe4350f1bc0bffd8d930f88348a2160ba8c856b172d260283b2546b828c32",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/programma-complementare-macos.md": {
+      "sha256": "9929995030add7a53a2f6c39222c0d470e63700ccf7ee8302e57c680638c58c9",
+      "mode": "0o644"
+    },
+    "docs/pianificazione/scenari-di-analisi.md": {
+      "sha256": "be39b51ebe05af2c0a885614e7f7f02956ee17d3a7525ee1ff5b448f74b91074",
+      "mode": "0o644"
+    },
+    "docs/piano-documentazione.md": {
+      "sha256": "7bd88df03b39f7e35f05f7c7ec4d9253f62fbe4dc80b700b7171392095cbe792",
+      "mode": "0o644"
+    },
+    "docs/repository/01-modello-di-governo-privato.md": {
+      "sha256": "568f5b4dae45ea13238fa999ae91914c540706e33689d6ec8e8cf85a583f652b",
+      "mode": "0o644"
+    },
+    "docs/repository/02-strategia-git-e-pull-request.md": {
+      "sha256": "c8f3ed5a20c01a105c863a131a21046363b6b3d0e740d179b92af515ca3bc55a",
+      "mode": "0o644"
+    },
+    "docs/repository/03-configurazione-github.md": {
+      "sha256": "2bb705dd9997425020b329768ed862734efa21e20b4c229733842d7eced22157",
+      "mode": "0o644"
+    },
+    "docs/repository/04-sicurezza-del-repository.md": {
+      "sha256": "5665c6cf17a28fb5b8701943d53b0e5b0a0e04e874008968e090054b4eeeb59c",
+      "mode": "0o644"
+    },
+    "docs/repository/05-ci-e-runner-xcode.md": {
+      "sha256": "e52130005958c4e061ab3e5ab3fe42e387860fa3d2f62b3ec2ebcc77c1e80cc2",
+      "mode": "0o644"
+    },
+    "docs/repository/06-segreti-e-firma-apple.md": {
+      "sha256": "dbd087c30efe973900923ccbc023be4d104273c564b398b326e354b0e95c493a",
+      "mode": "0o644"
+    },
+    "docs/repository/07-backup-e-recupero.md": {
+      "sha256": "9cdc19c30195ed24dfe1911d9515d3e028d70a62c556a4709e08632cf800f2c3",
+      "mode": "0o644"
+    },
+    "docs/repository/08-passaggio-a-pubblico.md": {
+      "sha256": "e2ed7b63b935cc1d9d9c1dc5a10129c3f0feb37fd532cee5126b0e054a17c012",
+      "mode": "0o644"
+    },
+    "docs/repository/09-bootstrap-github.md": {
+      "sha256": "d4a68e127a028452c70ead72c20bf2a37fd7ac25b9851de55dfe11f6552489c0",
+      "mode": "0o644"
+    },
+    "docs/repository/README.md": {
+      "sha256": "1ba66ec1881b97d4891968ab77b320fe46c3fab3ac267b1e0e609e4cc10e0bf5",
+      "mode": "0o644"
+    },
+    "docs/requisiti.md": {
+      "sha256": "22bc07b08cc14749985ffe90a49be5eba326a1915247dfb01475aca9ecf79cea",
+      "mode": "0o644"
+    },
+    "docs/roadmap.md": {
+      "sha256": "2635f389801765167362f6f3c6a3f31c7c140a6cb058de856e5236d6a79db683",
+      "mode": "0o644"
+    },
+    "docs/sicurezza/README.md": {
+      "sha256": "89f30629f0c77ed69bf4c7edb1a7266b3590d1bec37d36c0ba0f490a18d4eeb9",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/01-modello-del-dominio.md": {
+      "sha256": "6c3bd2b73a8ba592b62b5ebcda65688b083a9dba03e303ed8044c2e6a0c00c2b",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/02-dati-lineage-e-persistenza.md": {
+      "sha256": "0db7ca91ae8323e694253440027bc9df85d72b1ea616ca65168e50bccd36e71d",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/03-contratto-linguistico-italiano.md": {
+      "sha256": "dba28649759c4c7110b746e8f396035114c8e954a88cb43ba73575725d07031b",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/04-ricerca-e-linguaggio-di-query.md": {
+      "sha256": "369344c8d4729aa05357e07196df41b3c01f83c3be28725150c45132474d0c8b",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/05-sistema-analitico.md": {
+      "sha256": "75b43906106816e8e3c22c3684d390ea8ffd7d5cd48536b0d4d3787ce7238f14",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/06-runtime-e-risorse.md": {
+      "sha256": "6d84bb275d4fa0c191f0014a7832368a67ac67ea75df719eb22d37735732f22a",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/07-information-architecture-e-interazione.md": {
+      "sha256": "9985fd3f38d77f9fbe75e64483ee52cb54e74781e4f53f39a516faef63779cfe",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/08-visualizzazione-scientifica.md": {
+      "sha256": "9982429a7d7ec15b029043e4f0c6f65c45b7c962341b10eaf86d48526c119103",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/09-validazione-scientifica.md": {
+      "sha256": "f027c8fa82fa555fc970daba693bfd57abd504708d75fe4ff5ef2ea9698b6ce0",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/10-product-baseline-mvp.md": {
+      "sha256": "e26da98efc0506b14662ebabd1c8b7c874657fcbe5785785dabd64a924c122a5",
+      "mode": "0o644"
+    },
+    "docs/specifiche-di-design/README.md": {
+      "sha256": "0558ccca4e56a0d52c915bdc6e496485e47656781c35b0cb6d944b9ad7c1811d",
+      "mode": "0o644"
+    },
+    "docs/standard-di-progetto.md": {
+      "sha256": "a745f32ff6d0a55f0405659b7b0d800d7857f988d9a9868ff63b6ebf604d0834",
+      "mode": "0o644"
+    },
+    "docs/standard/01-scopo.md": {
+      "sha256": "c081034eac2eec5520b4e563c69ce3f0fedfc84e77f352f45998cfa93c483fc1",
+      "mode": "0o644"
+    },
+    "docs/standard/02-campo-di-applicazione.md": {
+      "sha256": "ea1f1e0417b4936dfb1d003c7e3d7abc56f9183d78be073eb200ff56e6a3caa8",
+      "mode": "0o644"
+    },
+    "docs/standard/03-stato-normativo-e-conformita.md": {
+      "sha256": "7431048157f8260c605c013705f36c8bd065827b0c3e48413a6812d3a764d488",
+      "mode": "0o644"
+    },
+    "docs/standard/04-linguaggio-normativo.md": {
+      "sha256": "fccceb3b7f1d555d3d43daac52ad5aacdd09e5f04190232b754d5aec5a6fdbe0",
+      "mode": "0o644"
+    },
+    "docs/standard/05-governo-e-responsabilita.md": {
+      "sha256": "4094cd8773589d32ee36bee13bfeebe58970fac283a8060f9fa124a65b5c2e70",
+      "mode": "0o644"
+    },
+    "docs/standard/06-ciclo-di-vita-e-gate.md": {
+      "sha256": "bb52a750092a48aae879cbd13b7567239214d8bd7d3d53a686ed765a47440842",
+      "mode": "0o644"
+    },
+    "docs/standard/07-pianificazione-e-gestione-del-lavoro.md": {
+      "sha256": "d797e5d7651f055b912db2da817c7ad5673318ef72467aec4b32df9e492629b1",
+      "mode": "0o644"
+    },
+    "docs/standard/08-gestione-della-configurazione.md": {
+      "sha256": "f8705189a1ccfa3a81357be104ada88ee72fb16c8d28698c21287529520b58c7",
+      "mode": "0o644"
+    },
+    "docs/standard/09-ingegneria-dei-requisiti.md": {
+      "sha256": "b875b53cb70dbbbe09368fdd7a86c3807871383aedc151f9e1c82a6ac54a1718",
+      "mode": "0o644"
+    },
+    "docs/standard/10-architettura-e-design.md": {
+      "sha256": "dd361f37ec6d80eb5669ce8779c793b9485f99bf5b28775eae3cbe93ae5151db",
+      "mode": "0o644"
+    },
+    "docs/standard/11-dati-testo-e-persistenza.md": {
+      "sha256": "44a0d8c6163691f04796a6d608cf56ec2f1c39ee760b3eb4e942585df0ce8ec1",
+      "mode": "0o644"
+    },
+    "docs/standard/12-implementazione-swift.md": {
+      "sha256": "6e373cd2f4ca8fbf4290d8dbef99814c1658996a0f7b7e2c2715ed6b8763f28e",
+      "mode": "0o644"
+    },
+    "docs/standard/13-dipendenze-e-supply-chain.md": {
+      "sha256": "273764f58d7eb3a1f19638f3525651bda2035639d9a345e6c3144447cb731fc6",
+      "mode": "0o644"
+    },
+    "docs/standard/14-sicurezza-e-privacy.md": {
+      "sha256": "7397a6da4e861136646acc8ff8a0149d50aa569ce9bd0d18a823d130c7783247",
+      "mode": "0o644"
+    },
+    "docs/standard/15-interfaccia-accessibilita-e-localizzazione.md": {
+      "sha256": "b03f4035d42fa153bca2a69902cd368ad1a2998f3df6ad9b79ec41c30c60992c",
+      "mode": "0o644"
+    },
+    "docs/standard/16-strategia-di-verifica-e-test.md": {
+      "sha256": "7fb38d2554ff5cfbc2b3164be48336e267304201036588d7921e13924b38f29d",
+      "mode": "0o644"
+    },
+    "docs/standard/17-benchmark-e-regressioni-prestazionali.md": {
+      "sha256": "b83ccf12b0ba8d0ab4c4b81ab566e8dee59c0fe3d1c346c5bcb0e3307585b410",
+      "mode": "0o644"
+    },
+    "docs/standard/18-errori-logging-e-osservabilita.md": {
+      "sha256": "43f36eeacc8aafc440ea591522eff8b5c240c948f8f874dd0e35bcbac0cfbb9e",
+      "mode": "0o644"
+    },
+    "docs/standard/19-documentazione.md": {
+      "sha256": "b5f60c0258d4c53c4acc4aeb9ea7d0390c85771bbe5a948469ed1d5cd6de71bf",
+      "mode": "0o644"
+    },
+    "docs/standard/20-integrazione-continua-e-quality-gate.md": {
+      "sha256": "b5946259959d55818c68ee1f3aa1d06fb46965030932e691956727e3693ae552",
+      "mode": "0o644"
+    },
+    "docs/standard/21-rilascio-e-distribuzione.md": {
+      "sha256": "1e9bdba1781e3f1451fe828469603a092e894c4a14216ae690f2b282d04b286a",
+      "mode": "0o644"
+    },
+    "docs/standard/22-manutenzione-e-compatibilita.md": {
+      "sha256": "203e618577737720c3579ee82762c8084233951a321ac26dc4af940ffa730be2",
+      "mode": "0o644"
+    },
+    "docs/standard/23-problemi-rischi-e-incidenti.md": {
+      "sha256": "ed9173a4fa808c1da0889e5318b2d22f637d5d5716e5925cc49d8dbc08ffe0fe",
+      "mode": "0o644"
+    },
+    "docs/standard/24-deroghe-e-non-conformita.md": {
+      "sha256": "f7c869162bf9c969185650800188be1138b3668ddc1e6c2d353c4ea83ec46740",
+      "mode": "0o644"
+    },
+    "docs/standard/25-definition-of-done.md": {
+      "sha256": "15b427be718de54d911c112f7d9ca278f671a1e54d2a330282bc9124e9c12cd0",
+      "mode": "0o644"
+    },
+    "docs/standard/26-misure-e-audit.md": {
+      "sha256": "5097bba56a359ec191f46acbec4d6a2ce965045d1c3e854b7c60f04facc28f81",
+      "mode": "0o644"
+    },
+    "docs/standard/27-struttura-del-repository.md": {
+      "sha256": "072d4cce42bac7a7dcd5aa75e46a2ef504e0fe0d2f7ec4e9f09b1a2ba7014dcb",
+      "mode": "0o644"
+    },
+    "docs/standard/28-stato-di-adozione.md": {
+      "sha256": "1a6fd1de1eb9b3cf505487830f44270bbe5054ac7eb6786e18d1af7e96cffb44",
+      "mode": "0o644"
+    },
+    "docs/standard/29-eccellenza-ingegneristica-apple.md": {
+      "sha256": "919fe658b2b3ec4f9589724ed694838ea926896255bfab79cffd51f5d5f54bc0",
+      "mode": "0o644"
+    },
+    "docs/standard/appendice-a-modello-di-requisito.md": {
+      "sha256": "7ffd033097b6e14c6dd6ffcff8b8bac43bc5120f1267735aa4c920fd2fa7cd46",
+      "mode": "0o644"
+    },
+    "docs/standard/appendice-b-modello-di-adr.md": {
+      "sha256": "0f3f1db46cbdd285bfd92353596cebf1ae71bd858d5849f024cc82db138a5818",
+      "mode": "0o644"
+    },
+    "docs/standard/appendice-c-modello-di-evidenza.md": {
+      "sha256": "e365a143a6750d28c3b8aac124c4366689566d398e2d9289c9145b950fdf486d",
+      "mode": "0o644"
+    },
+    "docs/standard/appendice-d-modello-di-deroga.md": {
+      "sha256": "5eb194203c7af30036db1058665889314ab1692753cf47f60ca614be24479e32",
+      "mode": "0o644"
+    },
+    "docs/standard/appendice-e-checklist-di-rilascio.md": {
+      "sha256": "749701a0c2392cec4479165f357c367be67d606353634a86b8c40e2c3ac8de94",
+      "mode": "0o644"
+    },
+    "docs/testing/01-bdd-cucumber-swift.md": {
+      "sha256": "aa434d16448b582ca67f686d8cb8a1e913c322885d1e7f68cb8aa77096228154",
+      "mode": "0o644"
+    },
+    "docs/testing/02-provenienza-scenari.md": {
+      "sha256": "01407f6eb60ec5661fb06bf97a4fff1967d594c4585aae7d474d45dc7a2b7877",
+      "mode": "0o644"
+    },
+    "docs/tracciabilita.md": {
+      "sha256": "f5a07aa4933807afc1a91b229de93ace61d21c7857c51fbebee25badb137e0b2",
+      "mode": "0o644"
+    },
+    "docs/visione-e-principi.md": {
+      "sha256": "04eaf46dd46cdc510ce2f179f0140e6d2616a60373ebb1abbad907a69e023bba",
+      "mode": "0o644"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema": "studio.glifi.verification-evidence",
+  "schemaVersion": 1,
+  "evidenceID": "GS-VER-344",
+  "status": "passed-automatic-macos",
+  "testedCommit": "4799dc8d503374c833f7292772260616a3188dc0",
+  "inputs": {
+    "count": 1037,
+    "fingerprint": "eaa7a295b05a99e5a413448993af7b979be65b866b7431adf4a35e36c8336223",
+    "manifest": "GS-VER-344-inputs.json",
+    "unchangedBetweenVerificationAndPackaging": true
+  },
+  "environment": {
+    "xcode": "27.2",
+    "swift": "6.4.2",
+    "swiftTools": "6.4",
+    "swiftLanguageMode": "6",
+    "python": "3.14.10",
+    "veraPDF": "1.30.4",
+    "macOS": "27.2.1",
+    "macOSBuild": "26B131",
+    "architecture": "arm64"
+  },
+  "makeVerify": {
+    "command": "make verify",
+    "profile": "macOS",
+    "commit": "4799dc8d503374c833f7292772260616a3188dc0",
+    "inputFingerprint": "eaa7a295b05a99e5a413448993af7b979be65b866b7431adf4a35e36c8336223",
+    "inputCount": 1037,
+    "elapsedSeconds": 729.51,
+    "exitCode": 0
+  },
+  "packaging": {
+    "command": "Scripts/check-app-store-packaging.sh --macos-only",
+    "profile": "macOS",
+    "commit": "4799dc8d503374c833f7292772260616a3188dc0",
+    "inputFingerprint": "eaa7a295b05a99e5a413448993af7b979be65b866b7431adf4a35e36c8336223",
+    "inputCount": 1037,
+    "inputUnchanged": true,
+    "elapsedSeconds": 549.24,
+    "exitCode": 0,
+    "scope": [
+      "static-analysis",
+      "unsigned-archive",
+      "bundle-verification"
+    ]
+  },
+  "swiftTesting": {
+    "core": 823,
+    "kit": 205,
+    "bdd": 129,
+    "failures": 0
+  },
+  "cucumber": {
+    "features": 18,
+    "scenarios": 820,
+    "steps": 3347,
+    "operationVariants": 194,
+    "integrationWorkflows": 7,
+    "reportSHA256": "ea654972678a5fe8698d716c308db2af363578499ee5a0b20db336eef3ed62ba"
+  },
+  "native": {
+    "result": "Passed",
+    "definitions": 189,
+    "executions": 503,
+    "failed": 0,
+    "skipped": 0,
+    "runtimeWarnings": 0,
+    "architecture": "arm64",
+    "macOS": "27.2.1",
+    "macOSBuild": "26B131"
+  },
+  "parity": {
+    "operations": 165,
+    "completeResultComparisons": 330,
+    "publicDeclarations": 3224,
+    "additiveDeclarations": 90,
+    "removedOrChangedExistingDeclarations": 0,
+    "textAnalysisChecks": 196,
+    "sharedTextFixtures": 63,
+    "largeStatePathInputBytes": 1400261,
+    "largeStatePathOutputBytes": 1400341,
+    "largeStatePathRuns": 2
+  },
+  "numericalReferences": {
+    "independentRowsReproduced": 248,
+    "fractionCases": 64,
+    "qualificationChanged": false
+  },
+  "recovery": {
+    "processKillCheckpoints": 22
+  },
+  "pdfa": {
+    "integratedInMakeVerify": true,
+    "validator": "veraPDF 1.30.4",
+    "exitCode": 0,
+    "profile": "PDF/A-2u",
+    "conformingPDFs": 2
+  },
+  "developmentRegressionEvidence": {
+    "missingStudyCall": "CLI exit 2 after successful compilation; six operations GREEN",
+    "graphemeBoundary": "valid-hash anchor splitting composed emoji rejected after real BDD RED",
+    "quoteBytes": "canonically equivalent strings with distinct UTF-8 bytes rejected after real BDD RED",
+    "independentSessionReload": "6 passed, 1 failed before fresh candidate-session adoption; GREEN",
+    "conclusionRetry": "8 passed, 1 failed; stable editor-intent identity prevents duplicate conclusions",
+    "canceledModalProposal": "9 passed, 3 failed executions for note/excerpt/restore; transactional rollback GREEN",
+    "preReviewTargetedNative": {
+      "definitions": 10,
+      "executions": 12,
+      "failures": 0
+    },
+    "recoveryReviewNative": {
+      "red": {
+        "definitions": 20,
+        "passed": 17,
+        "failed": 3,
+        "skipped": 0
+      },
+      "green": {
+        "definitions": 20,
+        "executions": 24,
+        "failed": 0,
+        "skipped": 0,
+        "runtimeWarnings": 0
+      },
+      "cases": [
+        "Hosted Studio initializes after an active operation ends without replacing an existing reading",
+        "Independent session removes support and group; conclusion text is retained and saves after reconciliation",
+        "Removed excerpt editing raises study.unknown-excerpt and preserves draft title and project generation"
+      ],
+      "compileFailureNotCountedAsRED": true
+    }
+  },
+  "toolchainDiagnostics": [
+    "Diagnostica interna IDELaunchSession sul completion handler durante avvio test Xcode",
+    "Placeholder Any Mac privo di operatingSystemVersion durante build/analyze/archive; comandi superati",
+    "Warning SwiftPM preesistenti su macro di test; nessun runtime warning del prodotto nel riepilogo nativo"
+  ],
+  "logs": {
+    "verify": {
+      "file": "verify.log",
+      "rawSHA256": "4f9b8482f0ae9dd141c5ddc17f31fd78926f2c382b1546939b69ba0ba2518708",
+      "sanitizedSHA256": "7bf8acf6130d5fa5c4e4cff17e13eb6a4072d6f38b7be2deac1d3ab9744d356a",
+      "byteCount": 497018
+    },
+    "packaging": {
+      "file": "packaging.log",
+      "rawSHA256": "e4791550bfe671249393f2d9e28e55ed4c87e824e3a458e0d51d1815f50912df",
+      "sanitizedSHA256": "8838a3f3280d90430bc46c12260a0ea853587a2b62bb83ca1768783378cb4a7b",
+      "byteCount": 2282
+    }
+  },
+  "cleanup": {
+    "managedCacheAllocatedKiBBeforeRemoval": 3896524,
+    "priorCacheSavingsAllocatedKiB": 6795784,
+    "totalCacheSavingsAllocatedKiB": 10692308,
+    "managedFinalCacheRemoved": true,
+    "reviewTemporaryPathsRemoved": 15,
+    "reviewTemporaryAllocatedKiBRemoved": 77376,
+    "previousTemporaryAllocatedKiBRemoved": 235236,
+    "intermediateLiveAppAllocatedKiBRetained": 174244,
+    "activeUIFixtureRetained": true,
+    "externalLocksPreserved": true,
+    "preserved": [
+      "Prove utili, manifest, report Cucumber, PDF e xcresult",
+      "App e progetto sintetico della prova grafica ancora aperta",
+      "Cache preesistenti, toolchain, dipendenze, file utente e worktree con modifiche uniche"
+    ]
+  },
+  "localEvidence": "$HOME/Library/Caches/GlifiStudio/evidence/GS-VER-344/run-20261128-4799dc8",
+  "limitations": [
+    "Analisi italiana; nessun nuovo supporto multilingua",
+    "CUA intermedia: selezione, anteprima, raccolta e conservazione bozza con Cmd-W osservate; salvataggio conclusione interrotto dal blocco del Mac",
+    "Layout visivo finale, VoiceOver, Voice Control, tastiera completa, contrasto, testo grande, pseudo-lingua e RTL non attestati come audit manuali conclusi",
+    "Lavagna spaziale, scrittura a mano, cloud e iPadOS fuori da questo incremento",
+    "Firma, notarizzazione, submission, CI remota e qualificazione G4/G5 non attestati da questi comandi",
+    "App e progetto sintetico della prova grafica ancora aperta conservati per non perdere la bozza"
+  ],
+  "previousCheckpoint": {
+    "commit": "c0e3431b9d6ce02aafff5e6363ffde96f4f1c61e",
+    "inputFingerprint": "f79ec88368cc1e2ad9a39a11491c08bd8532ae899e5fbf5bf75c7792cd92a6dc",
+    "makeVerifyElapsedSeconds": 728.16,
+    "packagingElapsedSeconds": 546.54,
+    "nativeDefinitions": 186
+  },
+  "integrationAncestryCommit": "0eaa435c9488755daf6226871d3849914b656955",
+  "integratedPreviousPR": {
+    "number": 51,
+    "squashCommit": "8171c3c37a8d1c7033868f19292d591205b8561a",
+    "treeMatchesPreviousHead": "56dff03c66c824664a9b05b19cf41188ebd83aa1",
+    "inputTreeUnchangedByAncestryMerge": true
+  }
+}

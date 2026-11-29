@@ -1,0 +1,369 @@
+{
+  "schema": "studio.glifi.verification-evidence",
+  "schemaVersion": 1,
+  "evidenceID": "GS-VER-345",
+  "status": "passed-automatic-macos-with-runtime-diagnostics",
+  "testedCommit": "d712c2f5c40754a53da47eb8d8c89618b0ee6300",
+  "inputs": {
+    "count": 1037,
+    "fingerprint": "2a7793feb4bae11702686b5a71f7a996b671552395b9d0345d37557da489a112",
+    "manifest": "GS-VER-345-inputs.json"
+  },
+  "environment": {
+    "xcode": "27.2",
+    "swift": "6.4.2",
+    "swiftTools": "6.4",
+    "swiftLanguageMode": "6",
+    "python": "3.14.10",
+    "veraPDF": "1.30.4",
+    "macOS": "27.2.1",
+    "macOSBuild": "26B131",
+    "architecture": "arm64"
+  },
+  "publicContractChange": false,
+  "persistenceFormatChange": false,
+  "newDependency": false,
+  "analysisLanguage": "it",
+  "developmentRegressionEvidence": {
+    "workspaceAndEvaluationGreen": {
+      "definitions": 24,
+      "executions": 38,
+      "failed": 0,
+      "skipped": 0,
+      "runtimeWarnings": 2
+    },
+    "recreatedSelection": {
+      "redDefinitions": 1,
+      "redFailed": 1,
+      "redObservedUTF16Range": [
+        0,
+        0
+      ],
+      "expectedUTF16Range": [
+        9,
+        16
+      ],
+      "greenDefinitions": 14,
+      "greenExecutions": 20,
+      "greenFailed": 0,
+      "greenSkipped": 0,
+      "greenRuntimeWarnings": 0
+    },
+    "evaluationCausalRed": {
+      "basedOnCommit": "4f2d82805e6e29237cdb5188a8c31ff31353e833",
+      "passiveObserverOnly": true,
+      "baselineViewSHA256": "144669a1d2985c767eb9df8a98d7314e3f0f875c9ec3ef99d86d91513318263b",
+      "candidateViewSHA256": "9c35fdedc9e262f40e30db2b7a4bcc17c9a7b00e8c26a0ad3674c18f4cd74bf9",
+      "unchangedTestSHA256": "e82fc8d2af52868b4859c88b4422e605a6eeb3fb0750bff3f9b05eb41c37c029",
+      "definitions": 11,
+      "passed": 10,
+      "failed": 1,
+      "qualifyingFailure": "Table viewport exceeds workspace",
+      "tableViewport": [
+        517,
+        237,
+        487,
+        260
+      ],
+      "workspaceViewport": [
+        20,
+        71,
+        1000,
+        420
+      ],
+      "additionalAXLookupFailureQualifies": false
+    },
+    "originalReaderFactoryLongTextBaseline": "Passed; not a functional RED",
+    "excludedFromFunctionalRED": [
+      "compilation failures",
+      "selectors running zero tests",
+      "unsupported hostless SwiftUI AX lookups"
+    ]
+  },
+  "manual": {
+    "schema": "studio.glifi.manual-observations",
+    "schemaVersion": 1,
+    "evidenceID": "GS-VER-345",
+    "date": "2026-11-28",
+    "platform": "macOS",
+    "analysisLanguage": "it",
+    "data": "synthetic Italian study fixture",
+    "observations": [
+      {
+        "case": "study-header-inspector",
+        "result": "passed-after-composition-fix",
+        "observed": "Guide, context and three primary actions visible together with notebook"
+      },
+      {
+        "case": "study-round-trip",
+        "result": "passed",
+        "observed": "Second excerpt collected; new conclusion linked to two excerpts; both excerpts and both conclusions retained after document reopen"
+      },
+      {
+        "case": "study-source-return",
+        "result": "passed",
+        "observed": "Actual source action highlighted exact original quote"
+      },
+      {
+        "case": "accessible-selection",
+        "result": "passed-preview-and-cancel",
+        "observed": "Popover sentence/character controls opened exact preview; cancelled without saving another excerpt"
+      },
+      {
+        "case": "evaluation-export",
+        "result": "passed",
+        "observed": "GUI saved synthetic linguistic JSON; file parsed as complete result"
+      },
+      {
+        "case": "study-short-window",
+        "result": "failed-before-outer-geometry-fix",
+        "capturePixelsBefore": [
+          4480,
+          1180
+        ],
+        "capturePixelsAfter": [
+          4480,
+          3018
+        ],
+        "observed": "Transition from Export to Study grew the actual document window with notebook open"
+      },
+      {
+        "case": "study-short-window",
+        "result": "passed-after-outer-geometry-fix",
+        "capturePixelsBefore": [
+          4480,
+          1180
+        ],
+        "capturePixelsStudy": [
+          4480,
+          1178
+        ],
+        "capturePixelsWithNotebook": [
+          4480,
+          1178
+        ],
+        "observed": "Native Top window resize then Cmd8 opened Studio; CmdShiftB opened notebook; no vertical growth"
+      },
+      {
+        "case": "notebook-bottom",
+        "result": "passed",
+        "observed": "Scrolled actual notebook to value1; second conclusion and its two source links visible with primary actions retained"
+      },
+      {
+        "case": "popover-to-sheet",
+        "result": "passed-success-path",
+        "observed": "Character preview opened collection sheet with exact single-character quote; cancelled without saving"
+      },
+      {
+        "case": "workspace-navigation-during-study-sheet",
+        "result": "failed-before-modal-guard",
+        "observed": "Cmd1 changed destination while collection sheet or conclusion editor open. Collection returned from model on Cmd8; local conclusion editor did not return and next new editor was empty"
+      },
+      {
+        "case": "workspace-navigation-during-study-sheet",
+        "result": "passed-after-owned-modal-guard",
+        "observed": "Actual entered title and text observed in conclusion editor; Cmd1 and CmdK left them unchanged; all Workspace menu entries disabled. Escape/Cancel released guard and Cmd1 returned to Overview"
+      },
+      {
+        "case": "accessible-invalid-selection-retry",
+        "result": "passed",
+        "observed": "Keyboard entered and committed start9999/end1; typed selection failure retained both fields and popover. Corrected to0/8; exact Studiare preview sheet opened and was cancelled"
+      },
+      {
+        "case": "comparison-compact-command",
+        "result": "passed",
+        "observed": "Selected distinct quotes in A/B in wide split; opening notebook changed to compact A tab. CmdShiftE previewed A quote; switching B then CmdShiftE previewed B quote; both cancelled"
+      },
+      {
+        "case": "evaluation-short-window",
+        "result": "passed",
+        "observed": "Native Top resize retained multiple visible table rows, pagination and top export. Method tab exposed5distinct observation headings; scrolled tovalue1"
+      },
+      {
+        "case": "evaluation-final-export",
+        "result": "passed",
+        "file": "Valutazione-finale.json",
+        "bytes": 1538,
+        "sha256": "d8da66a2d31f9fae1a0cfcf29e987e52b549931e9c952e2092bf774becacf066",
+        "accuracy": 0.4,
+        "correctCount": 2,
+        "observationCount": 5,
+        "methodIdentifier": "LinguisticClassification-exact-v1"
+      },
+      {
+        "case": "ui-app-clean-shutdown",
+        "result": "passed",
+        "observed": "Normal Quit after export; no process from owned UI cache remained"
+      }
+    ],
+    "limits": [
+      "No complete VoiceOver, Voice Control or Full Keyboard Access audit",
+      "No complete contrast, pseudo-language or RTL audit",
+      "No usability study with representative people"
+    ],
+    "cleanup": [
+      {
+        "ownedBuildCache": "study-344",
+        "remainingAllocatedKiBRemoved": 174244,
+        "ownershipChecked": true,
+        "deadInterruptedOwnerChecked": true,
+        "noRunningAppFromCacheChecked": true,
+        "externalLockInodePreserved": true
+      }
+    ]
+  },
+  "diagnostics": {
+    "hostlessEvaluationRuntimeWarning": "Invalid view geometry: width is negative.",
+    "targetedCount": 2,
+    "suppressed": false,
+    "causeFullyQualified": false
+  },
+  "limitations": [
+    "Complete VoiceOver, Voice Control and Full Keyboard Access audits not performed",
+    "Complete contrast, pseudo-language and RTL audits not performed",
+    "No representative-user usability study",
+    "No G4/G5 promotion",
+    "No Instruments profiling",
+    "iPadOS deferred"
+  ],
+  "sourcePullRequest": {
+    "number": 52,
+    "url": "https://github.com/gipidevdor/GlifiStudio/pull/52",
+    "sourceCommit": "d712c2f5c40754a53da47eb8d8c89618b0ee6300",
+    "sourceVerifyRunID": 46144650078,
+    "sourcePackagingRunID": 46144650047,
+    "sourceVerifyConclusion": "success"
+  },
+  "cleanup": {
+    "priorBuildCachesRemovedAllocatedKiB": 10866552,
+    "preexistingCachesToolchainsDependenciesAndUserWorkPreserved": true,
+    "externalCacheLockInodesPreserved": true,
+    "finalBuildCacheRemovedAllocatedKiB": 2746120,
+    "temporaryRootsRemoved": 67,
+    "temporaryAllocatedKiBRemoved": 1108168,
+    "totalMeasuredAllocatedKiBRemoved": 14720840,
+    "usefulEvidenceAndGUIFixturePreserved": true,
+    "sourceApplicationClosedNormally": true
+  },
+  "native": {
+    "result": "Passed",
+    "totalTestCount": 196,
+    "passedTests": 196,
+    "failedTests": 0,
+    "skippedTests": 0,
+    "expectedFailures": 0,
+    "definitions": 196,
+    "executions": 514,
+    "runtimeWarningCount": 2,
+    "runtimeWarnings": [
+      {
+        "issueType": "Runtime Warning",
+        "message": "Invalid view geometry: width is negative."
+      },
+      {
+        "issueType": "Runtime Warning",
+        "message": "Invalid view geometry: width is negative."
+      }
+    ]
+  },
+  "swiftTesting": {
+    "core": 823,
+    "kit": 205,
+    "bdd": 129,
+    "failures": 0
+  },
+  "cucumber": {
+    "features": 18,
+    "scenarios": 820,
+    "steps": 3347,
+    "operationVariants": 194,
+    "integrationWorkflows": 7,
+    "reportSHA256": "b72ddc2cb917ecebb13b30c89a1c48b18f28bed89485157bf518c662f47a173a"
+  },
+  "parity": {
+    "operations": 165,
+    "completeResultComparisons": 330,
+    "publicDeclarations": 3224,
+    "textAnalysisChecks": 196,
+    "sharedTextFixtures": 63
+  },
+  "recovery": {
+    "processKillCheckpoints": 22
+  },
+  "pdfa": {
+    "validator": "veraPDF 1.30.4",
+    "profile": "PDF/A-2u",
+    "conformingPDFs": 2,
+    "integratedInMakeVerify": true,
+    "artifacts": [
+      {
+        "name": "report-long.pdf",
+        "bytes": 53324,
+        "sha256": "6e90a8156be07eebbe733ae92b443a9bcd40301544c14dbd03fa813b358080a0",
+        "exactCopyVerifiedBeforeTemporaryCleanup": true
+      },
+      {
+        "name": "report.pdf",
+        "bytes": 31396,
+        "sha256": "c359cbd5166acbd9af092eb02fdd3b350e51ff4a812826f5e5858466aa87a205",
+        "exactCopyVerifiedBeforeTemporaryCleanup": true
+      }
+    ]
+  },
+  "toolchainDiagnostics": [
+    "IDELaunchSession completion-handler warning",
+    "Any Mac placeholder missing operatingSystemVersion"
+  ],
+  "makeVerify": {
+    "command": "make verify",
+    "profile": "macOS",
+    "testedCommit": "d712c2f5c40754a53da47eb8d8c89618b0ee6300",
+    "startedUTC": "2026-11-28T12:25:35.843599+00:00",
+    "finishedUTC": "2026-11-28T12:38:52.336318+00:00",
+    "exitCode": 0,
+    "elapsedSeconds": 796.3,
+    "inputCount": 1037,
+    "inputFingerprint": "2a7793feb4bae11702686b5a71f7a996b671552395b9d0345d37557da489a112",
+    "inputsUnchanged": true,
+    "logSHA256": "a046fb4a4120ee9a8aaa57aa6e2105c8706decf70692ad1baa19180d09ed9405",
+    "capturedArtifacts": [
+      "gate-artifact-copy-manifest.json",
+      "gate-cucumber.json",
+      "gate-report-long.pdf",
+      "gate-report.pdf"
+    ]
+  },
+  "numericalReferences": {
+    "independentRowsReproduced": 248,
+    "fractionCases": 64,
+    "lexicalPresenceInSwiftTestsIsNotProofOfAssertions": true,
+    "qualificationChanged": false
+  },
+  "packaging": {
+    "executionLocation": "GitHub Actions pull request checks",
+    "localRunPerformedForThisCheckpoint": false,
+    "requiredBeforeMerge": true,
+    "url": "https://github.com/gipidevdor/GlifiStudio/pull/52",
+    "sourceRunID": 46144650047,
+    "sourceStatusAtEvidenceFinalization": "in_progress"
+  },
+  "logs": {
+    "verificationSHA256": "a046fb4a4120ee9a8aaa57aa6e2105c8706decf70692ad1baa19180d09ed9405",
+    "cucumberSHA256": "b72ddc2cb917ecebb13b30c89a1c48b18f28bed89485157bf518c662f47a173a",
+    "nativeSummarySHA256": "6e53f92751f1ca8d3d4158efdb7b3f23b1d3379504d631a50700b15405cae652",
+    "evaluationAndMenuProofVerificationSHA256": "f170cf1b86d640b80b69fa1131b1c9fb8174ed683da9e0cf5eaebe77ccf5df5d"
+  },
+  "localEvidence": {
+    "archiveIdentifier": "GS-VER-345/run-20261128-ui",
+    "contains": [
+      "input manifest",
+      "raw and sanitized logs",
+      "Cucumber report",
+      "verified PDF/A copies",
+      "native result bundles",
+      "RED/GREEN provenance",
+      "GUI fixture and final JSON export",
+      "cleanup manifests"
+    ]
+  }
+}

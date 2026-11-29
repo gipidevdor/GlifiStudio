@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "evidence": "GS-VER-348",
+  "iteration": "simplification",
+  "baseCommit": "6d2a61fa7938d6403c045256b25f1a7332ca4fd8",
+  "baseManifest": "GS-VER-348-inputs.json",
+  "baseManifestSHA256": "e5273852fefc621deb381c639506457c22c7baf2fb6803bbf2ed77e69c6f3aeb",
+  "baseVerificationSHA256": "5562b8ad9834922d8088015e2141000fdeadec0ba15af9f551adf3ac64706b27",
+  "changedFiles": {
+    "Scripts/check-build-cache.py": {
+      "before": {
+        "sha256": "8a0593c5edd1ac3b280df271827757c99350737fb7c2f95ade7f4dfdcf19138f",
+        "mode": "0o755"
+      },
+      "after": {
+        "sha256": "e3d67cca19ed70aa2a48cf33994cbd38018d80904a5e5aa3efc102338f682c5c",
+        "mode": "0o755"
+      }
+    },
+    "Scripts/test.sh": {
+      "before": {
+        "sha256": "588fb1dbf887b0ecbdd1ce493b04446a1944e959851fd07f6dc2776f7b840f0e",
+        "mode": "0o755"
+      },
+      "after": {
+        "sha256": "2a71d5b0a940048322f6e5ea2f0642d38f1f78af4913cded63c10cc11f0e7de3",
+        "mode": "0o755"
+      }
+    },
+    "Scripts/verify.sh": {
+      "before": {
+        "sha256": "1a115acb4510b45b5937fb04b6f8ee6c1e87222641544bb60cc279490c8d71be",
+        "mode": "0o755"
+      },
+      "after": {
+        "sha256": "79b5d390647d201778bf05e717c9fca32ba339260a32f073dce231bc9ca4d413",
+        "mode": "0o755"
+      }
+    },
+    "docs/ambiente-di-sviluppo.md": {
+      "before": {
+        "sha256": "574e3791dea50861c5f757ec9e6c51db58e5d3de7632ffa0ed9756bb73525490",
+        "mode": "0o644"
+      },
+      "after": {
+        "sha256": "c68612b345ea9917190d244bb2f5fa47fbb5bb9b1dc671ccbd0a9fc86fa71cca",
+        "mode": "0o644"
+      }
+    }
+  },
+  "fingerprintSHA256": "89bfca319201603f101c961e0a1413793a47d6f23168905398ab008c353d1e76",
+  "inputCount": 1039,
+  "scope": "macOS",
+  "stages": [
+    {
+      "name": "bdd-list",
+      "command": [
+        "make",
+        "test-bdd-list"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 0.128,
+      "log": "bdd-list.log"
+    },
+    {
+      "name": "bdd-dev",
+      "command": [
+        "make",
+        "test-bdd-dev",
+        "BDD_SELECT=TextQuery.feature:20"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 13.402,
+      "log": "bdd-dev.log"
+    },
+    {
+      "name": "bdd-complete",
+      "command": [
+        "make",
+        "test-bdd"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 132.881,
+      "log": "bdd-complete.log"
+    },
+    {
+      "name": "verify-macos",
+      "command": [
+        "make",
+        "verify"
+      ],
+      "exitCode": 0,
+      "durationSeconds": 443.597,
+      "log": "verify-macos.log"
+    }
+  ],
+  "inheritedFilters": {
+    "CUCUMBER_TAGS": "@glifi-simplification-never-match",
+    "CUCUMBER_SCENARIOS": "Features/Absent.feature:1"
+  },
+  "inputsUnchanged": true,
+  "historicalEvidenceUnchanged": true,
+  "scriptRegression": {
+    "baselineMethodsPassed": 19,
+    "refactoredMethodsPassed": 19,
+    "coverage": [
+      "Swift filter and environment for package, full BDD and selected BDD",
+      "Missing report after actual stub invocation for all three modes"
+    ]
+  },
+  "cliStartupBenchmark": {
+    "samples": 5,
+    "configuration": "Debug, already built, alternating launches, JSON status only",
+    "outputIdentical": true,
+    "seconds": {
+      "swiftRun": [
+        2.8690135000215378,
+        1.0241910839977209,
+        1.0165324590052478,
+        1.0372547089937143,
+        1.0303468329948373
+      ],
+      "directBinary": [
+        0.01032191698323004,
+        0.010471375018823892,
+        0.010470917011843994,
+        0.010708917019655928,
+        0.010447083011968061
+      ]
+    },
+    "medianSeconds": {
+      "swiftRun": 1.0303468329948373,
+      "directBinary": 0.010470917011843994
+    },
+    "medianReductionPercent": 98.98374831886376
+  },
+  "directCLIAudit": {
+    "shellInvocationSuffixesCompared": 68,
+    "argumentsAndRedirectionsUnchanged": true,
+    "pythonHeredocsCompiled": 11,
+    "pythonAssertionsUnchanged": 402,
+    "showBinPathCount": 1,
+    "swiftRunCount": 0,
+    "shellSemanticProbes": [
+      {
+        "name": "quoted_arguments",
+        "exitCode": 0,
+        "stdout": "",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "name": "failure_exit_and_capture",
+        "exitCode": 0,
+        "stdout": "",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "name": "set_plus_e_redirect",
+        "exitCode": 0,
+        "stdout": "",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "name": "lookup_failure_keeps_status",
+        "exitCode": 77,
+        "stdout": "cleanup\n",
+        "stderr": "",
+        "passed": true
+      },
+      {
+        "name": "signal_is_failure_and_cleans",
+        "exitCode": 143,
+        "stdout": "cleanup\n",
+        "stderr": "",
+        "passed": true
+      }
+    ],
+    "afterSHA256": "79b5d390647d201778bf05e717c9fca32ba339260a32f073dce231bc9ca4d413",
+    "buildsRun": 0,
+    "cacheLocksClaimed": 0,
+    "repositoryFilesChanged": [
+      "Scripts/verify.sh"
+    ]
+  },
+  "removedVerifyLines": 213,
+  "avoidedSwiftPMLaunchesPerGate": 76,
+  "completeBDD": {
+    "features": 18,
+    "scenarios": 824,
+    "steps": 3367
+  },
+  "macOSTestSummary": {
+    "result": "Passed",
+    "totalTestCount": 203,
+    "passedTests": 203,
+    "failedTests": 0,
+    "skippedTests": 0
+  },
+  "logSHA256": {
+    "baseline-tests.log": "1a36ef1a956da7498e64b7336260130afd955d33f7b9ee7f0aaaa9a66fa99909",
+    "refactored-tests.log": "f66468e91e97c1856921e9cbf7b875e02ed2532e7524e6b5ac530447ebcf8248",
+    "quality-static.log": "702e9250133ddff9c0989cbc36e3fd0df513fa6cb4746da82c85e192ce41246d",
+    "bdd-list.log": "072e5d26eb58c0c8d097c83a1792cb3f896826d4d423fe3ab3426e4284196632",
+    "bdd-dev.log": "0d76938df421f225c748bba654af15bbd6f9912558bf591e30b9124c91d0edc9",
+    "bdd-complete.log": "11a5cce33800f1896342fcdd4f77d27a00f4fce6deaeae0d3b44ddca0393b34f",
+    "verify-macos.log": "7215e3c686797dd3d5a4cf1d3749f99a25d15031cc86d49e64c020357302301c"
+  },
+  "cacheRetained": true,
+  "perRunTemporariesRemovedByEntryPoints": true
+}
